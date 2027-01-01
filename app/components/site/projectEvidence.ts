@@ -15,7 +15,12 @@ export const projectEvidence: Record<
     facts: [string, string, string];
   }
 > = {
-  ...Object.fromEntries(additionalCaseStudies.map(({ title, category, value, problem, facts }) => [title, { category, value, problem, facts }])),
+  ...Object.fromEntries(
+    additionalCaseStudies.map(({ title, category, value, problem, facts }) => [
+      title,
+      { category, value, problem, facts },
+    ]),
+  ),
   "AI Movement Intelligence Platform": {
     category: "Voluntary AI engineering project / UK startup",
     problem:
@@ -34,7 +39,11 @@ export const projectEvidence: Record<
     category: "Decision intelligence",
     value:
       "Transform customer data into actionable business insights. Discover customer segments, understand commercial patterns, and evaluate what-if strategies without retraining models.",
-    facts: ["20–25% better campaign targeting", "30–35% less analysis effort", "40% faster decisions"],
+    facts: [
+      "20–25% better campaign targeting",
+      "30–35% less analysis effort",
+      "40% faster decisions",
+    ],
   },
 
   "ReviewSense AI": {
@@ -43,11 +52,7 @@ export const projectEvidence: Record<
     category: "NLP / customer intelligence",
     value:
       "Turn unstructured customer feedback into prioritized, decision-ready insights using sentiment classification, calibrated confidence, and risk-aware review routing.",
-    facts: [
-      "85.55% test accuracy",
-      "0.853 F1",
-      "Confidence & risk routing",
-    ],
+    facts: ["85.55% test accuracy", "0.853 F1", "Confidence & risk routing"],
   },
 
   "Diabetes Prediction App": {

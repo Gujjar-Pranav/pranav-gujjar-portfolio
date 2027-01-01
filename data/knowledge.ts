@@ -43,12 +43,21 @@ export const LINKS = {
  * Used for “click a skill → show related projects” AND “FastAPI projects?” style chat queries.
  */
 export const SKILL_PROJECT_MAP: Record<string, string[]> = {
-  XGBoost: ["Healthcare Claims & Patient Risk Analytics Platform", "Insurance Claims Fraud Detection & Automation"],
-  MLflow: ["Healthcare Claims & Patient Risk Analytics Platform", "Insurance Customer Churn & Premium Forecasting"],
+  XGBoost: [
+    "Healthcare Claims & Patient Risk Analytics Platform",
+    "Insurance Claims Fraud Detection & Automation",
+  ],
+  MLflow: [
+    "Healthcare Claims & Patient Risk Analytics Platform",
+    "Insurance Customer Churn & Premium Forecasting",
+  ],
   "Azure OpenAI": ["Healthcare Claims & Patient Risk Analytics Platform"],
   "Azure AI Search": ["Healthcare Claims & Patient Risk Analytics Platform"],
   RAG: ["Healthcare Claims & Patient Risk Analytics Platform"],
-  LLMs: ["Healthcare Claims & Patient Risk Analytics Platform", "Insurance Claims Fraud Detection & Automation"],
+  LLMs: [
+    "Healthcare Claims & Patient Risk Analytics Platform",
+    "Insurance Claims Fraud Detection & Automation",
+  ],
   PySpark: ["Insurance Claims Fraud Detection & Automation"],
   "Azure ML": ["Insurance Customer Churn & Premium Forecasting"],
   "Intent classification": ["UK Train Ticketing Chatbot"],
@@ -160,8 +169,19 @@ export const SKILL_PROJECT_MAP: Record<string, string[]> = {
 
 export const KNOWLEDGE_BASE: KBItem[] = [
   ...additionalCaseStudies.map((study) => ({
-    id: study.slug, title: study.title, keywords: study.keywords,
-    answer: "**" + study.title + "**\n\n" + study.description + "\n\n" + study.highlights.map((item) => "- " + item).join("\n") + "\n\n[View case study](/projects/" + study.slug + ")",
+    id: study.slug,
+    title: study.title,
+    keywords: study.keywords,
+    answer:
+      "**" +
+      study.title +
+      "**\n\n" +
+      study.description +
+      "\n\n" +
+      study.highlights.map((item) => "- " + item).join("\n") +
+      "\n\n[View case study](/projects/" +
+      study.slug +
+      ")",
   })),
   {
     id: "about",
@@ -176,7 +196,8 @@ export const KNOWLEDGE_BASE: KBItem[] = [
       "bio",
       "introduction",
     ],
-    answer: "Pranav Gujjar is an AI/ML Engineer at Deloitte (Sep 2025–Present) with experience in production machine learning, GenAI and computer vision across healthcare, insurance and manufacturing. MSc Data Science (Distinction), University of East Anglia. Core tools: Python, XGBoost, scikit-learn, MLflow, Azure OpenAI, Azure AI Search, FastAPI and Docker.",
+    answer:
+      "Pranav Gujjar is an AI/ML Engineer at Deloitte (Sep 2025–Present) with experience in production machine learning, GenAI and computer vision across healthcare, insurance and manufacturing. MSc Data Science (Distinction), University of East Anglia. Core tools: Python, XGBoost, scikit-learn, MLflow, Azure OpenAI, Azure AI Search, FastAPI and Docker.",
   },
 
   {
@@ -208,7 +229,8 @@ export const KNOWLEDGE_BASE: KBItem[] = [
       "career",
       "job",
     ],
-    answer: "**Professional experience**\n- Deloitte — AI/ML Engineer (Sep 2025–Present): healthcare risk and claims models, RAG, insurance fraud automation, churn and premium forecasting.\n- Wesco Wood Pvt Ltd — Operations Manager (Jan 2021–Aug 2023): data science and process improvement.\n\n**Internship experience**\n- DR.VIKI — AI/ML Intern (May–Sep 2026).\n- AI Variant — Data Science Intern (Nov 2025–Feb 2026).\n- Vertexblue — Data Science Intern (Jun–Dec 2022).\n\n**Voluntary project:** AI Movement Intelligence Platform for an anonymised UK startup, not formal employment.\n[Full experience](/about)",
+    answer:
+      "**Professional experience**\n- Deloitte — AI/ML Engineer (Sep 2025–Present): healthcare risk and claims models, RAG, insurance fraud automation, churn and premium forecasting.\n- Wesco Wood Pvt Ltd — Operations Manager (Jan 2021–Aug 2023): data science and process improvement.\n\n**Internship experience**\n- DR.VIKI — AI/ML Intern (May–Sep 2026).\n- AI Variant — Data Science Intern (Nov 2025–Feb 2026).\n- Vertexblue — Data Science Intern (Jun–Dec 2022).\n\n**Voluntary project:** AI Movement Intelligence Platform for an anonymised UK startup, not formal employment.\n[Full experience](/about)",
   },
 
   {
@@ -226,7 +248,8 @@ export const KNOWLEDGE_BASE: KBItem[] = [
       "cost reduction",
       "automation",
     ],
-    answer: "**Reported achievement metrics:**\n- Healthcare: 9% recall improvement and 32% reduction in search/reporting effort.\n- Insurance: 11% higher fraud precision, 14% fewer false positives, 38% less manual review, 17% better campaign response.\n- Manufacturing: 9% lower carrying costs, 11% fewer stock-outs, 12% better forecasting accuracy.\n- Movement intelligence: 80%+ lower manual assessment effort.\n- MSc dissertation: 97.34% ROC-AUC.",
+    answer:
+      "**Reported achievement metrics:**\n- Healthcare: 9% recall improvement and 32% reduction in search/reporting effort.\n- Insurance: 11% higher fraud precision, 14% fewer false positives, 38% less manual review, 17% better campaign response.\n- Manufacturing: 9% lower carrying costs, 11% fewer stock-outs, 12% better forecasting accuracy.\n- Movement intelligence: 80%+ lower manual assessment effort.\n- MSc dissertation: 97.34% ROC-AUC.",
   },
 
   {
@@ -247,7 +270,8 @@ export const KNOWLEDGE_BASE: KBItem[] = [
       "east anglia",
       "dissertation",
     ],
-    answer: "MSc Data Science (Distinction), University of East Anglia, UK (Sep 2023–Sep 2024). Dissertation: TensorFlow U-Net and Dense U-Net retinal vessel segmentation on DRIVE; achieved 97.34% ROC-AUC. Coursework: statistical modelling, time series, deep learning, computer vision and NLP. [Research case study](/projects/retinal-vessel-segmentation)",
+    answer:
+      "MSc Data Science (Distinction), University of East Anglia, UK (Sep 2023–Sep 2024). Dissertation: TensorFlow U-Net and Dense U-Net retinal vessel segmentation on DRIVE; achieved 97.34% ROC-AUC. Coursework: statistical modelling, time series, deep learning, computer vision and NLP. [Research case study](/projects/retinal-vessel-segmentation)",
   },
 
   {
@@ -266,7 +290,8 @@ export const KNOWLEDGE_BASE: KBItem[] = [
       "linkedin certifications",
       "github certificates",
     ],
-    answer: "**Courses and learning achievements**\n- AWS ML Engineer Associate Specialization — AWS / Coursera, Dec 2026 (course completion, not the proctored AWS exam).\n- IBM Fundamentals of Building AI Agents — Dec 2026, 100%.\n- Microsoft Learn: Explore Azure Databricks; Use Apache Spark in Azure Databricks; Train a Machine Learning Model in Azure Databricks.\n- IBM coursework in GenAI applications, RAG, vector databases and multimodal AI.\n[Selected credentials](/about#certifications)",
+    answer:
+      "**Courses and learning achievements**\n- AWS ML Engineer Associate Specialization — AWS / Coursera, Dec 2026 (course completion, not the proctored AWS exam).\n- IBM Fundamentals of Building AI Agents — Dec 2026, 100%.\n- Microsoft Learn: Explore Azure Databricks; Use Apache Spark in Azure Databricks; Train a Machine Learning Model in Azure Databricks.\n- IBM coursework in GenAI applications, RAG, vector databases and multimodal AI.\n[Selected credentials](/about#certifications)",
   },
 
   {
@@ -327,7 +352,8 @@ export const KNOWLEDGE_BASE: KBItem[] = [
       "ats",
       "tools",
     ],
-    answer: "**Programming & analytics:** Python, SQL, PySpark, pandas, NumPy, R, PostgreSQL, Power BI.\n**Machine learning:** XGBoost, scikit-learn, classification, regression, clustering, ARIMA, Prophet, RNN, feature engineering, tuning, evaluation.\n**GenAI/NLP:** Azure OpenAI, RAG, Azure AI Search, LLMs, prompt engineering, TF-IDF, SVM.\n**Deep learning/CV:** PyTorch, TensorFlow, CNNs, U-Net, Dense U-Net, MediaPipe Pose, OpenCV, Grad-CAM.\n**MLOps:** MLflow, Azure ML, Model Registry, FastAPI, Docker, GitHub Actions, Azure DevOps, CI/CD.\n**Cloud/tools:** Azure Databricks, Vercel, Supabase, Render, Streamlit.\n[Explore expertise](/expertise)",
+    answer:
+      "**Programming & analytics:** Python, SQL, PySpark, pandas, NumPy, R, PostgreSQL, Power BI.\n**Machine learning:** XGBoost, scikit-learn, classification, regression, clustering, ARIMA, Prophet, RNN, feature engineering, tuning, evaluation.\n**GenAI/NLP:** Azure OpenAI, RAG, Azure AI Search, LLMs, prompt engineering, TF-IDF, SVM.\n**Deep learning/CV:** PyTorch, TensorFlow, CNNs, U-Net, Dense U-Net, MediaPipe Pose, OpenCV, Grad-CAM.\n**MLOps:** MLflow, Azure ML, Model Registry, FastAPI, Docker, GitHub Actions, Azure DevOps, CI/CD.\n**Cloud/tools:** Azure Databricks, Vercel, Supabase, Render, Streamlit.\n[Explore expertise](/expertise)",
   },
 
   {
@@ -363,7 +389,8 @@ export const KNOWLEDGE_BASE: KBItem[] = [
       "case studies",
       "project list",
     ],
-    answer: "**Enterprise AI case studies**\n- Healthcare Claims & Patient Risk Analytics Platform\n- Insurance Claims Fraud Detection & Automation\n- Insurance Customer Churn & Premium Forecasting\n\n**Voluntary project**\n- AI Movement Intelligence Platform\n\n**Applied projects**\n- Strategic Intelligence Stack\n- ReviewSense AI\n- UK Train Ticketing Chatbot\n- Retina-AI\n- Diabetes Prediction App\n- Glass Identification\n- Meeting Task Assignment\n\n**Academic research:** Retinal Vessel Segmentation (97.34% ROC-AUC).\n[Explore all projects](/projects)",
+    answer:
+      "**Enterprise AI case studies**\n- Healthcare Claims & Patient Risk Analytics Platform\n- Insurance Claims Fraud Detection & Automation\n- Insurance Customer Churn & Premium Forecasting\n\n**Voluntary project**\n- AI Movement Intelligence Platform\n\n**Applied projects**\n- Strategic Intelligence Stack\n- ReviewSense AI\n- UK Train Ticketing Chatbot\n- Retina-AI\n- Diabetes Prediction App\n- Glass Identification\n- Meeting Task Assignment\n\n**Academic research:** Retinal Vessel Segmentation (97.34% ROC-AUC).\n[Explore all projects](/projects)",
   },
 
   // --- Specific projects ---

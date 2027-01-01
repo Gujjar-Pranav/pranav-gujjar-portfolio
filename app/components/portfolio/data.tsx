@@ -110,7 +110,8 @@ export const experience: Experience[] = [
   },
   {
     role: "Operations Manager",
-    company: "Wesco Wood Pvt Ltd · Furniture Manufacturing | Data Science & Process Improvement",
+    company:
+      "Wesco Wood Pvt Ltd · Furniture Manufacturing | Data Science & Process Improvement",
     period: "Jan 2021 — Aug 2023",
     bullets: [
       "Analysed dealer/channel performance, sales trends and marketing ROI with Python, SQL and Power BI, informing 14% marketing-budget reallocation.",
@@ -134,8 +135,22 @@ export const education: Education[] = [
 ];
 
 export const certGroups: { title: string; items: string[] }[] = [
-  { title: "Cloud ML & MLOps", items: ["AWS ML Engineer Associate Specialization — AWS / Coursera (Dec 2026; course completion)", "Explore Azure Databricks — Microsoft Learn", "Use Apache Spark in Azure Databricks — Microsoft Learn", "Train a Machine Learning Model in Azure Databricks — Microsoft Learn"] },
-  { title: "Generative AI & Agents", items: ["Fundamentals of Building AI Agents — IBM / Coursera (100%, Dec 2026)", "IBM coursework: Generative AI applications, RAG, vector databases, advanced RAG and multimodal AI"] },
+  {
+    title: "Cloud ML & MLOps",
+    items: [
+      "AWS ML Engineer Associate Specialization — AWS / Coursera (Dec 2026; course completion)",
+      "Explore Azure Databricks — Microsoft Learn",
+      "Use Apache Spark in Azure Databricks — Microsoft Learn",
+      "Train a Machine Learning Model in Azure Databricks — Microsoft Learn",
+    ],
+  },
+  {
+    title: "Generative AI & Agents",
+    items: [
+      "Fundamentals of Building AI Agents — IBM / Coursera (100%, Dec 2026)",
+      "IBM coursework: Generative AI applications, RAG, vector databases, advanced RAG and multimodal AI",
+    ],
+  },
   {
     title: "Advanced (ML / DL)",
     items: [
@@ -189,8 +204,12 @@ export const achievements: { title: string; note: string; icon: ReactNode }[] =
 
 export const projects: Project[] = [
   ...additionalCaseStudies.map((study) => ({
-    title: study.title, description: study.description, tags: study.tags, links: {},
-    highlights: study.highlights, architecture: study.architecture,
+    title: study.title,
+    description: study.description,
+    tags: study.tags,
+    links: {},
+    highlights: study.highlights,
+    architecture: study.architecture,
   })),
   {
     title: "AI Movement Intelligence Platform",
@@ -490,8 +509,32 @@ export const projects: Project[] = [
 ];
 
 export const skillGroups: SkillGroup[] = [
-  { title: "Enterprise GenAI", subtitle: "Retrieval and document automation", items: ["Azure OpenAI", "Azure AI Search", "RAG", "LLMs", "Prompt Engineering"] },
-  { title: "Cloud ML & Analytics", subtitle: "Model lifecycle and data workflows", items: ["XGBoost", "MLflow", "Azure ML", "Model Registry", "Azure Databricks", "PySpark", "Azure DevOps", "ARIMA", "Prophet"] },
+  {
+    title: "Enterprise GenAI",
+    subtitle: "Retrieval and document automation",
+    items: [
+      "Azure OpenAI",
+      "Azure AI Search",
+      "RAG",
+      "LLMs",
+      "Prompt Engineering",
+    ],
+  },
+  {
+    title: "Cloud ML & Analytics",
+    subtitle: "Model lifecycle and data workflows",
+    items: [
+      "XGBoost",
+      "MLflow",
+      "Azure ML",
+      "Model Registry",
+      "Azure Databricks",
+      "PySpark",
+      "Azure DevOps",
+      "ARIMA",
+      "Prophet",
+    ],
+  },
   {
     title: "Core",
     subtitle: "Primary tools used across projects",
@@ -578,10 +621,18 @@ const pick = (...titles: string[]) =>
   titles.filter((t) => PROJECT_TITLES.has(t));
 
 export const SKILL_TO_PROJECTS: SkillToProjectsMap = {
-  XGBoost: pick("Healthcare Claims & Patient Risk Analytics Platform", "Insurance Claims Fraud Detection & Automation"),
-  MLflow: pick("Healthcare Claims & Patient Risk Analytics Platform", "Insurance Customer Churn & Premium Forecasting"),
+  XGBoost: pick(
+    "Healthcare Claims & Patient Risk Analytics Platform",
+    "Insurance Claims Fraud Detection & Automation",
+  ),
+  MLflow: pick(
+    "Healthcare Claims & Patient Risk Analytics Platform",
+    "Insurance Customer Churn & Premium Forecasting",
+  ),
   "Azure OpenAI": pick("Healthcare Claims & Patient Risk Analytics Platform"),
-  "Azure AI Search": pick("Healthcare Claims & Patient Risk Analytics Platform"),
+  "Azure AI Search": pick(
+    "Healthcare Claims & Patient Risk Analytics Platform",
+  ),
   RAG: pick("Healthcare Claims & Patient Risk Analytics Platform"),
   LLMs: pick("Insurance Claims Fraud Detection & Automation"),
   PySpark: pick("Insurance Claims Fraud Detection & Automation"),
@@ -635,15 +686,9 @@ export const SKILL_TO_PROJECTS: SkillToProjectsMap = {
   "Hyperparameter Tuning": pick("Glass Identification", "ReviewSense AI"),
 
   // Voice coaching and browser speech synthesis
-  "Text-to-Speech (TTS)": pick(
-    "AI Movement Intelligence Platform",
-  ),
-  "Adaptive Voice Coaching": pick(
-    "AI Movement Intelligence Platform",
-  ),
-  "Browser Speech Synthesis": pick(
-    "AI Movement Intelligence Platform",
-  ),
+  "Text-to-Speech (TTS)": pick("AI Movement Intelligence Platform"),
+  "Adaptive Voice Coaching": pick("AI Movement Intelligence Platform"),
+  "Browser Speech Synthesis": pick("AI Movement Intelligence Platform"),
 
   // NLP & Speech
   "TF-IDF": pick("ReviewSense AI"),
@@ -656,14 +701,10 @@ export const SKILL_TO_PROJECTS: SkillToProjectsMap = {
   "MediaPipe Pose": pick("AI Movement Intelligence Platform"),
   "Pose Estimation": pick("AI Movement Intelligence Platform"),
   "Movement Validation": pick("AI Movement Intelligence Platform"),
-  "Biomechanical Analysis": pick(
-    "AI Movement Intelligence Platform",
-  ),
+  "Biomechanical Analysis": pick("AI Movement Intelligence Platform"),
   "Real-Time Inference": pick("AI Movement Intelligence Platform"),
   "Voice Coaching": pick("AI Movement Intelligence Platform"),
-  "Full-Stack Engineering": pick(
-    "AI Movement Intelligence Platform",
-  ),
+  "Full-Stack Engineering": pick("AI Movement Intelligence Platform"),
   "Figma to Frontend": pick("AI Movement Intelligence Platform"),
   JavaScript: pick("AI Movement Intelligence Platform"),
   Supabase: pick("AI Movement Intelligence Platform"),

@@ -8,7 +8,12 @@ type ProjectSEO = {
 };
 
 const projectSEO: Record<string, ProjectSEO> = {
-  ...Object.fromEntries(additionalCaseStudies.map(({ slug, title, description }) => [slug, { title, description }])),
+  ...Object.fromEntries(
+    additionalCaseStudies.map(({ slug, title, description }) => [
+      slug,
+      { title, description },
+    ]),
+  ),
   "ai-movement-intelligence-platform": {
     title: "AI Movement Intelligence Platform",
     description:

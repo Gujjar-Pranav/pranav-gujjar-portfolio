@@ -136,10 +136,7 @@ export default function Insights() {
                   ))}
                 </ul>
               </details>
-              <Link
-                className={styles.link}
-                href={"/projects/" + note.link}
-              >
+              <Link className={styles.link} href={"/projects/" + note.link}>
                 {note.label} ↗
               </Link>
             </article>

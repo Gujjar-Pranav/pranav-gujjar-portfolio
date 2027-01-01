@@ -472,7 +472,7 @@ export function MonitoringStudio() {
     <div className="lab-studio">
       <p className="lab-problem">
         <strong>Use case:</strong> Detect feature drift, compare a deployed
-        classifier's reference and incoming performance, and evaluate a
+        classifier&apos;s reference and incoming performance, and evaluate a
         challenger only on disjoint incoming holdout rows.
       </p>
       <div className="lab-techbar">

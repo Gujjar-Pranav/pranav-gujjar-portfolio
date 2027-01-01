@@ -142,7 +142,9 @@ async function loadPanoptic() {
       "/lab/models/Xenova/detr-resnet-50-panoptic/onnx/model_quantized.onnx",
     );
     if (!localDetr)
-      throw new Error("Local DETR model missing. Run the Lab segmentation repair script.");
+      throw new Error(
+        "Local DETR model missing. Run the Lab segmentation repair script.",
+      );
     const previousBrowserCache = env.useBrowserCache;
     env.useBrowserCache = false;
     let model: ImageSegmentationPipeline;

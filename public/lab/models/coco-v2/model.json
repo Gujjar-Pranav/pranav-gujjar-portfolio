@@ -583,9 +583,7 @@
             "tensor": {
               "floatVal": [],
               "doubleVal": [],
-              "intVal": [
-                1917
-              ],
+              "intVal": [1917],
               "stringVal": [],
               "scomplexVal": [],
               "int64Val": [],
@@ -612,9 +610,7 @@
             "tensor": {
               "floatVal": [],
               "doubleVal": [],
-              "intVal": [
-                4
-              ],
+              "intVal": [4],
               "stringVal": [],
               "scomplexVal": [],
               "int64Val": [],
@@ -641,9 +637,7 @@
             "tensor": {
               "floatVal": [],
               "doubleVal": [],
-              "intVal": [
-                2
-              ],
+              "intVal": [2],
               "stringVal": [],
               "scomplexVal": [],
               "int64Val": [],
@@ -741,9 +735,7 @@
             "tensor": {
               "floatVal": [],
               "doubleVal": [],
-              "intVal": [
-                1083
-              ],
+              "intVal": [1083],
               "stringVal": [],
               "scomplexVal": [],
               "int64Val": [],
@@ -841,9 +833,7 @@
             "tensor": {
               "floatVal": [],
               "doubleVal": [],
-              "intVal": [
-                600
-              ],
+              "intVal": [600],
               "stringVal": [],
               "scomplexVal": [],
               "int64Val": [],
@@ -941,9 +931,7 @@
             "tensor": {
               "floatVal": [],
               "doubleVal": [],
-              "intVal": [
-                150
-              ],
+              "intVal": [150],
               "stringVal": [],
               "scomplexVal": [],
               "int64Val": [],
@@ -1041,9 +1029,7 @@
             "tensor": {
               "floatVal": [],
               "doubleVal": [],
-              "intVal": [
-                54
-              ],
+              "intVal": [54],
               "stringVal": [],
               "scomplexVal": [],
               "int64Val": [],
@@ -1141,9 +1127,7 @@
             "tensor": {
               "floatVal": [],
               "doubleVal": [],
-              "intVal": [
-                24
-              ],
+              "intVal": [24],
               "stringVal": [],
               "scomplexVal": [],
               "int64Val": [],
@@ -3708,9 +3692,7 @@
             "tensor": {
               "floatVal": [],
               "doubleVal": [],
-              "intVal": [
-                0
-              ],
+              "intVal": [0],
               "stringVal": [],
               "scomplexVal": [],
               "int64Val": [],
@@ -6519,9 +6501,7 @@
             "tensor": {
               "floatVal": [],
               "doubleVal": [],
-              "intVal": [
-                0
-              ],
+              "intVal": [0],
               "stringVal": [],
               "scomplexVal": [],
               "int64Val": [],
@@ -6552,9 +6532,7 @@
             "tensor": {
               "floatVal": [],
               "doubleVal": [],
-              "intVal": [
-                1
-              ],
+              "intVal": [1],
               "stringVal": [],
               "scomplexVal": [],
               "int64Val": [],
@@ -6585,9 +6563,7 @@
             "tensor": {
               "floatVal": [],
               "doubleVal": [],
-              "intVal": [
-                6
-              ],
+              "intVal": [6],
               "stringVal": [],
               "scomplexVal": [],
               "int64Val": [],
@@ -6614,9 +6590,7 @@
             "tensor": {
               "floatVal": [],
               "doubleVal": [],
-              "intVal": [
-                91
-              ],
+              "intVal": [91],
               "stringVal": [],
               "scomplexVal": [],
               "int64Val": [],
@@ -6643,9 +6617,7 @@
             "tensor": {
               "floatVal": [],
               "doubleVal": [],
-              "intVal": [
-                1
-              ],
+              "intVal": [1],
               "stringVal": [],
               "scomplexVal": [],
               "int64Val": [],
@@ -6756,48 +6728,13 @@
         "op": "Placeholder"
       },
       {
-        "input": [
-          "Preprocessor/map/TensorArrayStack/range/start"
-        ],
+        "input": ["Preprocessor/map/TensorArrayStack/range/start"],
         "attr": {
           "frame_name": {
             "s": [
-              80,
-              114,
-              101,
-              112,
-              114,
-              111,
-              99,
-              101,
-              115,
-              115,
-              111,
-              114,
-              47,
-              109,
-              97,
-              112,
-              47,
-              119,
-              104,
-              105,
-              108,
-              101,
-              47,
-              119,
-              104,
-              105,
-              108,
-              101,
-              95,
-              99,
-              111,
-              110,
-              116,
-              101,
-              120,
-              116
+              80, 114, 101, 112, 114, 111, 99, 101, 115, 115, 111, 114, 47, 109,
+              97, 112, 47, 119, 104, 105, 108, 101, 47, 119, 104, 105, 108, 101,
+              95, 99, 111, 110, 116, 101, 120, 116
             ]
           },
           "T": {
@@ -6814,9 +6751,7 @@
         "op": "Enter"
       },
       {
-        "input": [
-          "image_tensor"
-        ],
+        "input": ["image_tensor"],
         "attr": {
           "SrcT": {
             "type": 4
@@ -6845,9 +6780,7 @@
         "op": "Merge"
       },
       {
-        "input": [
-          "ToFloat"
-        ],
+        "input": ["ToFloat"],
         "attr": {
           "T": {
             "type": 1
@@ -6893,9 +6826,7 @@
         "op": "StridedSlice"
       },
       {
-        "input": [
-          "Preprocessor/map/TensorArrayUnstack/strided_slice"
-        ],
+        "input": ["Preprocessor/map/TensorArrayUnstack/strided_slice"],
         "attr": {
           "tensor_array_name": {
             "s": []
@@ -6937,9 +6868,7 @@
         "op": "Range"
       },
       {
-        "input": [
-          "Preprocessor/map/TensorArrayUnstack/strided_slice"
-        ],
+        "input": ["Preprocessor/map/TensorArrayUnstack/strided_slice"],
         "attr": {
           "dtype": {
             "type": 1
@@ -6967,9 +6896,7 @@
         "op": "TensorArrayV3"
       },
       {
-        "input": [
-          "Preprocessor/map/TensorArrayUnstack/strided_slice"
-        ],
+        "input": ["Preprocessor/map/TensorArrayUnstack/strided_slice"],
         "attr": {
           "T": {
             "type": 3
@@ -6982,42 +6909,9 @@
           },
           "frame_name": {
             "s": [
-              80,
-              114,
-              101,
-              112,
-              114,
-              111,
-              99,
-              101,
-              115,
-              115,
-              111,
-              114,
-              47,
-              109,
-              97,
-              112,
-              47,
-              119,
-              104,
-              105,
-              108,
-              101,
-              47,
-              119,
-              104,
-              105,
-              108,
-              101,
-              95,
-              99,
-              111,
-              110,
-              116,
-              101,
-              120,
-              116
+              80, 114, 101, 112, 114, 111, 99, 101, 115, 115, 111, 114, 47, 109,
+              97, 112, 47, 119, 104, 105, 108, 101, 47, 119, 104, 105, 108, 101,
+              95, 99, 111, 110, 116, 101, 120, 116
             ]
           }
         },
@@ -7025,9 +6919,7 @@
         "op": "Enter"
       },
       {
-        "input": [
-          "Preprocessor/map/TensorArray_1:1"
-        ],
+        "input": ["Preprocessor/map/TensorArray_1:1"],
         "attr": {
           "T": {
             "type": 1
@@ -7040,42 +6932,9 @@
           },
           "frame_name": {
             "s": [
-              80,
-              114,
-              101,
-              112,
-              114,
-              111,
-              99,
-              101,
-              115,
-              115,
-              111,
-              114,
-              47,
-              109,
-              97,
-              112,
-              47,
-              119,
-              104,
-              105,
-              108,
-              101,
-              47,
-              119,
-              104,
-              105,
-              108,
-              101,
-              95,
-              99,
-              111,
-              110,
-              116,
-              101,
-              120,
-              116
+              80, 114, 101, 112, 114, 111, 99, 101, 115, 115, 111, 114, 47, 109,
+              97, 112, 47, 119, 104, 105, 108, 101, 47, 119, 104, 105, 108, 101,
+              95, 99, 111, 110, 116, 101, 120, 116
             ]
           }
         },
@@ -7083,51 +6942,16 @@
         "op": "Enter"
       },
       {
-        "input": [
-          "Preprocessor/map/TensorArray_1"
-        ],
+        "input": ["Preprocessor/map/TensorArray_1"],
         "attr": {
           "parallel_iterations": {
             "i": "32"
           },
           "frame_name": {
             "s": [
-              80,
-              114,
-              101,
-              112,
-              114,
-              111,
-              99,
-              101,
-              115,
-              115,
-              111,
-              114,
-              47,
-              109,
-              97,
-              112,
-              47,
-              119,
-              104,
-              105,
-              108,
-              101,
-              47,
-              119,
-              104,
-              105,
-              108,
-              101,
-              95,
-              99,
-              111,
-              110,
-              116,
-              101,
-              120,
-              116
+              80, 114, 101, 112, 114, 111, 99, 101, 115, 115, 111, 114, 47, 109,
+              97, 112, 47, 119, 104, 105, 108, 101, 47, 119, 104, 105, 108, 101,
+              95, 99, 111, 110, 116, 101, 120, 116
             ]
           },
           "T": {
@@ -7141,9 +6965,7 @@
         "op": "Enter"
       },
       {
-        "input": [
-          "Preprocessor/map/TensorArray"
-        ],
+        "input": ["Preprocessor/map/TensorArray"],
         "attr": {
           "T": {
             "type": 20
@@ -7156,42 +6978,9 @@
           },
           "frame_name": {
             "s": [
-              80,
-              114,
-              101,
-              112,
-              114,
-              111,
-              99,
-              101,
-              115,
-              115,
-              111,
-              114,
-              47,
-              109,
-              97,
-              112,
-              47,
-              119,
-              104,
-              105,
-              108,
-              101,
-              47,
-              119,
-              104,
-              105,
-              108,
-              101,
-              95,
-              99,
-              111,
-              110,
-              116,
-              101,
-              120,
-              116
+              80, 114, 101, 112, 114, 111, 99, 101, 115, 115, 111, 114, 47, 109,
+              97, 112, 47, 119, 104, 105, 108, 101, 47, 119, 104, 105, 108, 101,
+              95, 99, 111, 110, 116, 101, 120, 116
             ]
           }
         },
@@ -7258,42 +7047,9 @@
           },
           "frame_name": {
             "s": [
-              80,
-              114,
-              101,
-              112,
-              114,
-              111,
-              99,
-              101,
-              115,
-              115,
-              111,
-              114,
-              47,
-              109,
-              97,
-              112,
-              47,
-              119,
-              104,
-              105,
-              108,
-              101,
-              47,
-              119,
-              104,
-              105,
-              108,
-              101,
-              95,
-              99,
-              111,
-              110,
-              116,
-              101,
-              120,
-              116
+              80, 114, 101, 112, 114, 111, 99, 101, 115, 115, 111, 114, 47, 109,
+              97, 112, 47, 119, 104, 105, 108, 101, 47, 119, 104, 105, 108, 101,
+              95, 99, 111, 110, 116, 101, 120, 116
             ]
           }
         },
@@ -7301,9 +7057,7 @@
         "op": "Enter"
       },
       {
-        "input": [
-          "Preprocessor/map/while/Less"
-        ],
+        "input": ["Preprocessor/map/while/Less"],
         "attr": {},
         "name": "Preprocessor/map/while/LoopCond",
         "op": "LoopCond"
@@ -7335,9 +7089,7 @@
         "op": "Switch"
       },
       {
-        "input": [
-          "Preprocessor/map/while/Switch:1"
-        ],
+        "input": ["Preprocessor/map/while/Switch:1"],
         "attr": {
           "T": {
             "type": 3
@@ -7347,9 +7099,7 @@
         "op": "Identity"
       },
       {
-        "input": [
-          "Preprocessor/map/while/Switch_1"
-        ],
+        "input": ["Preprocessor/map/while/Switch_1"],
         "attr": {
           "T": {
             "type": 1
@@ -7373,17 +7123,13 @@
         "op": "TensorArrayReadV3"
       },
       {
-        "input": [
-          "^Preprocessor/map/while/Identity"
-        ],
+        "input": ["^Preprocessor/map/while/Identity"],
         "attr": {
           "value": {
             "tensor": {
               "floatVal": [],
               "doubleVal": [],
-              "intVal": [
-                0
-              ],
+              "intVal": [0],
               "stringVal": [],
               "scomplexVal": [],
               "int64Val": [],
@@ -7404,9 +7150,7 @@
         "op": "Const"
       },
       {
-        "input": [
-          "^Preprocessor/map/while/Identity"
-        ],
+        "input": ["^Preprocessor/map/while/Identity"],
         "attr": {
           "dtype": {
             "type": 3
@@ -7437,17 +7181,13 @@
         "op": "Const"
       },
       {
-        "input": [
-          "^Preprocessor/map/while/Identity"
-        ],
+        "input": ["^Preprocessor/map/while/Identity"],
         "attr": {
           "value": {
             "tensor": {
               "floatVal": [],
               "doubleVal": [],
-              "intVal": [
-                1
-              ],
+              "intVal": [1],
               "stringVal": [],
               "scomplexVal": [],
               "int64Val": [],
@@ -7536,9 +7276,7 @@
         "op": "ResizeBilinear"
       },
       {
-        "input": [
-          "Preprocessor/map/while/add"
-        ],
+        "input": ["Preprocessor/map/while/add"],
         "attr": {
           "T": {
             "type": 3
@@ -7577,16 +7315,12 @@
         "op": "TensorArrayGatherV3"
       },
       {
-        "input": [
-          "Preprocessor/map/while/ResizeImage/ResizeBilinear"
-        ],
+        "input": ["Preprocessor/map/while/ResizeImage/ResizeBilinear"],
         "attr": {
           "squeeze_dims": {
             "list": {
               "s": [],
-              "i": [
-                "0"
-              ],
+              "i": ["0"],
               "f": [],
               "b": [],
               "type": [],
@@ -7631,10 +7365,7 @@
         "op": "TensorArrayWriteV3"
       },
       {
-        "input": [
-          "Preprocessor/mul",
-          "Preprocessor/sub/y"
-        ],
+        "input": ["Preprocessor/mul", "Preprocessor/sub/y"],
         "attr": {
           "T": {
             "type": 1
@@ -7644,9 +7375,7 @@
         "op": "Sub"
       },
       {
-        "input": [
-          "Preprocessor/map/while/TensorArrayWrite/TensorArrayWriteV3"
-        ],
+        "input": ["Preprocessor/map/while/TensorArrayWrite/TensorArrayWriteV3"],
         "attr": {
           "T": {
             "type": 1
@@ -7665,22 +7394,12 @@
             "b": true
           },
           "padding": {
-            "s": [
-              83,
-              65,
-              77,
-              69
-            ]
+            "s": [83, 65, 77, 69]
           },
           "dilations": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -7693,22 +7412,12 @@
             "type": 1
           },
           "data_format": {
-            "s": [
-              78,
-              72,
-              87,
-              67
-            ]
+            "s": [78, 72, 87, 67]
           },
           "strides": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "2",
-                "2",
-                "1"
-              ],
+              "i": ["1", "2", "2", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -7755,12 +7464,7 @@
           "dilations": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -7770,33 +7474,18 @@
             }
           },
           "padding": {
-            "s": [
-              83,
-              65,
-              77,
-              69
-            ]
+            "s": [83, 65, 77, 69]
           },
           "T": {
             "type": 1
           },
           "data_format": {
-            "s": [
-              78,
-              72,
-              87,
-              67
-            ]
+            "s": [78, 72, 87, 67]
           },
           "strides": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -7856,12 +7545,7 @@
           "dilations": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -7874,22 +7558,12 @@
             "type": 1
           },
           "data_format": {
-            "s": [
-              78,
-              72,
-              87,
-              67
-            ]
+            "s": [78, 72, 87, 67]
           },
           "strides": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -7902,12 +7576,7 @@
             "b": true
           },
           "padding": {
-            "s": [
-              83,
-              65,
-              77,
-              69
-            ]
+            "s": [83, 65, 77, 69]
           }
         },
         "name": "FeatureExtractor/MobilenetV2/expanded_conv/project/BatchNorm/batchnorm/mul_1",
@@ -7933,22 +7602,12 @@
         ],
         "attr": {
           "padding": {
-            "s": [
-              83,
-              65,
-              77,
-              69
-            ]
+            "s": [83, 65, 77, 69]
           },
           "dilations": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -7963,12 +7622,7 @@
           "strides": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -7978,12 +7632,7 @@
             }
           },
           "data_format": {
-            "s": [
-              78,
-              72,
-              87,
-              67
-            ]
+            "s": [78, 72, 87, 67]
           },
           "use_cudnn_on_gpu": {
             "b": true
@@ -8026,12 +7675,7 @@
           "dilations": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -8041,33 +7685,18 @@
             }
           },
           "padding": {
-            "s": [
-              83,
-              65,
-              77,
-              69
-            ]
+            "s": [83, 65, 77, 69]
           },
           "T": {
             "type": 1
           },
           "data_format": {
-            "s": [
-              78,
-              72,
-              87,
-              67
-            ]
+            "s": [78, 72, 87, 67]
           },
           "strides": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "2",
-                "2",
-                "1"
-              ],
+              "i": ["1", "2", "2", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -8125,22 +7754,12 @@
         ],
         "attr": {
           "data_format": {
-            "s": [
-              78,
-              72,
-              87,
-              67
-            ]
+            "s": [78, 72, 87, 67]
           },
           "strides": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -8153,22 +7772,12 @@
             "b": true
           },
           "padding": {
-            "s": [
-              83,
-              65,
-              77,
-              69
-            ]
+            "s": [83, 65, 77, 69]
           },
           "dilations": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -8206,12 +7815,7 @@
           "dilations": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -8226,12 +7830,7 @@
           "strides": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -8241,23 +7840,13 @@
             }
           },
           "data_format": {
-            "s": [
-              78,
-              72,
-              87,
-              67
-            ]
+            "s": [78, 72, 87, 67]
           },
           "use_cudnn_on_gpu": {
             "b": true
           },
           "padding": {
-            "s": [
-              83,
-              65,
-              77,
-              69
-            ]
+            "s": [83, 65, 77, 69]
           }
         },
         "name": "FeatureExtractor/MobilenetV2/expanded_conv_2/expand/BatchNorm/batchnorm/mul_1",
@@ -8295,22 +7884,12 @@
         ],
         "attr": {
           "padding": {
-            "s": [
-              83,
-              65,
-              77,
-              69
-            ]
+            "s": [83, 65, 77, 69]
           },
           "dilations": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -8325,12 +7904,7 @@
           "strides": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -8340,12 +7914,7 @@
             }
           },
           "data_format": {
-            "s": [
-              78,
-              72,
-              87,
-              67
-            ]
+            "s": [78, 72, 87, 67]
           }
         },
         "name": "FeatureExtractor/MobilenetV2/expanded_conv_2/depthwise/depthwise",
@@ -8398,12 +7967,7 @@
           "dilations": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -8418,12 +7982,7 @@
           "strides": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -8433,23 +7992,13 @@
             }
           },
           "data_format": {
-            "s": [
-              78,
-              72,
-              87,
-              67
-            ]
+            "s": [78, 72, 87, 67]
           },
           "use_cudnn_on_gpu": {
             "b": true
           },
           "padding": {
-            "s": [
-              83,
-              65,
-              77,
-              69
-            ]
+            "s": [83, 65, 77, 69]
           }
         },
         "name": "FeatureExtractor/MobilenetV2/expanded_conv_2/project/BatchNorm/batchnorm/mul_1",
@@ -8499,12 +8048,7 @@
           "dilations": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -8519,12 +8063,7 @@
           "strides": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -8534,23 +8073,13 @@
             }
           },
           "data_format": {
-            "s": [
-              78,
-              72,
-              87,
-              67
-            ]
+            "s": [78, 72, 87, 67]
           },
           "use_cudnn_on_gpu": {
             "b": true
           },
           "padding": {
-            "s": [
-              83,
-              65,
-              77,
-              69
-            ]
+            "s": [83, 65, 77, 69]
           }
         },
         "name": "FeatureExtractor/MobilenetV2/expanded_conv_3/expand/BatchNorm/batchnorm/mul_1",
@@ -8588,22 +8117,12 @@
         ],
         "attr": {
           "data_format": {
-            "s": [
-              78,
-              72,
-              87,
-              67
-            ]
+            "s": [78, 72, 87, 67]
           },
           "strides": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "2",
-                "2",
-                "1"
-              ],
+              "i": ["1", "2", "2", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -8613,22 +8132,12 @@
             }
           },
           "padding": {
-            "s": [
-              83,
-              65,
-              77,
-              69
-            ]
+            "s": [83, 65, 77, 69]
           },
           "dilations": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -8691,12 +8200,7 @@
           "dilations": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -8711,12 +8215,7 @@
           "strides": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -8726,23 +8225,13 @@
             }
           },
           "data_format": {
-            "s": [
-              78,
-              72,
-              87,
-              67
-            ]
+            "s": [78, 72, 87, 67]
           },
           "use_cudnn_on_gpu": {
             "b": true
           },
           "padding": {
-            "s": [
-              83,
-              65,
-              77,
-              69
-            ]
+            "s": [83, 65, 77, 69]
           }
         },
         "name": "FeatureExtractor/MobilenetV2/expanded_conv_3/project/BatchNorm/batchnorm/mul_1",
@@ -8768,22 +8257,12 @@
         ],
         "attr": {
           "padding": {
-            "s": [
-              83,
-              65,
-              77,
-              69
-            ]
+            "s": [83, 65, 77, 69]
           },
           "dilations": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -8796,22 +8275,12 @@
             "type": 1
           },
           "data_format": {
-            "s": [
-              78,
-              72,
-              87,
-              67
-            ]
+            "s": [78, 72, 87, 67]
           },
           "strides": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -8862,22 +8331,12 @@
             "type": 1
           },
           "data_format": {
-            "s": [
-              78,
-              72,
-              87,
-              67
-            ]
+            "s": [78, 72, 87, 67]
           },
           "strides": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -8889,12 +8348,7 @@
           "dilations": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -8904,12 +8358,7 @@
             }
           },
           "padding": {
-            "s": [
-              83,
-              65,
-              77,
-              69
-            ]
+            "s": [83, 65, 77, 69]
           }
         },
         "name": "FeatureExtractor/MobilenetV2/expanded_conv_4/depthwise/depthwise",
@@ -8962,12 +8411,7 @@
           "dilations": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -8982,12 +8426,7 @@
           "strides": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -8997,23 +8436,13 @@
             }
           },
           "data_format": {
-            "s": [
-              78,
-              72,
-              87,
-              67
-            ]
+            "s": [78, 72, 87, 67]
           },
           "use_cudnn_on_gpu": {
             "b": true
           },
           "padding": {
-            "s": [
-              83,
-              65,
-              77,
-              69
-            ]
+            "s": [83, 65, 77, 69]
           }
         },
         "name": "FeatureExtractor/MobilenetV2/expanded_conv_4/project/BatchNorm/batchnorm/mul_1",
@@ -9063,12 +8492,7 @@
           "strides": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -9078,33 +8502,18 @@
             }
           },
           "data_format": {
-            "s": [
-              78,
-              72,
-              87,
-              67
-            ]
+            "s": [78, 72, 87, 67]
           },
           "use_cudnn_on_gpu": {
             "b": true
           },
           "padding": {
-            "s": [
-              83,
-              65,
-              77,
-              69
-            ]
+            "s": [83, 65, 77, 69]
           },
           "dilations": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -9157,12 +8566,7 @@
           "strides": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -9172,30 +8576,15 @@
             }
           },
           "data_format": {
-            "s": [
-              78,
-              72,
-              87,
-              67
-            ]
+            "s": [78, 72, 87, 67]
           },
           "padding": {
-            "s": [
-              83,
-              65,
-              77,
-              69
-            ]
+            "s": [83, 65, 77, 69]
           },
           "dilations": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -9255,12 +8644,7 @@
           "dilations": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -9275,12 +8659,7 @@
           "strides": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -9290,23 +8669,13 @@
             }
           },
           "data_format": {
-            "s": [
-              78,
-              72,
-              87,
-              67
-            ]
+            "s": [78, 72, 87, 67]
           },
           "use_cudnn_on_gpu": {
             "b": true
           },
           "padding": {
-            "s": [
-              83,
-              65,
-              77,
-              69
-            ]
+            "s": [83, 65, 77, 69]
           }
         },
         "name": "FeatureExtractor/MobilenetV2/expanded_conv_5/project/BatchNorm/batchnorm/mul_1",
@@ -9356,12 +8725,7 @@
           "dilations": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -9376,12 +8740,7 @@
           "strides": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -9391,23 +8750,13 @@
             }
           },
           "data_format": {
-            "s": [
-              78,
-              72,
-              87,
-              67
-            ]
+            "s": [78, 72, 87, 67]
           },
           "use_cudnn_on_gpu": {
             "b": true
           },
           "padding": {
-            "s": [
-              83,
-              65,
-              77,
-              69
-            ]
+            "s": [83, 65, 77, 69]
           }
         },
         "name": "FeatureExtractor/MobilenetV2/expanded_conv_6/expand/BatchNorm/batchnorm/mul_1",
@@ -9447,12 +8796,7 @@
           "dilations": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -9462,33 +8806,18 @@
             }
           },
           "padding": {
-            "s": [
-              83,
-              65,
-              77,
-              69
-            ]
+            "s": [83, 65, 77, 69]
           },
           "T": {
             "type": 1
           },
           "data_format": {
-            "s": [
-              78,
-              72,
-              87,
-              67
-            ]
+            "s": [78, 72, 87, 67]
           },
           "strides": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "2",
-                "2",
-                "1"
-              ],
+              "i": ["1", "2", "2", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -9548,12 +8877,7 @@
           "dilations": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -9566,22 +8890,12 @@
             "type": 1
           },
           "data_format": {
-            "s": [
-              78,
-              72,
-              87,
-              67
-            ]
+            "s": [78, 72, 87, 67]
           },
           "strides": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -9594,12 +8908,7 @@
             "b": true
           },
           "padding": {
-            "s": [
-              83,
-              65,
-              77,
-              69
-            ]
+            "s": [83, 65, 77, 69]
           }
         },
         "name": "FeatureExtractor/MobilenetV2/expanded_conv_6/project/BatchNorm/batchnorm/mul_1",
@@ -9627,12 +8936,7 @@
           "dilations": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -9645,22 +8949,12 @@
             "type": 1
           },
           "data_format": {
-            "s": [
-              78,
-              72,
-              87,
-              67
-            ]
+            "s": [78, 72, 87, 67]
           },
           "strides": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -9673,12 +8967,7 @@
             "b": true
           },
           "padding": {
-            "s": [
-              83,
-              65,
-              77,
-              69
-            ]
+            "s": [83, 65, 77, 69]
           }
         },
         "name": "FeatureExtractor/MobilenetV2/expanded_conv_7/expand/BatchNorm/batchnorm/mul_1",
@@ -9719,22 +9008,12 @@
             "type": 1
           },
           "data_format": {
-            "s": [
-              78,
-              72,
-              87,
-              67
-            ]
+            "s": [78, 72, 87, 67]
           },
           "strides": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -9746,12 +9025,7 @@
           "dilations": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -9761,12 +9035,7 @@
             }
           },
           "padding": {
-            "s": [
-              83,
-              65,
-              77,
-              69
-            ]
+            "s": [83, 65, 77, 69]
           }
         },
         "name": "FeatureExtractor/MobilenetV2/expanded_conv_7/depthwise/depthwise",
@@ -9817,22 +9086,12 @@
         ],
         "attr": {
           "padding": {
-            "s": [
-              83,
-              65,
-              77,
-              69
-            ]
+            "s": [83, 65, 77, 69]
           },
           "dilations": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -9847,12 +9106,7 @@
           "strides": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -9862,12 +9116,7 @@
             }
           },
           "data_format": {
-            "s": [
-              78,
-              72,
-              87,
-              67
-            ]
+            "s": [78, 72, 87, 67]
           },
           "use_cudnn_on_gpu": {
             "b": true
@@ -9918,22 +9167,12 @@
         ],
         "attr": {
           "padding": {
-            "s": [
-              83,
-              65,
-              77,
-              69
-            ]
+            "s": [83, 65, 77, 69]
           },
           "dilations": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -9948,12 +9187,7 @@
           "strides": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -9963,12 +9197,7 @@
             }
           },
           "data_format": {
-            "s": [
-              78,
-              72,
-              87,
-              67
-            ]
+            "s": [78, 72, 87, 67]
           },
           "use_cudnn_on_gpu": {
             "b": true
@@ -10011,12 +9240,7 @@
           "strides": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -10026,30 +9250,15 @@
             }
           },
           "data_format": {
-            "s": [
-              78,
-              72,
-              87,
-              67
-            ]
+            "s": [78, 72, 87, 67]
           },
           "padding": {
-            "s": [
-              83,
-              65,
-              77,
-              69
-            ]
+            "s": [83, 65, 77, 69]
           },
           "dilations": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -10112,12 +9321,7 @@
           "dilations": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -10130,22 +9334,12 @@
             "type": 1
           },
           "data_format": {
-            "s": [
-              78,
-              72,
-              87,
-              67
-            ]
+            "s": [78, 72, 87, 67]
           },
           "strides": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -10158,12 +9352,7 @@
             "b": true
           },
           "padding": {
-            "s": [
-              83,
-              65,
-              77,
-              69
-            ]
+            "s": [83, 65, 77, 69]
           }
         },
         "name": "FeatureExtractor/MobilenetV2/expanded_conv_8/project/BatchNorm/batchnorm/mul_1",
@@ -10211,22 +9400,12 @@
         ],
         "attr": {
           "data_format": {
-            "s": [
-              78,
-              72,
-              87,
-              67
-            ]
+            "s": [78, 72, 87, 67]
           },
           "strides": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -10239,22 +9418,12 @@
             "b": true
           },
           "padding": {
-            "s": [
-              83,
-              65,
-              77,
-              69
-            ]
+            "s": [83, 65, 77, 69]
           },
           "dilations": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -10307,12 +9476,7 @@
           "strides": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -10322,22 +9486,12 @@
             }
           },
           "data_format": {
-            "s": [
-              78,
-              72,
-              87,
-              67
-            ]
+            "s": [78, 72, 87, 67]
           },
           "dilations": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -10347,12 +9501,7 @@
             }
           },
           "padding": {
-            "s": [
-              83,
-              65,
-              77,
-              69
-            ]
+            "s": [83, 65, 77, 69]
           }
         },
         "name": "FeatureExtractor/MobilenetV2/expanded_conv_9/depthwise/depthwise",
@@ -10406,22 +9555,12 @@
             "type": 1
           },
           "data_format": {
-            "s": [
-              78,
-              72,
-              87,
-              67
-            ]
+            "s": [78, 72, 87, 67]
           },
           "strides": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -10434,22 +9573,12 @@
             "b": true
           },
           "padding": {
-            "s": [
-              83,
-              65,
-              77,
-              69
-            ]
+            "s": [83, 65, 77, 69]
           },
           "dilations": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -10506,12 +9635,7 @@
           "dilations": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -10524,22 +9648,12 @@
             "type": 1
           },
           "data_format": {
-            "s": [
-              78,
-              72,
-              87,
-              67
-            ]
+            "s": [78, 72, 87, 67]
           },
           "strides": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -10552,12 +9666,7 @@
             "b": true
           },
           "padding": {
-            "s": [
-              83,
-              65,
-              77,
-              69
-            ]
+            "s": [83, 65, 77, 69]
           }
         },
         "name": "FeatureExtractor/MobilenetV2/expanded_conv_10/expand/BatchNorm/batchnorm/mul_1",
@@ -10597,12 +9706,7 @@
           "dilations": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -10612,33 +9716,18 @@
             }
           },
           "padding": {
-            "s": [
-              83,
-              65,
-              77,
-              69
-            ]
+            "s": [83, 65, 77, 69]
           },
           "T": {
             "type": 1
           },
           "data_format": {
-            "s": [
-              78,
-              72,
-              87,
-              67
-            ]
+            "s": [78, 72, 87, 67]
           },
           "strides": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -10699,22 +9788,12 @@
             "type": 1
           },
           "data_format": {
-            "s": [
-              78,
-              72,
-              87,
-              67
-            ]
+            "s": [78, 72, 87, 67]
           },
           "strides": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -10727,22 +9806,12 @@
             "b": true
           },
           "padding": {
-            "s": [
-              83,
-              65,
-              77,
-              69
-            ]
+            "s": [83, 65, 77, 69]
           },
           "dilations": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -10780,12 +9849,7 @@
           "strides": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -10795,33 +9859,18 @@
             }
           },
           "data_format": {
-            "s": [
-              78,
-              72,
-              87,
-              67
-            ]
+            "s": [78, 72, 87, 67]
           },
           "use_cudnn_on_gpu": {
             "b": true
           },
           "padding": {
-            "s": [
-              83,
-              65,
-              77,
-              69
-            ]
+            "s": [83, 65, 77, 69]
           },
           "dilations": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -10868,12 +9917,7 @@
           "dilations": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -10883,33 +9927,18 @@
             }
           },
           "padding": {
-            "s": [
-              83,
-              65,
-              77,
-              69
-            ]
+            "s": [83, 65, 77, 69]
           },
           "T": {
             "type": 1
           },
           "data_format": {
-            "s": [
-              78,
-              72,
-              87,
-              67
-            ]
+            "s": [78, 72, 87, 67]
           },
           "strides": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -10967,22 +9996,12 @@
         ],
         "attr": {
           "padding": {
-            "s": [
-              83,
-              65,
-              77,
-              69
-            ]
+            "s": [83, 65, 77, 69]
           },
           "dilations": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -10997,12 +10016,7 @@
           "strides": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -11012,12 +10026,7 @@
             }
           },
           "data_format": {
-            "s": [
-              78,
-              72,
-              87,
-              67
-            ]
+            "s": [78, 72, 87, 67]
           },
           "use_cudnn_on_gpu": {
             "b": true
@@ -11073,12 +10082,7 @@
           "strides": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -11088,33 +10092,18 @@
             }
           },
           "data_format": {
-            "s": [
-              78,
-              72,
-              87,
-              67
-            ]
+            "s": [78, 72, 87, 67]
           },
           "use_cudnn_on_gpu": {
             "b": true
           },
           "padding": {
-            "s": [
-              83,
-              65,
-              77,
-              69
-            ]
+            "s": [83, 65, 77, 69]
           },
           "dilations": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -11159,22 +10148,12 @@
         ],
         "attr": {
           "padding": {
-            "s": [
-              83,
-              65,
-              77,
-              69
-            ]
+            "s": [83, 65, 77, 69]
           },
           "dilations": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -11189,12 +10168,7 @@
           "strides": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -11204,12 +10178,7 @@
             }
           },
           "data_format": {
-            "s": [
-              78,
-              72,
-              87,
-              67
-            ]
+            "s": [78, 72, 87, 67]
           }
         },
         "name": "FeatureExtractor/MobilenetV2/expanded_conv_12/depthwise/depthwise",
@@ -11260,22 +10229,12 @@
         ],
         "attr": {
           "data_format": {
-            "s": [
-              78,
-              72,
-              87,
-              67
-            ]
+            "s": [78, 72, 87, 67]
           },
           "strides": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -11288,22 +10247,12 @@
             "b": true
           },
           "padding": {
-            "s": [
-              83,
-              65,
-              77,
-              69
-            ]
+            "s": [83, 65, 77, 69]
           },
           "dilations": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -11364,22 +10313,12 @@
             "b": true
           },
           "padding": {
-            "s": [
-              83,
-              65,
-              77,
-              69
-            ]
+            "s": [83, 65, 77, 69]
           },
           "dilations": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -11394,12 +10333,7 @@
           "strides": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -11409,12 +10343,7 @@
             }
           },
           "data_format": {
-            "s": [
-              78,
-              72,
-              87,
-              67
-            ]
+            "s": [78, 72, 87, 67]
           }
         },
         "name": "FeatureExtractor/MobilenetV2/expanded_conv_13/expand/BatchNorm/batchnorm/mul_1",
@@ -11455,22 +10384,12 @@
             "b": true
           },
           "padding": {
-            "s": [
-              83,
-              65,
-              77,
-              69
-            ]
+            "s": [83, 65, 77, 69]
           },
           "dilations": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -11483,22 +10402,12 @@
             "type": 1
           },
           "data_format": {
-            "s": [
-              78,
-              72,
-              87,
-              67
-            ]
+            "s": [78, 72, 87, 67]
           },
           "strides": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -11520,12 +10429,7 @@
           "dilations": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -11540,12 +10444,7 @@
           "strides": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -11555,32 +10454,20 @@
             }
           },
           "data_format": {
-            "s": [
-              78,
-              72,
-              87,
-              67
-            ]
+            "s": [78, 72, 87, 67]
           },
           "use_cudnn_on_gpu": {
             "b": true
           },
           "padding": {
-            "s": [
-              83,
-              65,
-              77,
-              69
-            ]
+            "s": [83, 65, 77, 69]
           }
         },
         "name": "BoxPredictor_0/ClassPredictor/Conv2D",
         "op": "Conv2D"
       },
       {
-        "input": [
-          "FeatureExtractor/MobilenetV2/expanded_conv_13/expand/Relu6"
-        ],
+        "input": ["FeatureExtractor/MobilenetV2/expanded_conv_13/expand/Relu6"],
         "attr": {
           "T": {
             "type": 1
@@ -11601,12 +10488,7 @@
           "strides": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "2",
-                "2",
-                "1"
-              ],
+              "i": ["1", "2", "2", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -11616,30 +10498,15 @@
             }
           },
           "data_format": {
-            "s": [
-              78,
-              72,
-              87,
-              67
-            ]
+            "s": [78, 72, 87, 67]
           },
           "padding": {
-            "s": [
-              83,
-              65,
-              77,
-              69
-            ]
+            "s": [83, 65, 77, 69]
           },
           "dilations": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -11665,12 +10532,7 @@
             "type": 1
           },
           "data_format": {
-            "s": [
-              78,
-              72,
-              87,
-              67
-            ]
+            "s": [78, 72, 87, 67]
           }
         },
         "name": "BoxPredictor_0/BoxEncodingPredictor/BiasAdd",
@@ -11686,12 +10548,7 @@
             "type": 1
           },
           "data_format": {
-            "s": [
-              78,
-              72,
-              87,
-              67
-            ]
+            "s": [78, 72, 87, 67]
           }
         },
         "name": "BoxPredictor_0/ClassPredictor/BiasAdd",
@@ -11851,22 +10708,12 @@
             "b": true
           },
           "padding": {
-            "s": [
-              83,
-              65,
-              77,
-              69
-            ]
+            "s": [83, 65, 77, 69]
           },
           "dilations": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -11881,12 +10728,7 @@
           "strides": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -11896,12 +10738,7 @@
             }
           },
           "data_format": {
-            "s": [
-              78,
-              72,
-              87,
-              67
-            ]
+            "s": [78, 72, 87, 67]
           }
         },
         "name": "FeatureExtractor/MobilenetV2/expanded_conv_13/project/BatchNorm/batchnorm/mul_1",
@@ -11932,12 +10769,7 @@
           "strides": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -11947,33 +10779,18 @@
             }
           },
           "data_format": {
-            "s": [
-              78,
-              72,
-              87,
-              67
-            ]
+            "s": [78, 72, 87, 67]
           },
           "use_cudnn_on_gpu": {
             "b": true
           },
           "padding": {
-            "s": [
-              83,
-              65,
-              77,
-              69
-            ]
+            "s": [83, 65, 77, 69]
           },
           "dilations": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -12020,12 +10837,7 @@
           "dilations": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -12035,12 +10847,7 @@
             }
           },
           "padding": {
-            "s": [
-              83,
-              65,
-              77,
-              69
-            ]
+            "s": [83, 65, 77, 69]
           },
           "T": {
             "type": 1
@@ -12048,12 +10855,7 @@
           "strides": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -12063,12 +10865,7 @@
             }
           },
           "data_format": {
-            "s": [
-              78,
-              72,
-              87,
-              67
-            ]
+            "s": [78, 72, 87, 67]
           }
         },
         "name": "FeatureExtractor/MobilenetV2/expanded_conv_14/depthwise/depthwise",
@@ -12121,12 +10918,7 @@
           "dilations": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -12141,12 +10933,7 @@
           "strides": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -12156,23 +10943,13 @@
             }
           },
           "data_format": {
-            "s": [
-              78,
-              72,
-              87,
-              67
-            ]
+            "s": [78, 72, 87, 67]
           },
           "use_cudnn_on_gpu": {
             "b": true
           },
           "padding": {
-            "s": [
-              83,
-              65,
-              77,
-              69
-            ]
+            "s": [83, 65, 77, 69]
           }
         },
         "name": "FeatureExtractor/MobilenetV2/expanded_conv_14/project/BatchNorm/batchnorm/mul_1",
@@ -12222,12 +10999,7 @@
           "dilations": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -12242,12 +11014,7 @@
           "strides": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -12257,23 +11024,13 @@
             }
           },
           "data_format": {
-            "s": [
-              78,
-              72,
-              87,
-              67
-            ]
+            "s": [78, 72, 87, 67]
           },
           "use_cudnn_on_gpu": {
             "b": true
           },
           "padding": {
-            "s": [
-              83,
-              65,
-              77,
-              69
-            ]
+            "s": [83, 65, 77, 69]
           }
         },
         "name": "FeatureExtractor/MobilenetV2/expanded_conv_15/expand/BatchNorm/batchnorm/mul_1",
@@ -12311,22 +11068,12 @@
         ],
         "attr": {
           "data_format": {
-            "s": [
-              78,
-              72,
-              87,
-              67
-            ]
+            "s": [78, 72, 87, 67]
           },
           "strides": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -12338,12 +11085,7 @@
           "dilations": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -12353,12 +11095,7 @@
             }
           },
           "padding": {
-            "s": [
-              83,
-              65,
-              77,
-              69
-            ]
+            "s": [83, 65, 77, 69]
           },
           "T": {
             "type": 1
@@ -12414,12 +11151,7 @@
           "dilations": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -12432,22 +11164,12 @@
             "type": 1
           },
           "data_format": {
-            "s": [
-              78,
-              72,
-              87,
-              67
-            ]
+            "s": [78, 72, 87, 67]
           },
           "strides": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -12460,12 +11182,7 @@
             "b": true
           },
           "padding": {
-            "s": [
-              83,
-              65,
-              77,
-              69
-            ]
+            "s": [83, 65, 77, 69]
           }
         },
         "name": "FeatureExtractor/MobilenetV2/expanded_conv_15/project/BatchNorm/batchnorm/mul_1",
@@ -12515,12 +11232,7 @@
           "dilations": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -12533,22 +11245,12 @@
             "type": 1
           },
           "data_format": {
-            "s": [
-              78,
-              72,
-              87,
-              67
-            ]
+            "s": [78, 72, 87, 67]
           },
           "strides": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -12561,12 +11263,7 @@
             "b": true
           },
           "padding": {
-            "s": [
-              83,
-              65,
-              77,
-              69
-            ]
+            "s": [83, 65, 77, 69]
           }
         },
         "name": "FeatureExtractor/MobilenetV2/expanded_conv_16/expand/BatchNorm/batchnorm/mul_1",
@@ -12609,12 +11306,7 @@
           "strides": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -12624,30 +11316,15 @@
             }
           },
           "data_format": {
-            "s": [
-              78,
-              72,
-              87,
-              67
-            ]
+            "s": [78, 72, 87, 67]
           },
           "padding": {
-            "s": [
-              83,
-              65,
-              77,
-              69
-            ]
+            "s": [83, 65, 77, 69]
           },
           "dilations": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -12708,22 +11385,12 @@
             "b": true
           },
           "padding": {
-            "s": [
-              83,
-              65,
-              77,
-              69
-            ]
+            "s": [83, 65, 77, 69]
           },
           "dilations": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -12736,22 +11403,12 @@
             "type": 1
           },
           "data_format": {
-            "s": [
-              78,
-              72,
-              87,
-              67
-            ]
+            "s": [78, 72, 87, 67]
           },
           "strides": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -12784,22 +11441,12 @@
         ],
         "attr": {
           "padding": {
-            "s": [
-              83,
-              65,
-              77,
-              69
-            ]
+            "s": [83, 65, 77, 69]
           },
           "dilations": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -12812,22 +11459,12 @@
             "type": 1
           },
           "data_format": {
-            "s": [
-              78,
-              72,
-              87,
-              67
-            ]
+            "s": [78, 72, 87, 67]
           },
           "strides": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -12875,22 +11512,12 @@
         ],
         "attr": {
           "padding": {
-            "s": [
-              83,
-              65,
-              77,
-              69
-            ]
+            "s": [83, 65, 77, 69]
           },
           "dilations": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -12903,22 +11530,12 @@
             "type": 1
           },
           "data_format": {
-            "s": [
-              78,
-              72,
-              87,
-              67
-            ]
+            "s": [78, 72, 87, 67]
           },
           "strides": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -12944,22 +11561,12 @@
             "b": true
           },
           "padding": {
-            "s": [
-              83,
-              65,
-              77,
-              69
-            ]
+            "s": [83, 65, 77, 69]
           },
           "dilations": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -12972,22 +11579,12 @@
             "type": 1
           },
           "data_format": {
-            "s": [
-              78,
-              72,
-              87,
-              67
-            ]
+            "s": [78, 72, 87, 67]
           },
           "strides": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -13001,9 +11598,7 @@
         "op": "Conv2D"
       },
       {
-        "input": [
-          "FeatureExtractor/MobilenetV2/Conv_1/Relu6"
-        ],
+        "input": ["FeatureExtractor/MobilenetV2/Conv_1/Relu6"],
         "attr": {
           "T": {
             "type": 1
@@ -13022,22 +11617,12 @@
         ],
         "attr": {
           "padding": {
-            "s": [
-              83,
-              65,
-              77,
-              69
-            ]
+            "s": [83, 65, 77, 69]
           },
           "dilations": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -13052,12 +11637,7 @@
           "strides": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -13067,12 +11647,7 @@
             }
           },
           "data_format": {
-            "s": [
-              78,
-              72,
-              87,
-              67
-            ]
+            "s": [78, 72, 87, 67]
           },
           "use_cudnn_on_gpu": {
             "b": true
@@ -13091,12 +11666,7 @@
             "type": 1
           },
           "data_format": {
-            "s": [
-              78,
-              72,
-              87,
-              67
-            ]
+            "s": [78, 72, 87, 67]
           }
         },
         "name": "BoxPredictor_1/BoxEncodingPredictor/BiasAdd",
@@ -13112,12 +11682,7 @@
             "type": 1
           },
           "data_format": {
-            "s": [
-              78,
-              72,
-              87,
-              67
-            ]
+            "s": [78, 72, 87, 67]
           }
         },
         "name": "BoxPredictor_1/ClassPredictor/BiasAdd",
@@ -13261,22 +11826,12 @@
         ],
         "attr": {
           "padding": {
-            "s": [
-              83,
-              65,
-              77,
-              69
-            ]
+            "s": [83, 65, 77, 69]
           },
           "dilations": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -13289,22 +11844,12 @@
             "type": 1
           },
           "data_format": {
-            "s": [
-              78,
-              72,
-              87,
-              67
-            ]
+            "s": [78, 72, 87, 67]
           },
           "strides": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "2",
-                "2",
-                "1"
-              ],
+              "i": ["1", "2", "2", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -13364,12 +11909,7 @@
           "dilations": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -13384,12 +11924,7 @@
           "strides": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -13399,23 +11934,13 @@
             }
           },
           "data_format": {
-            "s": [
-              78,
-              72,
-              87,
-              67
-            ]
+            "s": [78, 72, 87, 67]
           },
           "use_cudnn_on_gpu": {
             "b": true
           },
           "padding": {
-            "s": [
-              83,
-              65,
-              77,
-              69
-            ]
+            "s": [83, 65, 77, 69]
           }
         },
         "name": "FeatureExtractor/MobilenetV2/layer_19_2_Conv2d_2_3x3_s2_512/BatchNorm/batchnorm/mul_1",
@@ -13455,12 +11980,7 @@
           "dilations": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -13473,22 +11993,12 @@
             "type": 1
           },
           "data_format": {
-            "s": [
-              78,
-              72,
-              87,
-              67
-            ]
+            "s": [78, 72, 87, 67]
           },
           "strides": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -13501,12 +12011,7 @@
             "b": true
           },
           "padding": {
-            "s": [
-              83,
-              65,
-              77,
-              69
-            ]
+            "s": [83, 65, 77, 69]
           }
         },
         "name": "BoxPredictor_2/BoxEncodingPredictor/Conv2D",
@@ -13521,12 +12026,7 @@
           "dilations": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -13539,22 +12039,12 @@
             "type": 1
           },
           "data_format": {
-            "s": [
-              78,
-              72,
-              87,
-              67
-            ]
+            "s": [78, 72, 87, 67]
           },
           "strides": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -13567,12 +12057,7 @@
             "b": true
           },
           "padding": {
-            "s": [
-              83,
-              65,
-              77,
-              69
-            ]
+            "s": [83, 65, 77, 69]
           }
         },
         "name": "BoxPredictor_2/ClassPredictor/Conv2D",
@@ -13602,12 +12087,7 @@
           "dilations": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -13620,22 +12100,12 @@
             "type": 1
           },
           "data_format": {
-            "s": [
-              78,
-              72,
-              87,
-              67
-            ]
+            "s": [78, 72, 87, 67]
           },
           "strides": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -13648,12 +12118,7 @@
             "b": true
           },
           "padding": {
-            "s": [
-              83,
-              65,
-              77,
-              69
-            ]
+            "s": [83, 65, 77, 69]
           }
         },
         "name": "FeatureExtractor/MobilenetV2/layer_19_1_Conv2d_3_1x1_128/BatchNorm/batchnorm/mul_1",
@@ -13666,12 +12131,7 @@
         ],
         "attr": {
           "data_format": {
-            "s": [
-              78,
-              72,
-              87,
-              67
-            ]
+            "s": [78, 72, 87, 67]
           },
           "T": {
             "type": 1
@@ -13687,12 +12147,7 @@
         ],
         "attr": {
           "data_format": {
-            "s": [
-              78,
-              72,
-              87,
-              67
-            ]
+            "s": [78, 72, 87, 67]
           },
           "T": {
             "type": 1
@@ -13841,12 +12296,7 @@
           "strides": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "2",
-                "2",
-                "1"
-              ],
+              "i": ["1", "2", "2", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -13856,30 +12306,15 @@
             }
           },
           "data_format": {
-            "s": [
-              78,
-              72,
-              87,
-              67
-            ]
+            "s": [78, 72, 87, 67]
           },
           "padding": {
-            "s": [
-              83,
-              65,
-              77,
-              69
-            ]
+            "s": [83, 65, 77, 69]
           },
           "dilations": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -13942,12 +12377,7 @@
           "dilations": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -13960,22 +12390,12 @@
             "type": 1
           },
           "data_format": {
-            "s": [
-              78,
-              72,
-              87,
-              67
-            ]
+            "s": [78, 72, 87, 67]
           },
           "strides": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -13988,12 +12408,7 @@
             "b": true
           },
           "padding": {
-            "s": [
-              83,
-              65,
-              77,
-              69
-            ]
+            "s": [83, 65, 77, 69]
           }
         },
         "name": "FeatureExtractor/MobilenetV2/layer_19_2_Conv2d_3_3x3_s2_256/BatchNorm/batchnorm/mul_1",
@@ -14034,22 +12449,12 @@
             "b": true
           },
           "padding": {
-            "s": [
-              83,
-              65,
-              77,
-              69
-            ]
+            "s": [83, 65, 77, 69]
           },
           "dilations": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -14064,12 +12469,7 @@
           "strides": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -14079,12 +12479,7 @@
             }
           },
           "data_format": {
-            "s": [
-              78,
-              72,
-              87,
-              67
-            ]
+            "s": [78, 72, 87, 67]
           }
         },
         "name": "BoxPredictor_3/BoxEncodingPredictor/Conv2D",
@@ -14099,12 +12494,7 @@
           "dilations": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -14117,22 +12507,12 @@
             "type": 1
           },
           "data_format": {
-            "s": [
-              78,
-              72,
-              87,
-              67
-            ]
+            "s": [78, 72, 87, 67]
           },
           "strides": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -14145,12 +12525,7 @@
             "b": true
           },
           "padding": {
-            "s": [
-              83,
-              65,
-              77,
-              69
-            ]
+            "s": [83, 65, 77, 69]
           }
         },
         "name": "BoxPredictor_3/ClassPredictor/Conv2D",
@@ -14180,12 +12555,7 @@
           "dilations": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -14200,12 +12570,7 @@
           "strides": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -14215,23 +12580,13 @@
             }
           },
           "data_format": {
-            "s": [
-              78,
-              72,
-              87,
-              67
-            ]
+            "s": [78, 72, 87, 67]
           },
           "use_cudnn_on_gpu": {
             "b": true
           },
           "padding": {
-            "s": [
-              83,
-              65,
-              77,
-              69
-            ]
+            "s": [83, 65, 77, 69]
           }
         },
         "name": "FeatureExtractor/MobilenetV2/layer_19_1_Conv2d_4_1x1_128/BatchNorm/batchnorm/mul_1",
@@ -14247,12 +12602,7 @@
             "type": 1
           },
           "data_format": {
-            "s": [
-              78,
-              72,
-              87,
-              67
-            ]
+            "s": [78, 72, 87, 67]
           }
         },
         "name": "BoxPredictor_3/BoxEncodingPredictor/BiasAdd",
@@ -14268,12 +12618,7 @@
             "type": 1
           },
           "data_format": {
-            "s": [
-              78,
-              72,
-              87,
-              67
-            ]
+            "s": [78, 72, 87, 67]
           }
         },
         "name": "BoxPredictor_3/ClassPredictor/BiasAdd",
@@ -14419,12 +12764,7 @@
           "dilations": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -14434,12 +12774,7 @@
             }
           },
           "padding": {
-            "s": [
-              83,
-              65,
-              77,
-              69
-            ]
+            "s": [83, 65, 77, 69]
           },
           "T": {
             "type": 1
@@ -14447,12 +12782,7 @@
           "strides": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "2",
-                "2",
-                "1"
-              ],
+              "i": ["1", "2", "2", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -14462,12 +12792,7 @@
             }
           },
           "data_format": {
-            "s": [
-              78,
-              72,
-              87,
-              67
-            ]
+            "s": [78, 72, 87, 67]
           }
         },
         "name": "FeatureExtractor/MobilenetV2/layer_19_2_Conv2d_4_3x3_s2_256_depthwise/depthwise",
@@ -14520,12 +12845,7 @@
           "dilations": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -14540,12 +12860,7 @@
           "strides": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -14555,23 +12870,13 @@
             }
           },
           "data_format": {
-            "s": [
-              78,
-              72,
-              87,
-              67
-            ]
+            "s": [78, 72, 87, 67]
           },
           "use_cudnn_on_gpu": {
             "b": true
           },
           "padding": {
-            "s": [
-              83,
-              65,
-              77,
-              69
-            ]
+            "s": [83, 65, 77, 69]
           }
         },
         "name": "FeatureExtractor/MobilenetV2/layer_19_2_Conv2d_4_3x3_s2_256/BatchNorm/batchnorm/mul_1",
@@ -14609,22 +12914,12 @@
         ],
         "attr": {
           "padding": {
-            "s": [
-              83,
-              65,
-              77,
-              69
-            ]
+            "s": [83, 65, 77, 69]
           },
           "dilations": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -14637,22 +12932,12 @@
             "type": 1
           },
           "data_format": {
-            "s": [
-              78,
-              72,
-              87,
-              67
-            ]
+            "s": [78, 72, 87, 67]
           },
           "strides": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -14677,12 +12962,7 @@
           "dilations": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -14697,12 +12977,7 @@
           "strides": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -14712,23 +12987,13 @@
             }
           },
           "data_format": {
-            "s": [
-              78,
-              72,
-              87,
-              67
-            ]
+            "s": [78, 72, 87, 67]
           },
           "use_cudnn_on_gpu": {
             "b": true
           },
           "padding": {
-            "s": [
-              83,
-              65,
-              77,
-              69
-            ]
+            "s": [83, 65, 77, 69]
           }
         },
         "name": "BoxPredictor_4/ClassPredictor/Conv2D",
@@ -14756,22 +13021,12 @@
         ],
         "attr": {
           "padding": {
-            "s": [
-              83,
-              65,
-              77,
-              69
-            ]
+            "s": [83, 65, 77, 69]
           },
           "dilations": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -14786,12 +13041,7 @@
           "strides": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -14801,12 +13051,7 @@
             }
           },
           "data_format": {
-            "s": [
-              78,
-              72,
-              87,
-              67
-            ]
+            "s": [78, 72, 87, 67]
           },
           "use_cudnn_on_gpu": {
             "b": true
@@ -14825,12 +13070,7 @@
             "type": 1
           },
           "data_format": {
-            "s": [
-              78,
-              72,
-              87,
-              67
-            ]
+            "s": [78, 72, 87, 67]
           }
         },
         "name": "BoxPredictor_4/BoxEncodingPredictor/BiasAdd",
@@ -14846,12 +13086,7 @@
             "type": 1
           },
           "data_format": {
-            "s": [
-              78,
-              72,
-              87,
-              67
-            ]
+            "s": [78, 72, 87, 67]
           }
         },
         "name": "BoxPredictor_4/ClassPredictor/BiasAdd",
@@ -14997,12 +13232,7 @@
           "dilations": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -15012,33 +13242,18 @@
             }
           },
           "padding": {
-            "s": [
-              83,
-              65,
-              77,
-              69
-            ]
+            "s": [83, 65, 77, 69]
           },
           "T": {
             "type": 1
           },
           "data_format": {
-            "s": [
-              78,
-              72,
-              87,
-              67
-            ]
+            "s": [78, 72, 87, 67]
           },
           "strides": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "2",
-                "2",
-                "1"
-              ],
+              "i": ["1", "2", "2", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -15099,22 +13314,12 @@
             "b": true
           },
           "padding": {
-            "s": [
-              83,
-              65,
-              77,
-              69
-            ]
+            "s": [83, 65, 77, 69]
           },
           "dilations": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -15129,12 +13334,7 @@
           "strides": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -15144,12 +13344,7 @@
             }
           },
           "data_format": {
-            "s": [
-              78,
-              72,
-              87,
-              67
-            ]
+            "s": [78, 72, 87, 67]
           }
         },
         "name": "FeatureExtractor/MobilenetV2/layer_19_2_Conv2d_5_3x3_s2_128/BatchNorm/batchnorm/mul_1",
@@ -15187,22 +13382,12 @@
         ],
         "attr": {
           "padding": {
-            "s": [
-              83,
-              65,
-              77,
-              69
-            ]
+            "s": [83, 65, 77, 69]
           },
           "dilations": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -15217,12 +13402,7 @@
           "strides": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -15232,12 +13412,7 @@
             }
           },
           "data_format": {
-            "s": [
-              78,
-              72,
-              87,
-              67
-            ]
+            "s": [78, 72, 87, 67]
           },
           "use_cudnn_on_gpu": {
             "b": true
@@ -15255,12 +13430,7 @@
           "dilations": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -15275,12 +13445,7 @@
           "strides": {
             "list": {
               "s": [],
-              "i": [
-                "1",
-                "1",
-                "1",
-                "1"
-              ],
+              "i": ["1", "1", "1", "1"],
               "f": [],
               "b": [],
               "type": [],
@@ -15290,23 +13455,13 @@
             }
           },
           "data_format": {
-            "s": [
-              78,
-              72,
-              87,
-              67
-            ]
+            "s": [78, 72, 87, 67]
           },
           "use_cudnn_on_gpu": {
             "b": true
           },
           "padding": {
-            "s": [
-              83,
-              65,
-              77,
-              69
-            ]
+            "s": [83, 65, 77, 69]
           }
         },
         "name": "BoxPredictor_5/ClassPredictor/Conv2D",
@@ -15337,12 +13492,7 @@
             "type": 1
           },
           "data_format": {
-            "s": [
-              78,
-              72,
-              87,
-              67
-            ]
+            "s": [78, 72, 87, 67]
           }
         },
         "name": "BoxPredictor_5/BoxEncodingPredictor/BiasAdd",
@@ -15358,12 +13508,7 @@
             "type": 1
           },
           "data_format": {
-            "s": [
-              78,
-              72,
-              87,
-              67
-            ]
+            "s": [78, 72, 87, 67]
           }
         },
         "name": "BoxPredictor_5/ClassPredictor/BiasAdd",
@@ -15524,16 +13669,12 @@
         "op": "ConcatV2"
       },
       {
-        "input": [
-          "concat"
-        ],
+        "input": ["concat"],
         "attr": {
           "squeeze_dims": {
             "list": {
               "s": [],
-              "i": [
-                "2"
-              ],
+              "i": ["2"],
               "f": [],
               "b": [],
               "type": [],
@@ -15550,9 +13691,7 @@
         "op": "Squeeze"
       },
       {
-        "input": [
-          "concat_1"
-        ],
+        "input": ["concat_1"],
         "attr": {
           "T": {
             "type": 1
@@ -15562,10 +13701,7 @@
         "op": "Sigmoid"
       },
       {
-        "input": [
-          "Squeeze",
-          "Postprocessor/Reshape_1/shape"
-        ],
+        "input": ["Squeeze", "Postprocessor/Reshape_1/shape"],
         "attr": {
           "T": {
             "type": 1
@@ -15578,9 +13714,7 @@
         "op": "Reshape"
       },
       {
-        "input": [
-          "Squeeze"
-        ],
+        "input": ["Squeeze"],
         "attr": {
           "T": {
             "type": 1
@@ -15610,9 +13744,7 @@
         "op": "Slice"
       },
       {
-        "input": [
-          "^Postprocessor/Reshape_1"
-        ],
+        "input": ["^Postprocessor/Reshape_1"],
         "attr": {
           "dtype": {
             "type": 3
@@ -15732,9 +13864,7 @@
         "op": "Pack"
       },
       {
-        "input": [
-          "Postprocessor/Decode/transpose"
-        ],
+        "input": ["Postprocessor/Decode/transpose"],
         "attr": {
           "T": {
             "type": 1
@@ -15750,10 +13880,7 @@
         "op": "Unpack"
       },
       {
-        "input": [
-          "Postprocessor/ExpandDims",
-          "Postprocessor/Tile/multiples"
-        ],
+        "input": ["Postprocessor/ExpandDims", "Postprocessor/Tile/multiples"],
         "attr": {
           "Tmultiples": {
             "type": 3
@@ -15818,10 +13945,7 @@
         "op": "Mul"
       },
       {
-        "input": [
-          "Postprocessor/Tile",
-          "Postprocessor/Reshape_1/shape"
-        ],
+        "input": ["Postprocessor/Tile", "Postprocessor/Reshape_1/shape"],
         "attr": {
           "T": {
             "type": 1
@@ -15834,9 +13958,7 @@
         "op": "Reshape"
       },
       {
-        "input": [
-          "Postprocessor/Decode/div_2"
-        ],
+        "input": ["Postprocessor/Decode/div_2"],
         "attr": {
           "T": {
             "type": 1
@@ -15846,9 +13968,7 @@
         "op": "Exp"
       },
       {
-        "input": [
-          "Postprocessor/Decode/div_3"
-        ],
+        "input": ["Postprocessor/Decode/div_3"],
         "attr": {
           "T": {
             "type": 1
@@ -15858,9 +13978,7 @@
         "op": "Exp"
       },
       {
-        "input": [
-          "^Postprocessor/Reshape"
-        ],
+        "input": ["^Postprocessor/Reshape"],
         "attr": {
           "value": {
             "tensor": {
@@ -16081,10 +14199,7 @@
         "op": "Add"
       },
       {
-        "input": [
-          "Postprocessor/Decode/add",
-          "Postprocessor/Decode/div_4"
-        ],
+        "input": ["Postprocessor/Decode/add", "Postprocessor/Decode/div_4"],
         "attr": {
           "T": {
             "type": 1
@@ -16094,10 +14209,7 @@
         "op": "Sub"
       },
       {
-        "input": [
-          "Postprocessor/Decode/add",
-          "Postprocessor/Decode/div_4"
-        ],
+        "input": ["Postprocessor/Decode/add", "Postprocessor/Decode/div_4"],
         "attr": {
           "T": {
             "type": 1
@@ -16107,10 +14219,7 @@
         "op": "Add"
       },
       {
-        "input": [
-          "Postprocessor/Decode/add_1",
-          "Postprocessor/Decode/div_5"
-        ],
+        "input": ["Postprocessor/Decode/add_1", "Postprocessor/Decode/div_5"],
         "attr": {
           "T": {
             "type": 1
@@ -16120,10 +14229,7 @@
         "op": "Sub"
       },
       {
-        "input": [
-          "Postprocessor/Decode/add_1",
-          "Postprocessor/Decode/div_5"
-        ],
+        "input": ["Postprocessor/Decode/add_1", "Postprocessor/Decode/div_5"],
         "attr": {
           "T": {
             "type": 1
@@ -16154,9 +14260,7 @@
         "op": "Pack"
       },
       {
-        "input": [
-          "^Postprocessor/Decode/stack"
-        ],
+        "input": ["^Postprocessor/Decode/stack"],
         "attr": {
           "value": {
             "tensor": {
@@ -16203,10 +14307,7 @@
         "op": "Transpose"
       },
       {
-        "input": [
-          "Postprocessor/Decode/transpose_1",
-          "Postprocessor/stack"
-        ],
+        "input": ["Postprocessor/Decode/transpose_1", "Postprocessor/stack"],
         "attr": {
           "T": {
             "type": 1
@@ -16219,10 +14320,7 @@
         "op": "Reshape"
       },
       {
-        "input": [
-          "Postprocessor/Reshape_2",
-          "Postprocessor/ExpandDims_1/dim"
-        ],
+        "input": ["Postprocessor/Reshape_2", "Postprocessor/ExpandDims_1/dim"],
         "attr": {
           "Tdim": {
             "type": 3
@@ -16272,11 +14370,7 @@
         },
         {
           "name": "Postprocessor/ExpandDims",
-          "shape": [
-            1,
-            1917,
-            4
-          ],
+          "shape": [1, 1917, 4],
           "dtype": "float32"
         },
         {
@@ -16286,9 +14380,7 @@
         },
         {
           "name": "Postprocessor/Reshape_1/shape",
-          "shape": [
-            2
-          ],
+          "shape": [2],
           "dtype": "int32"
         },
         {
@@ -16298,104 +14390,62 @@
         },
         {
           "name": "BoxPredictor_0/BoxEncodingPredictor/weights",
-          "shape": [
-            3,
-            3,
-            576,
-            12
-          ],
+          "shape": [3, 3, 576, 12],
           "dtype": "float32"
         },
         {
           "name": "BoxPredictor_0/BoxEncodingPredictor/biases",
-          "shape": [
-            12
-          ],
+          "shape": [12],
           "dtype": "float32"
         },
         {
           "name": "BoxPredictor_1/BoxEncodingPredictor/weights",
-          "shape": [
-            3,
-            3,
-            1280,
-            24
-          ],
+          "shape": [3, 3, 1280, 24],
           "dtype": "float32"
         },
         {
           "name": "BoxPredictor_1/BoxEncodingPredictor/biases",
-          "shape": [
-            24
-          ],
+          "shape": [24],
           "dtype": "float32"
         },
         {
           "name": "BoxPredictor_2/BoxEncodingPredictor/weights",
-          "shape": [
-            3,
-            3,
-            512,
-            24
-          ],
+          "shape": [3, 3, 512, 24],
           "dtype": "float32"
         },
         {
           "name": "BoxPredictor_2/BoxEncodingPredictor/biases",
-          "shape": [
-            24
-          ],
+          "shape": [24],
           "dtype": "float32"
         },
         {
           "name": "BoxPredictor_3/BoxEncodingPredictor/weights",
-          "shape": [
-            3,
-            3,
-            256,
-            24
-          ],
+          "shape": [3, 3, 256, 24],
           "dtype": "float32"
         },
         {
           "name": "BoxPredictor_3/BoxEncodingPredictor/biases",
-          "shape": [
-            24
-          ],
+          "shape": [24],
           "dtype": "float32"
         },
         {
           "name": "BoxPredictor_4/BoxEncodingPredictor/weights",
-          "shape": [
-            3,
-            3,
-            256,
-            24
-          ],
+          "shape": [3, 3, 256, 24],
           "dtype": "float32"
         },
         {
           "name": "BoxPredictor_4/BoxEncodingPredictor/biases",
-          "shape": [
-            24
-          ],
+          "shape": [24],
           "dtype": "float32"
         },
         {
           "name": "BoxPredictor_5/BoxEncodingPredictor/weights",
-          "shape": [
-            3,
-            3,
-            128,
-            24
-          ],
+          "shape": [3, 3, 128, 24],
           "dtype": "float32"
         },
         {
           "name": "BoxPredictor_5/BoxEncodingPredictor/biases",
-          "shape": [
-            24
-          ],
+          "shape": [24],
           "dtype": "float32"
         },
         {
@@ -16415,19 +14465,12 @@
         },
         {
           "name": "BoxPredictor_0/ClassPredictor/weights",
-          "shape": [
-            3,
-            3,
-            576,
-            273
-          ],
+          "shape": [3, 3, 576, 273],
           "dtype": "float32"
         },
         {
           "name": "BoxPredictor_0/ClassPredictor/biases",
-          "shape": [
-            273
-          ],
+          "shape": [273],
           "dtype": "float32"
         },
         {
@@ -16437,19 +14480,12 @@
         },
         {
           "name": "BoxPredictor_1/ClassPredictor/weights",
-          "shape": [
-            3,
-            3,
-            1280,
-            546
-          ],
+          "shape": [3, 3, 1280, 546],
           "dtype": "float32"
         },
         {
           "name": "BoxPredictor_1/ClassPredictor/biases",
-          "shape": [
-            546
-          ],
+          "shape": [546],
           "dtype": "float32"
         },
         {
@@ -16459,19 +14495,12 @@
         },
         {
           "name": "BoxPredictor_2/ClassPredictor/weights",
-          "shape": [
-            3,
-            3,
-            512,
-            546
-          ],
+          "shape": [3, 3, 512, 546],
           "dtype": "float32"
         },
         {
           "name": "BoxPredictor_2/ClassPredictor/biases",
-          "shape": [
-            546
-          ],
+          "shape": [546],
           "dtype": "float32"
         },
         {
@@ -16481,19 +14510,12 @@
         },
         {
           "name": "BoxPredictor_3/ClassPredictor/weights",
-          "shape": [
-            3,
-            3,
-            256,
-            546
-          ],
+          "shape": [3, 3, 256, 546],
           "dtype": "float32"
         },
         {
           "name": "BoxPredictor_3/ClassPredictor/biases",
-          "shape": [
-            546
-          ],
+          "shape": [546],
           "dtype": "float32"
         },
         {
@@ -16503,19 +14525,12 @@
         },
         {
           "name": "BoxPredictor_4/ClassPredictor/weights",
-          "shape": [
-            3,
-            3,
-            256,
-            546
-          ],
+          "shape": [3, 3, 256, 546],
           "dtype": "float32"
         },
         {
           "name": "BoxPredictor_4/ClassPredictor/biases",
-          "shape": [
-            546
-          ],
+          "shape": [546],
           "dtype": "float32"
         },
         {
@@ -16525,599 +14540,362 @@
         },
         {
           "name": "BoxPredictor_5/ClassPredictor/weights",
-          "shape": [
-            3,
-            3,
-            128,
-            546
-          ],
+          "shape": [3, 3, 128, 546],
           "dtype": "float32"
         },
         {
           "name": "BoxPredictor_5/ClassPredictor/biases",
-          "shape": [
-            546
-          ],
+          "shape": [546],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_15/project/BatchNorm/batchnorm/sub",
-          "shape": [
-            160
-          ],
+          "shape": [160],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_15/expand/Conv2D/merged_input",
-          "shape": [
-            1,
-            1,
-            160,
-            960
-          ],
+          "shape": [1, 1, 160, 960],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_15/expand/BatchNorm/batchnorm/sub",
-          "shape": [
-            960
-          ],
+          "shape": [960],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_15/depthwise/depthwise_weights",
-          "shape": [
-            3,
-            3,
-            960,
-            1
-          ],
+          "shape": [3, 3, 960, 1],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_15/depthwise/BatchNorm/batchnorm/mul",
-          "shape": [
-            960
-          ],
+          "shape": [960],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_15/depthwise/BatchNorm/batchnorm/sub",
-          "shape": [
-            960
-          ],
+          "shape": [960],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_15/project/Conv2D/merged_input",
-          "shape": [
-            1,
-            1,
-            960,
-            160
-          ],
+          "shape": [1, 1, 960, 160],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_14/project/BatchNorm/batchnorm/sub",
-          "shape": [
-            160
-          ],
+          "shape": [160],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_14/expand/Conv2D/merged_input",
-          "shape": [
-            1,
-            1,
-            160,
-            960
-          ],
+          "shape": [1, 1, 160, 960],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_14/expand/BatchNorm/batchnorm/sub",
-          "shape": [
-            960
-          ],
+          "shape": [960],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_14/depthwise/depthwise_weights",
-          "shape": [
-            3,
-            3,
-            960,
-            1
-          ],
+          "shape": [3, 3, 960, 1],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_14/depthwise/BatchNorm/batchnorm/mul",
-          "shape": [
-            960
-          ],
+          "shape": [960],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_14/depthwise/BatchNorm/batchnorm/sub",
-          "shape": [
-            960
-          ],
+          "shape": [960],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_14/project/Conv2D/merged_input",
-          "shape": [
-            1,
-            1,
-            960,
-            160
-          ],
+          "shape": [1, 1, 960, 160],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_12/project/BatchNorm/batchnorm/sub",
-          "shape": [
-            96
-          ],
+          "shape": [96],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_12/expand/Conv2D/merged_input",
-          "shape": [
-            1,
-            1,
-            96,
-            576
-          ],
+          "shape": [1, 1, 96, 576],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_12/expand/BatchNorm/batchnorm/sub",
-          "shape": [
-            576
-          ],
+          "shape": [576],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_12/depthwise/depthwise_weights",
-          "shape": [
-            3,
-            3,
-            576,
-            1
-          ],
+          "shape": [3, 3, 576, 1],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_12/depthwise/BatchNorm/batchnorm/mul",
-          "shape": [
-            576
-          ],
+          "shape": [576],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_12/depthwise/BatchNorm/batchnorm/sub",
-          "shape": [
-            576
-          ],
+          "shape": [576],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_12/project/Conv2D/merged_input",
-          "shape": [
-            1,
-            1,
-            576,
-            96
-          ],
+          "shape": [1, 1, 576, 96],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_11/project/BatchNorm/batchnorm/sub",
-          "shape": [
-            96
-          ],
+          "shape": [96],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_11/expand/Conv2D/merged_input",
-          "shape": [
-            1,
-            1,
-            96,
-            576
-          ],
+          "shape": [1, 1, 96, 576],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_11/expand/BatchNorm/batchnorm/sub",
-          "shape": [
-            576
-          ],
+          "shape": [576],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_11/depthwise/depthwise_weights",
-          "shape": [
-            3,
-            3,
-            576,
-            1
-          ],
+          "shape": [3, 3, 576, 1],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_11/depthwise/BatchNorm/batchnorm/mul",
-          "shape": [
-            576
-          ],
+          "shape": [576],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_11/depthwise/BatchNorm/batchnorm/sub",
-          "shape": [
-            576
-          ],
+          "shape": [576],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_11/project/Conv2D/merged_input",
-          "shape": [
-            1,
-            1,
-            576,
-            96
-          ],
+          "shape": [1, 1, 576, 96],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_9/project/BatchNorm/batchnorm/sub",
-          "shape": [
-            64
-          ],
+          "shape": [64],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_9/expand/Conv2D/merged_input",
-          "shape": [
-            1,
-            1,
-            64,
-            384
-          ],
+          "shape": [1, 1, 64, 384],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_9/expand/BatchNorm/batchnorm/sub",
-          "shape": [
-            384
-          ],
+          "shape": [384],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_9/depthwise/depthwise_weights",
-          "shape": [
-            3,
-            3,
-            384,
-            1
-          ],
+          "shape": [3, 3, 384, 1],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_9/depthwise/BatchNorm/batchnorm/mul",
-          "shape": [
-            384
-          ],
+          "shape": [384],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_9/depthwise/BatchNorm/batchnorm/sub",
-          "shape": [
-            384
-          ],
+          "shape": [384],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_9/project/Conv2D/merged_input",
-          "shape": [
-            1,
-            1,
-            384,
-            64
-          ],
+          "shape": [1, 1, 384, 64],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_8/project/BatchNorm/batchnorm/sub",
-          "shape": [
-            64
-          ],
+          "shape": [64],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_8/expand/Conv2D/merged_input",
-          "shape": [
-            1,
-            1,
-            64,
-            384
-          ],
+          "shape": [1, 1, 64, 384],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_8/expand/BatchNorm/batchnorm/sub",
-          "shape": [
-            384
-          ],
+          "shape": [384],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_8/depthwise/depthwise_weights",
-          "shape": [
-            3,
-            3,
-            384,
-            1
-          ],
+          "shape": [3, 3, 384, 1],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_8/depthwise/BatchNorm/batchnorm/mul",
-          "shape": [
-            384
-          ],
+          "shape": [384],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_8/depthwise/BatchNorm/batchnorm/sub",
-          "shape": [
-            384
-          ],
+          "shape": [384],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_8/project/Conv2D/merged_input",
-          "shape": [
-            1,
-            1,
-            384,
-            64
-          ],
+          "shape": [1, 1, 384, 64],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_7/project/BatchNorm/batchnorm/sub",
-          "shape": [
-            64
-          ],
+          "shape": [64],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_7/expand/Conv2D/merged_input",
-          "shape": [
-            1,
-            1,
-            64,
-            384
-          ],
+          "shape": [1, 1, 64, 384],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_7/expand/BatchNorm/batchnorm/sub",
-          "shape": [
-            384
-          ],
+          "shape": [384],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_7/depthwise/depthwise_weights",
-          "shape": [
-            3,
-            3,
-            384,
-            1
-          ],
+          "shape": [3, 3, 384, 1],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_7/depthwise/BatchNorm/batchnorm/mul",
-          "shape": [
-            384
-          ],
+          "shape": [384],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_7/depthwise/BatchNorm/batchnorm/sub",
-          "shape": [
-            384
-          ],
+          "shape": [384],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_7/project/Conv2D/merged_input",
-          "shape": [
-            1,
-            1,
-            384,
-            64
-          ],
+          "shape": [1, 1, 384, 64],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_5/project/BatchNorm/batchnorm/sub",
-          "shape": [
-            32
-          ],
+          "shape": [32],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_5/expand/Conv2D/merged_input",
-          "shape": [
-            1,
-            1,
-            32,
-            192
-          ],
+          "shape": [1, 1, 32, 192],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_5/expand/BatchNorm/batchnorm/sub",
-          "shape": [
-            192
-          ],
+          "shape": [192],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_5/depthwise/depthwise_weights",
-          "shape": [
-            3,
-            3,
-            192,
-            1
-          ],
+          "shape": [3, 3, 192, 1],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_5/depthwise/BatchNorm/batchnorm/mul",
-          "shape": [
-            192
-          ],
+          "shape": [192],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_5/depthwise/BatchNorm/batchnorm/sub",
-          "shape": [
-            192
-          ],
+          "shape": [192],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_5/project/Conv2D/merged_input",
-          "shape": [
-            1,
-            1,
-            192,
-            32
-          ],
+          "shape": [1, 1, 192, 32],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_4/project/BatchNorm/batchnorm/sub",
-          "shape": [
-            32
-          ],
+          "shape": [32],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_4/expand/Conv2D/merged_input",
-          "shape": [
-            1,
-            1,
-            32,
-            192
-          ],
+          "shape": [1, 1, 32, 192],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_4/expand/BatchNorm/batchnorm/sub",
-          "shape": [
-            192
-          ],
+          "shape": [192],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_4/depthwise/depthwise_weights",
-          "shape": [
-            3,
-            3,
-            192,
-            1
-          ],
+          "shape": [3, 3, 192, 1],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_4/depthwise/BatchNorm/batchnorm/mul",
-          "shape": [
-            192
-          ],
+          "shape": [192],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_4/depthwise/BatchNorm/batchnorm/sub",
-          "shape": [
-            192
-          ],
+          "shape": [192],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_4/project/Conv2D/merged_input",
-          "shape": [
-            1,
-            1,
-            192,
-            32
-          ],
+          "shape": [1, 1, 192, 32],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_2/project/BatchNorm/batchnorm/sub",
-          "shape": [
-            24
-          ],
+          "shape": [24],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_2/expand/Conv2D/merged_input",
-          "shape": [
-            1,
-            1,
-            24,
-            144
-          ],
+          "shape": [1, 1, 24, 144],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_2/expand/BatchNorm/batchnorm/sub",
-          "shape": [
-            144
-          ],
+          "shape": [144],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_2/depthwise/depthwise_weights",
-          "shape": [
-            3,
-            3,
-            144,
-            1
-          ],
+          "shape": [3, 3, 144, 1],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_2/depthwise/BatchNorm/batchnorm/mul",
-          "shape": [
-            144
-          ],
+          "shape": [144],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_2/depthwise/BatchNorm/batchnorm/sub",
-          "shape": [
-            144
-          ],
+          "shape": [144],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_2/project/Conv2D/merged_input",
-          "shape": [
-            1,
-            1,
-            144,
-            24
-          ],
+          "shape": [1, 1, 144, 24],
           "dtype": "float32"
         },
         {
@@ -17137,671 +14915,407 @@
         },
         {
           "name": "FeatureExtractor/MobilenetV2/Conv/Conv2D/merged_input",
-          "shape": [
-            3,
-            3,
-            3,
-            32
-          ],
+          "shape": [3, 3, 3, 32],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/Conv/BatchNorm/batchnorm/sub",
-          "shape": [
-            32
-          ],
+          "shape": [32],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv/depthwise/depthwise_weights",
-          "shape": [
-            3,
-            3,
-            32,
-            1
-          ],
+          "shape": [3, 3, 32, 1],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv/depthwise/BatchNorm/batchnorm/mul",
-          "shape": [
-            32
-          ],
+          "shape": [32],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv/depthwise/BatchNorm/batchnorm/sub",
-          "shape": [
-            32
-          ],
+          "shape": [32],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv/project/Conv2D/merged_input",
-          "shape": [
-            1,
-            1,
-            32,
-            16
-          ],
+          "shape": [1, 1, 32, 16],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv/project/BatchNorm/batchnorm/sub",
-          "shape": [
-            16
-          ],
+          "shape": [16],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_1/expand/Conv2D/merged_input",
-          "shape": [
-            1,
-            1,
-            16,
-            96
-          ],
+          "shape": [1, 1, 16, 96],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_1/expand/BatchNorm/batchnorm/sub",
-          "shape": [
-            96
-          ],
+          "shape": [96],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_1/depthwise/depthwise_weights",
-          "shape": [
-            3,
-            3,
-            96,
-            1
-          ],
+          "shape": [3, 3, 96, 1],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_1/depthwise/BatchNorm/batchnorm/mul",
-          "shape": [
-            96
-          ],
+          "shape": [96],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_1/depthwise/BatchNorm/batchnorm/sub",
-          "shape": [
-            96
-          ],
+          "shape": [96],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_1/project/Conv2D/merged_input",
-          "shape": [
-            1,
-            1,
-            96,
-            24
-          ],
+          "shape": [1, 1, 96, 24],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_1/project/BatchNorm/batchnorm/sub",
-          "shape": [
-            24
-          ],
+          "shape": [24],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_3/expand/Conv2D/merged_input",
-          "shape": [
-            1,
-            1,
-            24,
-            144
-          ],
+          "shape": [1, 1, 24, 144],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_3/expand/BatchNorm/batchnorm/sub",
-          "shape": [
-            144
-          ],
+          "shape": [144],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_3/depthwise/depthwise_weights",
-          "shape": [
-            3,
-            3,
-            144,
-            1
-          ],
+          "shape": [3, 3, 144, 1],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_3/depthwise/BatchNorm/batchnorm/mul",
-          "shape": [
-            144
-          ],
+          "shape": [144],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_3/depthwise/BatchNorm/batchnorm/sub",
-          "shape": [
-            144
-          ],
+          "shape": [144],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_3/project/Conv2D/merged_input",
-          "shape": [
-            1,
-            1,
-            144,
-            32
-          ],
+          "shape": [1, 1, 144, 32],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_3/project/BatchNorm/batchnorm/sub",
-          "shape": [
-            32
-          ],
+          "shape": [32],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_6/expand/Conv2D/merged_input",
-          "shape": [
-            1,
-            1,
-            32,
-            192
-          ],
+          "shape": [1, 1, 32, 192],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_6/expand/BatchNorm/batchnorm/sub",
-          "shape": [
-            192
-          ],
+          "shape": [192],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_6/depthwise/depthwise_weights",
-          "shape": [
-            3,
-            3,
-            192,
-            1
-          ],
+          "shape": [3, 3, 192, 1],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_6/depthwise/BatchNorm/batchnorm/mul",
-          "shape": [
-            192
-          ],
+          "shape": [192],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_6/depthwise/BatchNorm/batchnorm/sub",
-          "shape": [
-            192
-          ],
+          "shape": [192],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_6/project/Conv2D/merged_input",
-          "shape": [
-            1,
-            1,
-            192,
-            64
-          ],
+          "shape": [1, 1, 192, 64],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_6/project/BatchNorm/batchnorm/sub",
-          "shape": [
-            64
-          ],
+          "shape": [64],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_10/expand/Conv2D/merged_input",
-          "shape": [
-            1,
-            1,
-            64,
-            384
-          ],
+          "shape": [1, 1, 64, 384],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_10/expand/BatchNorm/batchnorm/sub",
-          "shape": [
-            384
-          ],
+          "shape": [384],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_10/depthwise/depthwise_weights",
-          "shape": [
-            3,
-            3,
-            384,
-            1
-          ],
+          "shape": [3, 3, 384, 1],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_10/depthwise/BatchNorm/batchnorm/mul",
-          "shape": [
-            384
-          ],
+          "shape": [384],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_10/depthwise/BatchNorm/batchnorm/sub",
-          "shape": [
-            384
-          ],
+          "shape": [384],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_10/project/Conv2D/merged_input",
-          "shape": [
-            1,
-            1,
-            384,
-            96
-          ],
+          "shape": [1, 1, 384, 96],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_10/project/BatchNorm/batchnorm/sub",
-          "shape": [
-            96
-          ],
+          "shape": [96],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_13/expand/Conv2D/merged_input",
-          "shape": [
-            1,
-            1,
-            96,
-            576
-          ],
+          "shape": [1, 1, 96, 576],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_13/expand/BatchNorm/batchnorm/sub",
-          "shape": [
-            576
-          ],
+          "shape": [576],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_13/depthwise/depthwise_weights",
-          "shape": [
-            3,
-            3,
-            576,
-            1
-          ],
+          "shape": [3, 3, 576, 1],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_13/depthwise/BatchNorm/batchnorm/mul",
-          "shape": [
-            576
-          ],
+          "shape": [576],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_13/depthwise/BatchNorm/batchnorm/sub",
-          "shape": [
-            576
-          ],
+          "shape": [576],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_13/project/Conv2D/merged_input",
-          "shape": [
-            1,
-            1,
-            576,
-            160
-          ],
+          "shape": [1, 1, 576, 160],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_13/project/BatchNorm/batchnorm/sub",
-          "shape": [
-            160
-          ],
+          "shape": [160],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_16/expand/Conv2D/merged_input",
-          "shape": [
-            1,
-            1,
-            160,
-            960
-          ],
+          "shape": [1, 1, 160, 960],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_16/expand/BatchNorm/batchnorm/sub",
-          "shape": [
-            960
-          ],
+          "shape": [960],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_16/depthwise/depthwise_weights",
-          "shape": [
-            3,
-            3,
-            960,
-            1
-          ],
+          "shape": [3, 3, 960, 1],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_16/depthwise/BatchNorm/batchnorm/mul",
-          "shape": [
-            960
-          ],
+          "shape": [960],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_16/depthwise/BatchNorm/batchnorm/sub",
-          "shape": [
-            960
-          ],
+          "shape": [960],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_16/project/Conv2D/merged_input",
-          "shape": [
-            1,
-            1,
-            960,
-            320
-          ],
+          "shape": [1, 1, 960, 320],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/expanded_conv_16/project/BatchNorm/batchnorm/sub",
-          "shape": [
-            320
-          ],
+          "shape": [320],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/Conv_1/Conv2D/merged_input",
-          "shape": [
-            1,
-            1,
-            320,
-            1280
-          ],
+          "shape": [1, 1, 320, 1280],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/Conv_1/BatchNorm/batchnorm/sub",
-          "shape": [
-            1280
-          ],
+          "shape": [1280],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/layer_19_1_Conv2d_2_1x1_256/Conv2D/merged_input",
-          "shape": [
-            1,
-            1,
-            1280,
-            256
-          ],
+          "shape": [1, 1, 1280, 256],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/layer_19_1_Conv2d_2_1x1_256/BatchNorm/batchnorm/sub",
-          "shape": [
-            256
-          ],
+          "shape": [256],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/layer_19_2_Conv2d_2_3x3_s2_512_depthwise/depthwise_weights",
-          "shape": [
-            3,
-            3,
-            256,
-            1
-          ],
+          "shape": [3, 3, 256, 1],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/layer_19_2_Conv2d_2_3x3_s2_512_depthwise/BatchNorm/batchnorm/mul",
-          "shape": [
-            256
-          ],
+          "shape": [256],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/layer_19_2_Conv2d_2_3x3_s2_512_depthwise/BatchNorm/batchnorm/sub",
-          "shape": [
-            256
-          ],
+          "shape": [256],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/layer_19_2_Conv2d_2_3x3_s2_512/Conv2D/merged_input",
-          "shape": [
-            1,
-            1,
-            256,
-            512
-          ],
+          "shape": [1, 1, 256, 512],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/layer_19_2_Conv2d_2_3x3_s2_512/BatchNorm/batchnorm/sub",
-          "shape": [
-            512
-          ],
+          "shape": [512],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/layer_19_1_Conv2d_3_1x1_128/Conv2D/merged_input",
-          "shape": [
-            1,
-            1,
-            512,
-            128
-          ],
+          "shape": [1, 1, 512, 128],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/layer_19_1_Conv2d_3_1x1_128/BatchNorm/batchnorm/sub",
-          "shape": [
-            128
-          ],
+          "shape": [128],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/layer_19_2_Conv2d_3_3x3_s2_256_depthwise/depthwise_weights",
-          "shape": [
-            3,
-            3,
-            128,
-            1
-          ],
+          "shape": [3, 3, 128, 1],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/layer_19_2_Conv2d_3_3x3_s2_256_depthwise/BatchNorm/batchnorm/mul",
-          "shape": [
-            128
-          ],
+          "shape": [128],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/layer_19_2_Conv2d_3_3x3_s2_256_depthwise/BatchNorm/batchnorm/sub",
-          "shape": [
-            128
-          ],
+          "shape": [128],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/layer_19_2_Conv2d_3_3x3_s2_256/Conv2D/merged_input",
-          "shape": [
-            1,
-            1,
-            128,
-            256
-          ],
+          "shape": [1, 1, 128, 256],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/layer_19_2_Conv2d_3_3x3_s2_256/BatchNorm/batchnorm/sub",
-          "shape": [
-            256
-          ],
+          "shape": [256],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/layer_19_1_Conv2d_4_1x1_128/Conv2D/merged_input",
-          "shape": [
-            1,
-            1,
-            256,
-            128
-          ],
+          "shape": [1, 1, 256, 128],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/layer_19_1_Conv2d_4_1x1_128/BatchNorm/batchnorm/sub",
-          "shape": [
-            128
-          ],
+          "shape": [128],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/layer_19_2_Conv2d_4_3x3_s2_256_depthwise/depthwise_weights",
-          "shape": [
-            3,
-            3,
-            128,
-            1
-          ],
+          "shape": [3, 3, 128, 1],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/layer_19_2_Conv2d_4_3x3_s2_256_depthwise/BatchNorm/batchnorm/mul",
-          "shape": [
-            128
-          ],
+          "shape": [128],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/layer_19_2_Conv2d_4_3x3_s2_256_depthwise/BatchNorm/batchnorm/sub",
-          "shape": [
-            128
-          ],
+          "shape": [128],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/layer_19_2_Conv2d_4_3x3_s2_256/Conv2D/merged_input",
-          "shape": [
-            1,
-            1,
-            128,
-            256
-          ],
+          "shape": [1, 1, 128, 256],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/layer_19_2_Conv2d_4_3x3_s2_256/BatchNorm/batchnorm/sub",
-          "shape": [
-            256
-          ],
+          "shape": [256],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/layer_19_1_Conv2d_5_1x1_64/Conv2D/merged_input",
-          "shape": [
-            1,
-            1,
-            256,
-            64
-          ],
+          "shape": [1, 1, 256, 64],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/layer_19_1_Conv2d_5_1x1_64/BatchNorm/batchnorm/sub",
-          "shape": [
-            64
-          ],
+          "shape": [64],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/layer_19_2_Conv2d_5_3x3_s2_128_depthwise/depthwise_weights",
-          "shape": [
-            3,
-            3,
-            64,
-            1
-          ],
+          "shape": [3, 3, 64, 1],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/layer_19_2_Conv2d_5_3x3_s2_128_depthwise/BatchNorm/batchnorm/mul",
-          "shape": [
-            64
-          ],
+          "shape": [64],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/layer_19_2_Conv2d_5_3x3_s2_128_depthwise/BatchNorm/batchnorm/sub",
-          "shape": [
-            64
-          ],
+          "shape": [64],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/layer_19_2_Conv2d_5_3x3_s2_128/Conv2D/merged_input",
-          "shape": [
-            1,
-            1,
-            64,
-            128
-          ],
+          "shape": [1, 1, 64, 128],
           "dtype": "float32"
         },
         {
           "name": "FeatureExtractor/MobilenetV2/layer_19_2_Conv2d_5_3x3_s2_128/BatchNorm/batchnorm/sub",
-          "shape": [
-            128
-          ],
+          "shape": [128],
           "dtype": "float32"
         },
         {
           "name": "Postprocessor/strided_slice/stack",
-          "shape": [
-            1
-          ],
+          "shape": [1],
           "dtype": "int32"
         },
         {
           "name": "Postprocessor/strided_slice/stack_1",
-          "shape": [
-            1
-          ],
+          "shape": [1],
           "dtype": "int32"
         },
         {
@@ -17821,16 +15335,12 @@
         },
         {
           "name": "Postprocessor/Slice/begin",
-          "shape": [
-            3
-          ],
+          "shape": [3],
           "dtype": "int32"
         },
         {
           "name": "Postprocessor/Slice/size",
-          "shape": [
-            3
-          ],
+          "shape": [3],
           "dtype": "int32"
         },
         {
@@ -17840,9 +15350,7 @@
         },
         {
           "name": "Preprocessor/map/while/ResizeImage/stack",
-          "shape": [
-            2
-          ],
+          "shape": [2],
           "dtype": "int32"
         },
         {
@@ -17852,23 +15360,17 @@
         },
         {
           "name": "Postprocessor/Decode/transpose/sub_1",
-          "shape": [
-            2
-          ],
+          "shape": [2],
           "dtype": "int32"
         },
         {
           "name": "Postprocessor/Decode/get_center_coordinates_and_sizes/transpose/sub_1",
-          "shape": [
-            2
-          ],
+          "shape": [2],
           "dtype": "int32"
         },
         {
           "name": "Postprocessor/Decode/transpose_1/sub_1",
-          "shape": [
-            2
-          ],
+          "shape": [2],
           "dtype": "int32"
         }
       ]

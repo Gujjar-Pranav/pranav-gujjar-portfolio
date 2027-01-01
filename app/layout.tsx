@@ -16,7 +16,8 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: {
-    default: "Pranav Gujjar | AI/ML Engineer & Data Scientist | Production ML & GenAI",
+    default:
+      "Pranav Gujjar | AI/ML Engineer & Data Scientist | Production ML & GenAI",
     template: "%s | Pranav Gujjar",
   },
   description: SITE_DESCRIPTION,

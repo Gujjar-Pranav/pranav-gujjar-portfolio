@@ -695,7 +695,9 @@
   min-width: 0;
   border-radius: 11px;
   padding: 1rem 1rem 0.95rem;
-  transition: background-color 0.18s, border-color 0.18s;
+  transition:
+    background-color 0.18s,
+    border-color 0.18s;
 }
 .lab-navigation button:not([aria-pressed="true"]):hover {
   background: #f6f8fc;
@@ -1059,14 +1061,23 @@
 
 /* Portfolio typography system v2 — Applied AI and business value */
 .impact-grid article > p:not(.eyebrow),
-.impact-head > p, .impact-process p:not(.eyebrow),
-.lab-method, .lab-result, .lab-panel-head > p:not(.eyebrow),
-.lab-evidence p, .lab-source p, .lab-cta p, .lab-intro > p:not(.eyebrow) {
+.impact-head > p,
+.impact-process p:not(.eyebrow),
+.lab-method,
+.lab-result,
+.lab-panel-head > p:not(.eyebrow),
+.lab-evidence p,
+.lab-source p,
+.lab-cta p,
+.lab-intro > p:not(.eyebrow) {
   font-size: var(--portfolio-copy);
   line-height: 1.7;
   color: var(--portfolio-copy-color);
 }
-.impact-head h2, .impact-process h2, .lab-cta h2, .lab-panel-head h2 {
+.impact-head h2,
+.impact-process h2,
+.lab-cta h2,
+.lab-panel-head h2 {
   font-size: var(--portfolio-section-title);
   line-height: 1.25;
 }
@@ -1080,32 +1091,69 @@
   font-size: var(--portfolio-card-title);
   line-height: 1.25;
 }
-.impact-grid article .eyebrow, .impact-process .eyebrow,
-.lab-navigation small, .lab-chart-legend {
+.impact-grid article .eyebrow,
+.impact-process .eyebrow,
+.lab-navigation small,
+.lab-chart-legend {
   font-size: var(--portfolio-label);
   line-height: 1.5;
 }
-.lab-navigation strong, .lab-source strong, .lab-evidence strong {
+.lab-navigation strong,
+.lab-source strong,
+.lab-evidence strong {
   font-size: var(--portfolio-copy);
   line-height: 1.45;
 }
-.lab-navigation span, .lab-disclaimer, .lab-disclaimer strong,
-.impact-process li, .lab-range > span, .lab-compare span,
-.lab-field input, .lab-field textarea, .lab-upload input,
-.lab-presets button, .lab-upload, .lab-metrics span, .lab-metrics small,
-.lab-confusion small, .lab-vision figcaption, .lab-evidence a,
-.impact-grid a, .impact-process a {
+.lab-navigation span,
+.lab-disclaimer,
+.lab-disclaimer strong,
+.impact-process li,
+.lab-range > span,
+.lab-compare span,
+.lab-field input,
+.lab-field textarea,
+.lab-upload input,
+.lab-presets button,
+.lab-upload,
+.lab-metrics span,
+.lab-metrics small,
+.lab-confusion small,
+.lab-vision figcaption,
+.lab-evidence a,
+.impact-grid a,
+.impact-process a {
   font-size: var(--portfolio-control);
   line-height: 1.5;
 }
-.lab-range > span, .lab-compare span { flex-wrap: wrap; }
-.lab-workspace { grid-template-columns: minmax(245px, 0.35fr) minmax(0, 1fr); }
-.lab-panel, .lab-field, .lab-source, .lab-navigation button { min-width: 0; }
-.lab-source, .lab-evidence { overflow-wrap: anywhere; }
-.lab-evidence { flex-wrap: wrap; }
-.lab-metrics { grid-template-columns: repeat(auto-fit, minmax(min(100%, 160px), 1fr)); }
-.lab-metrics strong { font-size: clamp(1.5rem, 2.6vw, 2rem); }
-.lab-chart text { font-size: 14px; }
+.lab-range > span,
+.lab-compare span {
+  flex-wrap: wrap;
+}
+.lab-workspace {
+  grid-template-columns: minmax(245px, 0.35fr) minmax(0, 1fr);
+}
+.lab-panel,
+.lab-field,
+.lab-source,
+.lab-navigation button {
+  min-width: 0;
+}
+.lab-source,
+.lab-evidence {
+  overflow-wrap: anywhere;
+}
+.lab-evidence {
+  flex-wrap: wrap;
+}
+.lab-metrics {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 160px), 1fr));
+}
+.lab-metrics strong {
+  font-size: clamp(1.5rem, 2.6vw, 2rem);
+}
+.lab-chart text {
+  font-size: 14px;
+}
 .lab-chart-legend {
   display: flex;
   justify-content: space-between;
@@ -1114,13 +1162,26 @@
   color: #526784;
   margin: 0.35rem 0 1rem;
 }
-.lab-chart-legend span + span { color: #0f766e; }
+.lab-chart-legend span + span {
+  color: #0f766e;
+}
 @media (max-width: 1000px) {
-  .lab-workspace { grid-template-columns: minmax(0, 1fr); }
-  .lab-navigation { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .lab-navigation button:last-child { grid-column: 1 / -1; }
+  .lab-workspace {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lab-navigation {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .lab-navigation button:last-child {
+    grid-column: 1 / -1;
+  }
 }
 @media (max-width: 640px) {
-  .lab-controls, .lab-navigation { grid-template-columns: minmax(0, 1fr); }
-  .lab-navigation button:last-child { grid-column: auto; }
+  .lab-controls,
+  .lab-navigation {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lab-navigation button:last-child {
+    grid-column: auto;
+  }
 }

@@ -210,7 +210,9 @@
   letter-spacing: -0.055em;
   overflow-wrap: break-word;
 }
-.intro p, .outcome, .details {
+.intro p,
+.outcome,
+.details {
   font-size: var(--portfolio-copy);
   line-height: 1.65;
   color: var(--portfolio-copy-color);
@@ -237,7 +239,8 @@
 .flow {
   padding: 0.6rem 0.4rem;
 }
-.measures span, .footnote {
+.measures span,
+.footnote {
   font-size: var(--portfolio-label);
   line-height: 1.5;
 }
@@ -246,16 +249,33 @@
   line-height: 1.5;
 }
 @media (max-width: 1279px) {
-  .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }
 @media (max-width: 720px) {
-  .grid { grid-template-columns: minmax(0, 1fr); }
-  .header { grid-template-columns: minmax(0, 1fr); }
-  .card h2 { min-height: 0; }
+  .grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .header {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .card h2 {
+    min-height: 0;
+  }
 }
 @media (max-width: 460px) {
-  .flow { flex-direction: column; gap: 0.3rem; }
-  .flowItem { flex-direction: column; }
-  .node { width: 100%; }
-  .arrow { transform: rotate(90deg); }
+  .flow {
+    flex-direction: column;
+    gap: 0.3rem;
+  }
+  .flowItem {
+    flex-direction: column;
+  }
+  .node {
+    width: 100%;
+  }
+  .arrow {
+    transform: rotate(90deg);
+  }
 }

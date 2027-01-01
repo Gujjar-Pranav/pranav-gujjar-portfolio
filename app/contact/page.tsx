@@ -114,7 +114,9 @@ export default function Contact() {
                     {String(index + 1).padStart(2, "0")}
                   </span>
                   <div className="min-w-0 flex-1">
-                    <h3 className="contact-channel-title font-semibold text-[#172238]">{group.title}</h3>
+                    <h3 className="contact-channel-title font-semibold text-[#172238]">
+                      {group.title}
+                    </h3>
                     <div className="contact-pair mt-2 grid divide-x divide-[#e7ebf1]">
                       {group.items.map((item, itemIndex) => (
                         <a

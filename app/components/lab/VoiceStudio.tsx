@@ -307,8 +307,8 @@ export default function VoiceStudio() {
         <p className="lab-privacy-note">
           When active, speak a question normally. The assistant automatically
           executes it, reads the answer and resumes listening. Say “stop
-          listening” or press Stop. Your browser's optional speech-recognition
-          provider may process audio remotely.
+          listening” or press Stop. Your browser&apos;s optional
+          speech-recognition provider may process audio remotely.
         </p>
       </div>
       <div className="lab-presets">

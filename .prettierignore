@@ -1,0 +1,3 @@
+# Vendored, generated ONNX and MediaPipe runtime assets
+public/lab/ort/
+public/lab/pose/wasm/

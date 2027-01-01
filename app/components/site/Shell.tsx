@@ -23,7 +23,7 @@ export default function Shell({ children }: { children: React.ReactNode }) {
             PRANAV<span className="text-[#3662bf]">.</span>GUJJAR
           </Link>
           <nav
-            className="hidden items-center gap-5 lg:gap-7 lg:flex"
+            className="hidden items-center gap-5 lg:flex lg:gap-7"
             aria-label="Main navigation"
           >
             {links.map((l) => (

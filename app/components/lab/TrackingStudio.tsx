@@ -395,7 +395,9 @@ export default function TrackingStudio() {
         }[];
       }[]
     >([]);
-  settings.current = { trails, line, threshold, axis };
+  useEffect(() => {
+    settings.current = { trails, line, threshold, axis };
+  }, [trails, line, threshold, axis]);
   function cleanup() {
     generation.current++;
     if (timer.current) clearTimeout(timer.current);

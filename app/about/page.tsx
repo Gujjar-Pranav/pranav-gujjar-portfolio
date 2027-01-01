@@ -73,7 +73,7 @@ export default function About() {
                         {item.company === "Deloitte · Bengaluru, India" &&
                         bullet.includes(" — ") ? (
                           <>
-                            <strong className="block text-[#172238] font-semibold mb-1">
+                            <strong className="mb-1 block font-semibold text-[#172238]">
                               {bullet.split(" — ")[0]}
                             </strong>
                             {bullet.slice(bullet.indexOf(" — ") + 3)}
