@@ -271,7 +271,7 @@ export default function PortfolioChat() {
     if (q === "recruiter overview")
       return "**Recruiter overview**\n\nPranav’s professional experience combines applied AI/ML engineering and operations analytics. His work includes risk modelling, GenAI document assistance and automation, with an MSc in Data Science (Distinction). Explore [professional background](/about), [selected work](/projects) and [download CV](/Pranav_Gujjar_CV.pdf).";
     if (q === "technical overview")
-      return "**Technical overview**\n\nExplore the [Applied AI Lab](/lab) to change model thresholds, inspect retrieval evidence, process images, test simulated drift and evaluate forecasts. The [engineering notes](/insights) explain decision-making, architecture and limitations. Existing [projects](/projects) contain the delivered work and available source, demo and API links.";
+      return "**Technical overview**\n\nExplore the [Applied AI Lab](/lab) to change model thresholds, inspect retrieval evidence, process images, test simulated drift and evaluate forecasts. The [AI insights](/insights) explain decision-making, architecture and limitations. Existing [projects](/projects) contain the delivered work and available source, demo and API links.";
     if (q === "business overview")
       return "**Business overview**\n\nPranav’s capabilities address manual document processing, risk scoring, customer retention, demand forecasting and automated visual assessment. Explore [business-oriented case studies](/projects), [working experiments](/lab), or [discuss a problem](/contact).";
     if (
@@ -281,11 +281,11 @@ export default function PortfolioChat() {
     )
       return "**Applied AI Lab:** Try real browser-based algorithms for claims risk, document retrieval, visual inspection, model drift and forecasting. These are independent synthetic-data demonstrations, not employer systems. [Explore the lab](/lab).";
     if (
-      /\b(engineering notes|engineering philosophy|engineering principles|how do you approach|how does pranav think)\b/.test(
+      /\b(ai insights|engineering insights|engineering notes|engineering philosophy|engineering principles|how do you approach|how does pranav think)\b/.test(
         q,
       )
     )
-      return "Pranav’s engineering approach starts with business outcomes, establishes a baseline, evaluates trade-offs and plans for deployment and monitoring. [Read engineering notes](/insights).";
+      return "Pranav’s engineering approach starts with business outcomes, establishes a baseline, evaluates trade-offs and plans for deployment and monitoring. [Explore AI insights](/insights).";
     if (
       /\b(what can (you|pranav) (build|deliver|solve)|business problems|business value|what can you do for|what can pranav do for)\b/.test(
         q,
@@ -429,7 +429,7 @@ export default function PortfolioChat() {
   const TOPIC_CHIPS = [
     "projects",
     "AI lab",
-    "engineering notes",
+    "AI insights",
     "business value",
     "review sense ai",
     "diabatic app",

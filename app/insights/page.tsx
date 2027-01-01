@@ -89,7 +89,7 @@ export default function Insights() {
       <div className={"site-container " + styles.page}>
         <header className={styles.header}>
           <div>
-            <p className="eyebrow">Engineering notes</p>
+            <p className="eyebrow">AI engineering insights</p>
             <h1>
               How I approach <span>AI systems.</span>
             </h1>

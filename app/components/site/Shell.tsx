@@ -6,9 +6,9 @@ import PortfolioChat from "../PortfolioChat";
 const links = [
   { href: "/", label: "Home" },
   { href: "/projects", label: "Projects" },
-  { href: "/expertise", label: "Expertise" },
   { href: "/lab", label: "AI Lab" },
-  { href: "/insights", label: "Notes" },
+  { href: "/expertise", label: "Expertise" },
+  { href: "/insights", label: "AI Insights" },
   { href: "/about", label: "About" },
   { href: "/contact", label: "Contact" },
 ];

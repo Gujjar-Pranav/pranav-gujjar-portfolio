@@ -259,7 +259,7 @@ export default function About() {
               practical AI engineering. I aim to make systems useful, measurable
               and maintainable rather than optimise for a model score alone.
             </p>
-            <Link href="/insights">Explore engineering notes ↗</Link>
+            <Link href="/insights">Explore AI insights ↗</Link>
           </div>
           <ol>
             {[

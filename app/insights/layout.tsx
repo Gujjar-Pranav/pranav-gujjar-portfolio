@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 export const metadata: Metadata = {
-  title: "Engineering Notes",
+  title: "AI Insights",
   description:
     "Practical AI engineering principles and technical decision-making by Pranav Gujjar.",
   alternates: { canonical: "/insights" },

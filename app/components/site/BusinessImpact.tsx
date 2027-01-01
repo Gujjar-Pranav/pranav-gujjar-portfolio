@@ -35,7 +35,7 @@ export default function BusinessImpact() {
             Define the problem, establish a baseline, evaluate trade-offs and
             build a system that can be maintained.
           </p>
-          <Link href="/insights">Read engineering notes ↗</Link>
+          <Link href="/insights">Explore AI insights ↗</Link>
         </div>
         <ol>
           {[
