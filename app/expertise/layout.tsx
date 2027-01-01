@@ -3,7 +3,7 @@ import { pageMetadata } from "../lib/siteMetadata";
 
 export const metadata: Metadata = pageMetadata(
   "Expertise",
-  "Explore Pranav Gujjar's expertise in applied machine learning, Computer Vision, NLP, speech synthesis, and production engineering.",
+  "Explore Pranav Gujjar's expertise in production machine learning, Generative AI, RAG, MLOps, computer vision, NLP and analytics.",
   "/expertise",
 );
 

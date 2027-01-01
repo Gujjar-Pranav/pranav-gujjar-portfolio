@@ -4,33 +4,47 @@ const contactLinks = [
   {
     number: "01",
     title: "Email",
+    description: "pranav.gujjar1990@gmail.com",
+    href: "mailto:pranav.gujjar1990@gmail.com",
+    action: "Email",
+  },
+  {
+    number: "02",
+    title: "Alternative Email",
     description: "mr.pranavgujjar@gmail.com",
     href: "mailto:mr.pranavgujjar@gmail.com",
     action: "Email",
   },
   {
-    number: "02",
+    number: "03",
     title: "Phone",
+    description: "+91 9632901006",
+    href: "tel:+919632901006",
+    action: "Call",
+  },
+  {
+    number: "04",
+    title: "Alternative Phone",
     description: "+91 9008913366",
     href: "tel:+919008913366",
     action: "Call",
   },
   {
-    number: "03",
+    number: "05",
     title: "LinkedIn",
     description: "Professional connections & opportunities",
     href: "https://www.linkedin.com/in/pranav-b-gujjar",
     action: "Connect",
   },
   {
-    number: "04",
+    number: "06",
     title: "GitHub",
     description: "Explore my code and engineering work",
     href: "https://github.com/Gujjar-Pranav",
     action: "Explore",
   },
   {
-    number: "05",
+    number: "07",
     title: "Curriculum Vitae",
     description: "Experience, education & technical background",
     href: "/Pranav_Gujjar_CV.pdf",
@@ -83,12 +97,39 @@ export default function Contact() {
                 Find me here
               </h2>
               <span className="text-xs tracking-[0.15em] text-[#8b96a7]">
-                05 CHANNELS
+                {String(contactLinks.length).padStart(2, "0")} CHANNELS
               </span>
             </div>
 
             <div className="overflow-hidden rounded-2xl border border-[#e2e8f0] bg-white">
-              {contactLinks.map((link, index) => (
+              {[
+                { title: "Email", items: contactLinks.slice(0, 2) },
+                { title: "Phone", items: contactLinks.slice(2, 4) },
+              ].map((group, index) => (
+                <div
+                  key={group.title}
+                  className={`flex items-start gap-3 px-5 py-3.5 ${index ? "border-t border-[#e7ebf1]" : ""}`}
+                >
+                  <span className="pt-1 text-xs font-semibold tracking-widest text-[#8b96a7]">
+                    {String(index + 1).padStart(2, "0")}
+                  </span>
+                  <div className="min-w-0 flex-1">
+                    <h3 className="text-lg font-semibold text-[#172238]">{group.title}</h3>
+                    <div className="mt-2 grid grid-cols-2 divide-x divide-[#e7ebf1]">
+                      {group.items.map((item, itemIndex) => (
+                        <a
+                          key={item.href}
+                          href={item.href}
+                          className={`min-w-0 break-all text-[12px] leading-5 text-[#315db6] hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 ${itemIndex ? "pl-3" : "pr-3"}`}
+                        >
+                          {item.description}
+                        </a>
+                      ))}
+                    </div>
+                  </div>
+                </div>
+              ))}
+              {contactLinks.slice(4).map((link, index) => (
                 <a
                   key={link.number}
                   href={link.href}
@@ -98,12 +139,10 @@ export default function Contact() {
                       ? "noopener noreferrer"
                       : undefined
                   }
-                  className={`group flex items-center gap-4 px-5 py-3.5 transition-colors hover:bg-[#f7f9fd] ${
-                    index !== 0 ? "border-t border-[#e7ebf1]" : ""
-                  }`}
+                  className="group flex items-center gap-4 border-t border-[#e7ebf1] px-5 py-3.5 transition-colors hover:bg-[#f7f9fd]"
                 >
                   <span className="self-start pt-1 text-xs font-semibold tracking-widest text-[#8b96a7]">
-                    {link.number}
+                    {String(index + 3).padStart(2, "0")}
                   </span>
 
                   <div className="min-w-0 flex-1">

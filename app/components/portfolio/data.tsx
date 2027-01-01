@@ -2,6 +2,7 @@
 
 import type { Education, Experience, Project, SkillGroup } from "./types";
 import type { ReactNode } from "react";
+import { additionalCaseStudies } from "../../../data/caseStudies";
 
 import {
   BarChart3,
@@ -67,13 +68,16 @@ export const NAV = [
 
 export const experience: Experience[] = [
   {
-    role: "AI Engineer",
-    company: "ForceField Training.AI · West Midlands, UK",
-    period: "Sept 2026 — Present",
+    role: "AI/ML Engineer",
+    company: "Deloitte · Bengaluru, India",
+    period: "Sep 2025 — Present",
     bullets: [
-      "Engineering a production AI movement-intelligence platform with MediaPipe Pose and real-time computer vision for exercise assessment, scoring and personalized coaching.",
-      "Designed browser-based inference and secure athlete/coach workflows using JavaScript, Supabase, PostgreSQL RLS and Vercel; CV reports 80%+ reduction in manual assessment effort.",
-      "Built AI-driven workout logic across 20+ exercise modules and 31 progressive challenge levels, with adaptive feedback, progression analytics and CI/CD.",
+      "Healthcare Claims & Patient Risk Analytics Platform — Built XGBoost patient readmission-risk and claim-denial models with feature engineering, model validation and hyperparameter tuning, improving recall by 9% over baseline.",
+      "Managed ML experiments with MLflow; developed an Azure OpenAI and Azure AI Search RAG assistant for clinical and policy documents, reducing search and reporting effort by 32%.",
+      "Insurance Claims Fraud Detection & Automation — Developed XGBoost fraud-scoring and claim-severity models with Python, scikit-learn and PySpark, improving precision by 11% and reducing false positives by 14%.",
+      "Integrated LLM-based document extraction into FastAPI workflows with Docker and CI/CD, reducing manual claim review by 38%.",
+      "Insurance Customer Churn & Premium Forecasting — Developed customer churn classifiers and time-series premium-forecasting workflows in Python and scikit-learn; supported MLflow tracking, retraining and model monitoring with Azure ML.",
+      "Delivered forecast and retention insights through Power BI, helping improve campaign response by 17%.",
     ],
   },
   {
@@ -97,11 +101,22 @@ export const experience: Experience[] = [
   },
   {
     role: "Data Science Intern",
-    company: "Vertexblue Pvt Ltd · India",
+    company: "Vertexblue Pvt Ltd · Ahmedabad, India",
     period: "Jun 2022 — Dec 2022",
     bullets: [
       "Improved forecasting accuracy by 15% using ARIMA and RNN-based time-series models in Python.",
       "Delivered analytics and automated reporting workflows contributing to 10%+ cost reduction and 30% lower manual processing overhead, as reported in CV.",
+    ],
+  },
+  {
+    role: "Operations Manager",
+    company: "Wesco Wood Pvt Ltd · Furniture Manufacturing | Data Science & Process Improvement",
+    period: "Jan 2021 — Aug 2023",
+    bullets: [
+      "Analysed dealer/channel performance, sales trends and marketing ROI with Python, SQL and Power BI, informing 14% marketing-budget reallocation.",
+      "Used inventory and consumption analytics to refine reorder thresholds, reducing carrying costs by 9% and stock-outs by 11%.",
+      "Applied statistical analysis and scikit-learn to production defects and scrap drivers, contributing to a 9% reduction in rework and waste.",
+      "Built ARIMA/Prophet demand forecasts for production planning, improving forecast accuracy by 12%; automated Power BI reporting to save 15 hours per month.",
     ],
   },
 ];
@@ -113,12 +128,14 @@ export const education: Education[] = [
     period: "Sept 2023 — Sept 2024",
     notes: [
       "Focus: Machine Learning, NLP, Computer Vision, and Time Series",
-      "Dissertation: Retinal vessel segmentation (U-Net / Dense U-Net)",
+      "Dissertation: TensorFlow U-Net / Dense U-Net retinal vessel segmentation (DRIVE); 97.34% ROC-AUC",
     ],
   },
 ];
 
 export const certGroups: { title: string; items: string[] }[] = [
+  { title: "Cloud ML & MLOps", items: ["AWS ML Engineer Associate Specialization — AWS / Coursera (Dec 2026; course completion)", "Explore Azure Databricks — Microsoft Learn", "Use Apache Spark in Azure Databricks — Microsoft Learn", "Train a Machine Learning Model in Azure Databricks — Microsoft Learn"] },
+  { title: "Generative AI & Agents", items: ["Fundamentals of Building AI Agents — IBM / Coursera (100%, Dec 2026)", "IBM coursework: Generative AI applications, RAG, vector databases, advanced RAG and multimodal AI"] },
   {
     title: "Advanced (ML / DL)",
     items: [
@@ -171,10 +188,14 @@ export const achievements: { title: string; note: string; icon: ReactNode }[] =
   ];
 
 export const projects: Project[] = [
+  ...additionalCaseStudies.map((study) => ({
+    title: study.title, description: study.description, tags: study.tags, links: {},
+    highlights: study.highlights, architecture: study.architecture,
+  })),
   {
-    title: "ForceField — AI Movement Intelligence Platform",
+    title: "AI Movement Intelligence Platform",
     description:
-      "Professional end-to-end AI product engineering for a UK startup. Translated the founder's vision and Figma designs into a working Computer Vision MVP, delivering frontend, backend, real-time movement assessment, exercise validation, adaptive voice coaching, and secure athlete/coach workflows. The first MVP is being tested in the UK market with more than 60 players using the platform. Designed a cost-conscious architecture using browser-based inference, Vercel Pro, and Supabase Free, with an upgrade path as demand grows.",
+      "Voluntary end-to-end AI product engineering contribution for an anonymised UK startup. Translated the founder's vision and Figma designs into a working Computer Vision MVP, delivering frontend, backend, real-time movement assessment, exercise validation, adaptive voice coaching, and secure athlete/coach workflows. The first MVP was reported to have more than 60 players testing the platform in the UK market. Designed a cost-conscious architecture using browser-based inference, Vercel Pro, and Supabase Free, with an upgrade path as demand grows. Reported project outcome: 80%+ reduction in manual assessment effort.",
     tags: [
       "MediaPipe Pose",
       "Computer Vision",
@@ -189,13 +210,13 @@ export const projects: Project[] = [
     ],
     links: {},
     highlights: [
-      "Translated the UK startup founder's vision and Figma designs into a functional AI-powered MVP, taking ownership of frontend, backend, and AI integration.",
+      "Translated the UK startup founder's vision and Figma designs into a functional AI-powered MVP, contributing across frontend, backend, and AI integration.",
       "Engineered browser-based real-time pose estimation, movement validation, repetition and hold detection, scoring, and adaptive voice coaching.",
       "Built secure athlete and coach workflows using Supabase authentication, PostgreSQL, and row-level security, with data protection considered in the architecture.",
       "Implemented 20+ exercise modules and 31 progressive challenge levels with automated assessment, progression tracking, and analytics.",
-      "Delivered the first MVP for UK-market testing, with more than 60 players currently using the platform.",
+      "Delivered the first MVP for UK-market testing, with more than 60 players reported to be testing the platform.",
       "Designed a startup-budget infrastructure strategy using Vercel Pro and Supabase Free, avoiding dedicated GPU/model-serving infrastructure and allowing paid-tier upgrades when required.",
-      "CV-reported outcomes include an 80%+ reduction in manual movement assessment effort and approximately US$45/month initial infrastructure spend.",
+      "CV-reported outcomes include an 80%+ reduction in manual movement assessment effort and approximately US$20/month initial infrastructure spend (as reported in the updated CV).",
     ],
     architecture: [
       "Founder vision and Figma designs → responsive frontend and interactive workout experiences.",
@@ -242,7 +263,7 @@ export const projects: Project[] = [
       "/projects/strategic-intelligence_4.png",
     ],
     highlights: [
-      "Deterministic, reproducible segmentation runs (run ID + persisted artifacts)",
+      "Led a team of five developing reproducible K-Means segmentation; reported 20–25% better targeting, 30–35% less analysis effort and 40% faster decision cycles.",
       "Decision-oriented insights: revenue share, promo responsiveness, discount-risk, channel mix",
       "Scenario simulations operate on persisted runs (no retraining required)",
       "Executive-first UI with print-optimized exports",
@@ -289,7 +310,7 @@ export const projects: Project[] = [
       "/projects/review-sense-ai_4.png",
     ],
     highlights: [
-      "Confidence + risk scoring to route auto-approve vs manual review",
+      "Calibrated TF-IDF/SVM achieved 85.55% accuracy and 0.853 F1; confidence and risk scoring support manual review routing",
       "Detection of tricky reviews (negation, mixed sentiment, vague wording)",
       "Executive insights + explainability dashboards",
       "CI quality gates and artifact validation",
@@ -469,6 +490,8 @@ export const projects: Project[] = [
 ];
 
 export const skillGroups: SkillGroup[] = [
+  { title: "Enterprise GenAI", subtitle: "Retrieval and document automation", items: ["Azure OpenAI", "Azure AI Search", "RAG", "LLMs", "Prompt Engineering"] },
+  { title: "Cloud ML & Analytics", subtitle: "Model lifecycle and data workflows", items: ["XGBoost", "MLflow", "Azure ML", "Model Registry", "Azure Databricks", "PySpark", "Azure DevOps", "ARIMA", "Prophet"] },
   {
     title: "Core",
     subtitle: "Primary tools used across projects",
@@ -555,6 +578,15 @@ const pick = (...titles: string[]) =>
   titles.filter((t) => PROJECT_TITLES.has(t));
 
 export const SKILL_TO_PROJECTS: SkillToProjectsMap = {
+  XGBoost: pick("Healthcare Claims & Patient Risk Analytics Platform", "Insurance Claims Fraud Detection & Automation"),
+  MLflow: pick("Healthcare Claims & Patient Risk Analytics Platform", "Insurance Customer Churn & Premium Forecasting"),
+  "Azure OpenAI": pick("Healthcare Claims & Patient Risk Analytics Platform"),
+  "Azure AI Search": pick("Healthcare Claims & Patient Risk Analytics Platform"),
+  RAG: pick("Healthcare Claims & Patient Risk Analytics Platform"),
+  LLMs: pick("Insurance Claims Fraud Detection & Automation"),
+  PySpark: pick("Insurance Claims Fraud Detection & Automation"),
+  "Azure ML": pick("Insurance Customer Churn & Premium Forecasting"),
+  "Dense U-Net": pick("Retinal Vessel Segmentation"),
   // Core tools
   Python: pick(
     "Strategic Intelligence Stack",
@@ -571,7 +603,7 @@ export const SKILL_TO_PROJECTS: SkillToProjectsMap = {
     "Glass Identification",
   ),
   PyTorch: pick("Retina-AI"),
-  TensorFlow: pick(),
+  TensorFlow: pick("Retinal Vessel Segmentation"),
   FastAPI: pick("Strategic Intelligence Stack", "Glass Identification"),
   Streamlit: pick(
     "ReviewSense AI",
@@ -604,13 +636,13 @@ export const SKILL_TO_PROJECTS: SkillToProjectsMap = {
 
   // Voice coaching and browser speech synthesis
   "Text-to-Speech (TTS)": pick(
-    "ForceField — AI Movement Intelligence Platform",
+    "AI Movement Intelligence Platform",
   ),
   "Adaptive Voice Coaching": pick(
-    "ForceField — AI Movement Intelligence Platform",
+    "AI Movement Intelligence Platform",
   ),
   "Browser Speech Synthesis": pick(
-    "ForceField — AI Movement Intelligence Platform",
+    "AI Movement Intelligence Platform",
   ),
 
   // NLP & Speech
@@ -621,29 +653,29 @@ export const SKILL_TO_PROJECTS: SkillToProjectsMap = {
   "Speech-to-Text (Whisper)": pick("Meeting Task Assignment"),
 
   // Professional Computer Vision and product engineering
-  "MediaPipe Pose": pick("ForceField — AI Movement Intelligence Platform"),
-  "Pose Estimation": pick("ForceField — AI Movement Intelligence Platform"),
-  "Movement Validation": pick("ForceField — AI Movement Intelligence Platform"),
+  "MediaPipe Pose": pick("AI Movement Intelligence Platform"),
+  "Pose Estimation": pick("AI Movement Intelligence Platform"),
+  "Movement Validation": pick("AI Movement Intelligence Platform"),
   "Biomechanical Analysis": pick(
-    "ForceField — AI Movement Intelligence Platform",
+    "AI Movement Intelligence Platform",
   ),
-  "Real-Time Inference": pick("ForceField — AI Movement Intelligence Platform"),
-  "Voice Coaching": pick("ForceField — AI Movement Intelligence Platform"),
+  "Real-Time Inference": pick("AI Movement Intelligence Platform"),
+  "Voice Coaching": pick("AI Movement Intelligence Platform"),
   "Full-Stack Engineering": pick(
-    "ForceField — AI Movement Intelligence Platform",
+    "AI Movement Intelligence Platform",
   ),
-  "Figma to Frontend": pick("ForceField — AI Movement Intelligence Platform"),
-  JavaScript: pick("ForceField — AI Movement Intelligence Platform"),
-  Supabase: pick("ForceField — AI Movement Intelligence Platform"),
-  "Row-Level Security": pick("ForceField — AI Movement Intelligence Platform"),
+  "Figma to Frontend": pick("AI Movement Intelligence Platform"),
+  JavaScript: pick("AI Movement Intelligence Platform"),
+  Supabase: pick("AI Movement Intelligence Platform"),
+  "Row-Level Security": pick("AI Movement Intelligence Platform"),
   Vercel: pick(
-    "ForceField — AI Movement Intelligence Platform",
+    "AI Movement Intelligence Platform",
     "Strategic Intelligence Stack",
   ),
 
   // CV
-  "U-Net": pick(),
-  "Image Segmentation": pick(),
+  "U-Net": pick("Retinal Vessel Segmentation"),
+  "Image Segmentation": pick("Retinal Vessel Segmentation"),
   Augmentation: pick(),
   "Dice/IoU": pick(),
   "Preprocessing (CLAHE)": pick(),
@@ -664,7 +696,7 @@ export const SKILL_TO_PROJECTS: SkillToProjectsMap = {
     "Glass Identification",
   ),
   PostgreSQL: pick(
-    "ForceField — AI Movement Intelligence Platform",
+    "AI Movement Intelligence Platform",
     "Strategic Intelligence Stack",
   ),
   MongoDB: pick(),

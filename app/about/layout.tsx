@@ -3,7 +3,7 @@ import { pageMetadata } from "../lib/siteMetadata";
 
 export const metadata: Metadata = pageMetadata(
   "About",
-  "Learn about Pranav Gujjar's AI engineering experience, UK startup product development, education, and end-to-end machine learning work.",
+  "Learn about Pranav Gujjar's professional AI/ML experience across healthcare, insurance and manufacturing, voluntary engineering projects, education and credentials.",
   "/about",
 );
 

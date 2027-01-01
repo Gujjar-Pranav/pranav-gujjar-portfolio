@@ -1,10 +1,12 @@
 import type { MetadataRoute } from "next";
 import { SITE_URL } from "./lib/siteMetadata";
+import { additionalCaseStudies } from "../data/caseStudies";
 
 // Server-safe list of published portfolio project URLs.
 // Keep this list aligned with the Projects page.
 const projectSlugs = [
-  "forcefield-ai-movement-intelligence-platform",
+  ...additionalCaseStudies.map((study) => study.slug),
+  "ai-movement-intelligence-platform",
   "strategic-intelligence-stack",
   "reviewsense-ai",
   "diabetes-prediction-app",

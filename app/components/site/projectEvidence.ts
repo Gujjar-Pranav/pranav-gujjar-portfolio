@@ -1,3 +1,5 @@
+import { additionalCaseStudies } from "../../../data/caseStudies";
+
 /**
  * Business value and engineering evidence for portfolio projects.
  *
@@ -13,12 +15,13 @@ export const projectEvidence: Record<
     facts: [string, string, string];
   }
 > = {
-  "ForceField — AI Movement Intelligence Platform": {
-    category: "Professional AI product / UK startup",
+  ...Object.fromEntries(additionalCaseStudies.map(({ title, category, value, problem, facts }) => [title, { category, value, problem, facts }])),
+  "AI Movement Intelligence Platform": {
+    category: "Voluntary AI engineering project / UK startup",
     problem:
       "A UK startup needed to translate its founder's vision into a usable AI movement-intelligence product while controlling infrastructure costs. Manual movement assessment was difficult to scale, and dedicated server-side inference would increase cost and latency. The engineering challenge was to deliver a high-quality MVP combining real-time Computer Vision, adaptive coaching, secure athlete workflows, and a sustainable infrastructure strategy.",
     value:
-      "Delivered the first UK-market MVP with 60+ players, taking end-to-end engineering ownership across Figma implementation, frontend, backend, real-time AI detection, and voice coaching. Designed cost-conscious infrastructure using Vercel Pro, Supabase Free, browser-based inference, and secure athlete/coach access.",
+      "Contributed to the first UK-market MVP with 60+ players, covering end-to-end engineering across Figma implementation, frontend, backend, real-time AI detection, and voice coaching. Designed cost-conscious infrastructure using Vercel Pro, Supabase Free, browser-based inference, and secure athlete/coach access.",
     facts: [
       "60+ MVP players",
       "80%+ less manual assessment",
@@ -31,7 +34,7 @@ export const projectEvidence: Record<
     category: "Decision intelligence",
     value:
       "Transform customer data into actionable business insights. Discover customer segments, understand commercial patterns, and evaluate what-if strategies without retraining models.",
-    facts: ["Customer segmentation", "What-if simulation", "FastAPI + Next.js"],
+    facts: ["20–25% better campaign targeting", "30–35% less analysis effort", "40% faster decisions"],
   },
 
   "ReviewSense AI": {
@@ -42,8 +45,8 @@ export const projectEvidence: Record<
       "Turn unstructured customer feedback into prioritized, decision-ready insights using sentiment classification, calibrated confidence, and risk-aware review routing.",
     facts: [
       "85.55% test accuracy",
-      "Confidence calibration",
-      "Risk-based routing",
+      "0.853 F1",
+      "Confidence & risk routing",
     ],
   },
 

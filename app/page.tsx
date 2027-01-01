@@ -4,19 +4,19 @@ import Shell from "./components/site/Shell";
 
 const impactMetrics = [
   {
-    value: "5+",
-    label: "AI/ML MVPs Built",
-    detail: "End-to-end delivery",
+    value: "9%",
+    label: "Recall improvement",
+    detail: "Healthcare risk models",
   },
   {
-    value: "80%+",
-    label: "Manual Assessment",
-    detail: "80%+ less manual effort",
+    value: "32%",
+    label: "Less search & reporting effort",
+    detail: "Healthcare RAG assistant",
   },
   {
-    value: "40%",
-    label: "Faster Decision Cycles",
-    detail: "Customer intelligence",
+    value: "38%",
+    label: "Less manual claim review",
+    detail: "LLM document automation",
   },
   {
     value: "97.34%",
@@ -34,11 +34,11 @@ export default function Home() {
         <div className="site-container grid min-h-[calc(100svh-155px)] items-center gap-10 py-8 lg:grid-cols-[1.25fr_.75fr] lg:gap-12 lg:py-10">
           <div>
             <p className="eyebrow mb-5">
-              AI ENGINEER
+              AI/ML ENGINEER & DATA SCIENTIST
               <span className="mx-2 text-[#c3cbd6]">/</span>
-              COMPUTER VISION
+              GENERATIVE AI
               <span className="mx-2 text-[#c3cbd6]">/</span>
-              ML & NLP
+              MLOPS
             </p>
 
             <h1 className="max-w-[760px] text-[clamp(3rem,5.2vw,5.5rem)] leading-[1.04] font-semibold tracking-[-.075em] text-[#172238]">
@@ -49,11 +49,10 @@ export default function Home() {
             </h1>
 
             <p className="mt-5 max-w-[650px] text-[15px] leading-7 text-[#657286]">
-              I engineer AI-powered products that automate workflows, improve
-              decisions, and solve real business problems. Specializing in
-              Computer Vision, Machine Learning, and NLP, I take solutions from
-              data and model development through APIs, applications, and
-              production deployment.
+              I design and deploy applied machine learning and generative AI
+              solutions across healthcare, insurance and manufacturing.
+              My work spans predictive modelling, RAG, computer vision,
+              APIs, model evaluation, MLflow and production deployment.
             </p>
 
             <div className="mt-6 flex flex-wrap gap-3">
@@ -64,6 +63,7 @@ export default function Home() {
               <Link href="/contact" className="site-outline">
                 Let&apos;s connect <span aria-hidden>↗</span>
               </Link>
+              <a href="/Pranav_Gujjar_CV.pdf" className="site-outline" download>Download CV ↗</a>
             </div>
 
             <div className="mt-8 grid grid-cols-2 gap-x-5 gap-y-5 border-t border-[#e5ebf2] pt-6 sm:grid-cols-4">
@@ -85,12 +85,12 @@ export default function Home() {
             </div>
 
             <Link
-              href="/projects/forcefield-ai-movement-intelligence-platform"
+              href="/projects/healthcare-claims-patient-risk-analytics-platform"
               className="group mt-5 block rounded-xl border border-[#dce5f2] bg-[#f8faff] px-4 py-3 transition-colors hover:border-[#a9bce1] hover:bg-[#f2f6fd] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#315db6]"
             >
               <div className="flex items-center justify-between gap-3">
                 <span className="text-[10px] font-semibold tracking-[.12em] text-[#315db6] uppercase">
-                  Featured professional work · UK startup
+                  Featured enterprise AI case study
                 </span>
                 <span
                   aria-hidden="true"
@@ -101,20 +101,19 @@ export default function Home() {
               </div>
 
               <h2 className="mt-1 text-[15px] font-semibold tracking-[-.02em] text-[#172238]">
-                ForceField — Real-Time AI Movement Intelligence
+                Healthcare Claims & Patient Risk Analytics
               </h2>
 
               <p className="mt-1 text-[12px] leading-[1.6] text-[#657286]">
-                Turned a UK startup founder&apos;s vision and Figma designs into
-                a working AI-powered MVP — owning frontend, backend, real-time
-                Computer Vision, adaptive voice coaching, and cost-conscious
-                deployment.
+                Built patient readmission-risk and claim-denial models, and
+                developed a retrieval-augmented assistant for clinical and
+                policy documents using Azure OpenAI and Azure AI Search.
               </p>
 
               <div className="mt-2 flex flex-wrap gap-x-4 gap-y-1 text-[10px] font-medium text-[#526784]">
-                <span>60+ players testing the MVP</span>
-                <span>Browser-based AI</span>
-                <span>Cost-conscious infrastructure</span>
+                <span>XGBoost</span>
+                <span>Azure OpenAI + AI Search</span>
+                <span>MLflow</span>
               </div>
 
               <span className="mt-2 inline-block text-[11px] font-semibold text-[#315db6]">

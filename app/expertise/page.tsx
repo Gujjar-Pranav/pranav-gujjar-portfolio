@@ -3,12 +3,36 @@ import Shell from "../components/site/Shell";
 
 const expertise = [
   {
+    title: "Generative AI & RAG",
+    description: "Retrieval-augmented document assistance and LLM extraction workflows for enterprise use cases.",
+    skills: ["Azure OpenAI", "Azure AI Search", "RAG", "LLMs", "Prompt Engineering", "Document Extraction"],
+    projects: [
+      { title: "Healthcare Claims & Patient Risk Analytics Platform", slug: "healthcare-claims-patient-risk-analytics-platform" },
+      { title: "Insurance Claims Fraud Detection & Automation", slug: "insurance-claims-fraud-detection-automation" },
+    ],
+  },
+  {
+    title: "MLOps & Model Lifecycle",
+    description: "Experiment tracking, model evaluation, API integration, automated delivery, retraining and model monitoring.",
+    skills: ["MLflow", "Azure ML", "Model Registry", "Azure DevOps", "GitHub Actions", "Docker", "FastAPI", "CI/CD"],
+    projects: [
+      { title: "Insurance Customer Churn & Premium Forecasting", slug: "insurance-customer-churn-premium-forecasting" },
+      { title: "Healthcare Claims & Patient Risk Analytics Platform", slug: "healthcare-claims-patient-risk-analytics-platform" },
+      { title: "Glass Identification", slug: "glass-identification" },
+    ],
+  },
+  {
     title: "Applied Machine Learning",
     description:
       "Designing practical machine learning systems, from feature engineering and model selection to evaluation, confidence calibration, and reproducible inference.",
     skills: [
       "Python",
       "scikit-learn",
+      "XGBoost",
+      "Classification",
+      "Regression",
+      "Clustering",
+      "ARIMA / Prophet / RNN",
       "PyTorch",
       "TensorFlow",
       "Feature Engineering",
@@ -17,8 +41,10 @@ const expertise = [
     ],
     projects: [
       {
-        title: "Strategic Intelligence Stack",
-        slug: "strategic-intelligence-stack",
+        title: "Insurance Claims Fraud Detection & Automation",
+        slug: "insurance-claims-fraud-detection-automation",
+      },
+      { title: "Strategic Intelligence Stack", slug: "strategic-intelligence-stack",
       },
       { title: "Diabetes Prediction App", slug: "diabetes-prediction-app" },
       { title: "Glass Identification", slug: "glass-identification" },
@@ -42,10 +68,11 @@ const expertise = [
     ],
     projects: [
       {
-        title: "ForceField — AI Movement Intelligence Platform",
-        slug: "forcefield-ai-movement-intelligence-platform",
+        title: "AI Movement Intelligence Platform",
+        slug: "ai-movement-intelligence-platform",
       },
       { title: "Retina-AI", slug: "retina-ai" },
+      { title: "Retinal Vessel Segmentation", slug: "retinal-vessel-segmentation" },
     ],
   },
   {
@@ -65,10 +92,11 @@ const expertise = [
     ],
     projects: [
       {
-        title: "ForceField — AI Movement Intelligence Platform",
-        slug: "forcefield-ai-movement-intelligence-platform",
+        title: "AI Movement Intelligence Platform",
+        slug: "ai-movement-intelligence-platform",
       },
       { title: "ReviewSense AI", slug: "reviewsense-ai" },
+      { title: "UK Train Ticketing Chatbot", slug: "uk-train-ticketing-chatbot" },
       { title: "Meeting Task Assignment", slug: "meeting-task-assignment" },
     ],
   },
@@ -93,8 +121,8 @@ const expertise = [
     ],
     projects: [
       {
-        title: "ForceField — AI Movement Intelligence Platform",
-        slug: "forcefield-ai-movement-intelligence-platform",
+        title: "AI Movement Intelligence Platform",
+        slug: "ai-movement-intelligence-platform",
       },
       {
         title: "Strategic Intelligence Stack",
@@ -166,6 +194,12 @@ export default function Expertise() {
 
           <div className="expertise-tags">
             {[
+              "Python",
+              "SQL",
+              "PySpark",
+              "R",
+              "PostgreSQL",
+              "Azure Databricks",
               "pandas",
               "NumPy",
               "MongoDB",

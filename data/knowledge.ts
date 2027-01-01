@@ -1,3 +1,5 @@
+import { additionalCaseStudies } from "./caseStudies";
+
 // data/knowledge.ts
 
 export type KBItem = {
@@ -19,8 +21,8 @@ export const LINKS = {
   linkedin: "https://www.linkedin.com/in/pranav-b-gujjar",
   resumePdf: "/Pranav_Gujjar_CV.pdf",
   whatsapp: "https://wa.me/919008913366",
-  phone: "tel:+919008913366",
-  email: "mailto:mr.pranavgujjar@gmail.com",
+  phone: "tel:+919632901006",
+  email: "mailto:pranav.gujjar1990@gmail.com",
   linkedinCertifications:
     "https://www.linkedin.com/in/pranav-b-gujjar/details/certifications/",
   githubCertificatesRepo:
@@ -41,6 +43,18 @@ export const LINKS = {
  * Used for “click a skill → show related projects” AND “FastAPI projects?” style chat queries.
  */
 export const SKILL_PROJECT_MAP: Record<string, string[]> = {
+  XGBoost: ["Healthcare Claims & Patient Risk Analytics Platform", "Insurance Claims Fraud Detection & Automation"],
+  MLflow: ["Healthcare Claims & Patient Risk Analytics Platform", "Insurance Customer Churn & Premium Forecasting"],
+  "Azure OpenAI": ["Healthcare Claims & Patient Risk Analytics Platform"],
+  "Azure AI Search": ["Healthcare Claims & Patient Risk Analytics Platform"],
+  RAG: ["Healthcare Claims & Patient Risk Analytics Platform"],
+  LLMs: ["Healthcare Claims & Patient Risk Analytics Platform", "Insurance Claims Fraud Detection & Automation"],
+  PySpark: ["Insurance Claims Fraud Detection & Automation"],
+  "Azure ML": ["Insurance Customer Churn & Premium Forecasting"],
+  "Intent classification": ["UK Train Ticketing Chatbot"],
+  "Entity extraction": ["UK Train Ticketing Chatbot"],
+  "Dense U-Net": ["Retinal Vessel Segmentation"],
+  "MediaPipe Pose": ["AI Movement Intelligence Platform"],
   // Core
   Python: [
     "ReviewSense AI",
@@ -56,7 +70,7 @@ export const SKILL_PROJECT_MAP: Record<string, string[]> = {
     "Glass Identification",
   ],
   PyTorch: ["Retina-AI"],
-  TensorFlow: ["(Academic / coursework focus)"],
+  TensorFlow: ["Retinal Vessel Segmentation"],
   FastAPI: ["Strategic Intelligence Stack", "Glass Identification"],
   Streamlit: [
     "ReviewSense AI",
@@ -145,6 +159,10 @@ export const SKILL_PROJECT_MAP: Record<string, string[]> = {
 };
 
 export const KNOWLEDGE_BASE: KBItem[] = [
+  ...additionalCaseStudies.map((study) => ({
+    id: study.slug, title: study.title, keywords: study.keywords,
+    answer: "**" + study.title + "**\n\n" + study.description + "\n\n" + study.highlights.map((item) => "- " + item).join("\n") + "\n\n[View case study](/projects/" + study.slug + ")",
+  })),
   {
     id: "about",
     title: "About",
@@ -158,8 +176,7 @@ export const KNOWLEDGE_BASE: KBItem[] = [
       "bio",
       "introduction",
     ],
-    answer:
-      "Pranav Gujjar is a Machine Learning Engineer / Data Scientist (MSc Data Science, Distinction) building production-ready ML systems end-to-end: data → modeling → evaluation → deployment. Strong in explainability, confidence/risk scoring, and deployment using FastAPI, Streamlit, Docker, and CI/CD.",
+    answer: "Pranav Gujjar is an AI/ML Engineer at Deloitte (Sep 2025–Present) with experience in production machine learning, GenAI and computer vision across healthcare, insurance and manufacturing. MSc Data Science (Distinction), University of East Anglia. Core tools: Python, XGBoost, scikit-learn, MLflow, Azure OpenAI, Azure AI Search, FastAPI and Docker.",
   },
 
   {
@@ -188,12 +205,10 @@ export const KNOWLEDGE_BASE: KBItem[] = [
       "work",
       "intern",
       "internship",
-      "freelance",
       "career",
       "job",
     ],
-    answer:
-      "Experience:\n- ML Engineer — Freelance (Aug 2025 – Present): end-to-end ML pipelines, FastAPI inference, Streamlit dashboards, reproducible artifacts.\n- Data Science Intern — Vertexblue (Jun 2022 – Dec 2022): ~15% forecasting improvement, 10%+ cost reduction support, ~30% automation gain.",
+    answer: "**Professional experience**\n- Deloitte — AI/ML Engineer (Sep 2025–Present): healthcare risk and claims models, RAG, insurance fraud automation, churn and premium forecasting.\n- Wesco Wood Pvt Ltd — Operations Manager (Jan 2021–Aug 2023): data science and process improvement.\n\n**Internship experience**\n- DR.VIKI — AI/ML Intern (May–Sep 2026).\n- AI Variant — Data Science Intern (Nov 2025–Feb 2026).\n- Vertexblue — Data Science Intern (Jun–Dec 2022).\n\n**Voluntary project:** AI Movement Intelligence Platform for an anonymised UK startup, not formal employment.\n[Full experience](/about)",
   },
 
   {
@@ -211,8 +226,7 @@ export const KNOWLEDGE_BASE: KBItem[] = [
       "cost reduction",
       "automation",
     ],
-    answer:
-      "Achievements / ROI:\n- ~15% forecasting improvement\n- 10%+ operational cost reduction contribution\n- ~30% reduction in manual processing via automation\n- Production ML systems: FastAPI + Streamlit + Docker + CI/CD",
+    answer: "**Reported achievement metrics:**\n- Healthcare: 9% recall improvement and 32% reduction in search/reporting effort.\n- Insurance: 11% higher fraud precision, 14% fewer false positives, 38% less manual review, 17% better campaign response.\n- Manufacturing: 9% lower carrying costs, 11% fewer stock-outs, 12% better forecasting accuracy.\n- Movement intelligence: 80%+ lower manual assessment effort.\n- MSc dissertation: 97.34% ROC-AUC.",
   },
 
   {
@@ -233,8 +247,7 @@ export const KNOWLEDGE_BASE: KBItem[] = [
       "east anglia",
       "dissertation",
     ],
-    answer:
-      "Education:\n- MSc in Data Science (Distinction) — University of East Anglia, UK (Sept 2023 – Sept 2024)\n  • Focus: Machine Learning, NLP, Computer Vision, Time Series\n  • Dissertation: Retinal vessel segmentation (U-Net / Dense U-Net)",
+    answer: "MSc Data Science (Distinction), University of East Anglia, UK (Sep 2023–Sep 2024). Dissertation: TensorFlow U-Net and Dense U-Net retinal vessel segmentation on DRIVE; achieved 97.34% ROC-AUC. Coursework: statistical modelling, time series, deep learning, computer vision and NLP. [Research case study](/projects/retinal-vessel-segmentation)",
   },
 
   {
@@ -253,12 +266,7 @@ export const KNOWLEDGE_BASE: KBItem[] = [
       "linkedin certifications",
       "github certificates",
     ],
-    answer:
-      "Certifications & Courses:\n- LinkedIn certifications: " +
-      LINKS.linkedinCertifications +
-      "\n- GitHub certificates repo: " +
-      LINKS.githubCertificatesRepo +
-      "\n\nExamples (high-level):\n- Machine Learning & Deep Learning (Python & R)\n- Intermediate Machine Learning\n- Machine Learning A–Z\n- Python for Data Science & ML\n- PostgreSQL Essentials\n- Data Visualization",
+    answer: "**Courses and learning achievements**\n- AWS ML Engineer Associate Specialization — AWS / Coursera, Dec 2026 (course completion, not the proctored AWS exam).\n- IBM Fundamentals of Building AI Agents — Dec 2026, 100%.\n- Microsoft Learn: Explore Azure Databricks; Use Apache Spark in Azure Databricks; Train a Machine Learning Model in Azure Databricks.\n- IBM coursework in GenAI applications, RAG, vector databases and multimodal AI.\n[Selected credentials](/about#certifications)",
   },
 
   {
@@ -319,25 +327,7 @@ export const KNOWLEDGE_BASE: KBItem[] = [
       "ats",
       "tools",
     ],
-    answer:
-      "Skills (portfolio-aligned):\n\n" +
-      "Core (Primary tools used across projects):\n" +
-      "- Python, SQL, scikit-learn, PyTorch, TensorFlow, FastAPI, Streamlit, Docker\n\n" +
-      "Machine Learning (Modeling + evaluation in real workflows):\n" +
-      "- Supervised/Unsupervised Learning\n" +
-      "- Feature Engineering\n" +
-      "- Model Evaluation (ROC-AUC, Precision/Recall)\n" +
-      "- Calibration & Confidence Scoring\n" +
-      "- Hyperparameter Tuning\n\n" +
-      "NLP & Speech (Text pipelines + speech-to-text):\n" +
-      "- TF-IDF, Linear SVM, Text Preprocessing, Rule-based NLP, Speech-to-Text (Whisper)\n\n" +
-      "Computer Vision (Segmentation + image workflows):\n" +
-      "- U-Net, Image Segmentation, Augmentation, Dice/IoU, Preprocessing (CLAHE)\n\n" +
-      "Data & Analytics (Pipelines + BI + visualization):\n" +
-      "- pandas, NumPy, PostgreSQL, MongoDB, Matplotlib, Plotly, Power BI, Tableau\n\n" +
-      "MLOps (Production readiness + repeatability):\n" +
-      "- CI/CD (GitHub Actions), Model Persistence, APIs, Training–Inference Parity, Reproducible Pipelines\n\n" +
-      "Tip: Ask a skill name (e.g., “FastAPI” or “Grad-CAM”) and I’ll show the related projects (no links unless you ask for a specific project).",
+    answer: "**Programming & analytics:** Python, SQL, PySpark, pandas, NumPy, R, PostgreSQL, Power BI.\n**Machine learning:** XGBoost, scikit-learn, classification, regression, clustering, ARIMA, Prophet, RNN, feature engineering, tuning, evaluation.\n**GenAI/NLP:** Azure OpenAI, RAG, Azure AI Search, LLMs, prompt engineering, TF-IDF, SVM.\n**Deep learning/CV:** PyTorch, TensorFlow, CNNs, U-Net, Dense U-Net, MediaPipe Pose, OpenCV, Grad-CAM.\n**MLOps:** MLflow, Azure ML, Model Registry, FastAPI, Docker, GitHub Actions, Azure DevOps, CI/CD.\n**Cloud/tools:** Azure Databricks, Vercel, Supabase, Render, Streamlit.\n[Explore expertise](/expertise)",
   },
 
   {
@@ -373,30 +363,29 @@ export const KNOWLEDGE_BASE: KBItem[] = [
       "case studies",
       "project list",
     ],
-    answer:
-      "Projects (quick list):\n- ForceField — AI Movement Intelligence Platform: UK startup MVP, real-time pose assessment, browser-based voice coaching, 60+ players testing the platform\n- Strategic Intelligence Stack — production-grade customer segmentation + decision intelligence\n- ReviewSense AI — sentiment + calibrated confidence/risk routing\n- Glass Identification — stacking ensemble + FastAPI + Docker + CI/CD\n- Diabetes Prediction App — probability + risk level + PDF/Excel workflow\n- Retina-AI — clinical diabetic retinopathy screening (registry → screening → explainability → PDF reports)\n- Meeting Task Assignment — offline Whisper STT → tasks JSON\n\nAsk any project name (e.g., “Retina-AI”) for full details + links.",
+    answer: "**Enterprise AI case studies**\n- Healthcare Claims & Patient Risk Analytics Platform\n- Insurance Claims Fraud Detection & Automation\n- Insurance Customer Churn & Premium Forecasting\n\n**Voluntary project**\n- AI Movement Intelligence Platform\n\n**Applied projects**\n- Strategic Intelligence Stack\n- ReviewSense AI\n- UK Train Ticketing Chatbot\n- Retina-AI\n- Diabetes Prediction App\n- Glass Identification\n- Meeting Task Assignment\n\n**Academic research:** Retinal Vessel Segmentation (97.34% ROC-AUC).\n[Explore all projects](/projects)",
   },
 
   // --- Specific projects ---
 
   {
-    id: "forcefield",
-    title: "ForceField — AI Movement Intelligence Platform",
+    id: "movement-intelligence",
+    title: "AI Movement Intelligence Platform",
     keywords: [
-      "forcefield",
-      "force field",
-      "forcefield project",
-      "forcefield training ai",
-      "forcefield ai",
+      "movement intelligence",
+      "movement intelligence platform",
+      "movement intelligence project",
+      "voluntary UK startup AI project",
+      "movement AI",
       "ai movement intelligence",
       "real time exercise detection",
       "mediapipe pose",
       "uk startup movement platform",
     ],
     answer:
-      "**ForceField — AI Movement Intelligence Platform**\n\n" +
-      "**Professional AI Engineering Project | UK Startup**\n\n" +
-      "Pranav worked with a UK startup to turn the founder's product vision and Figma designs into a working AI-powered exercise platform. His responsibilities span frontend development, backend engineering, real-time Computer Vision, movement validation, adaptive voice coaching, and deployment.\n\n" +
+      "**AI Movement Intelligence Platform**\n\n" +
+      "**Voluntary AI Engineering Contribution | UK Startup**\n\n" +
+      "Pranav voluntarily contributed to a UK startup to turn the founder's product vision and Figma designs into a working AI-powered exercise platform. His responsibilities span frontend development, backend engineering, real-time Computer Vision, movement validation, adaptive voice coaching, and deployment.\n\n" +
       "**How the system works:**\n" +
       "- The browser camera captures an athlete's movements.\n" +
       "- MediaPipe Pose estimates body landmarks directly in the browser.\n" +
@@ -404,11 +393,11 @@ export const KNOWLEDGE_BASE: KBItem[] = [
       "- Browser Speech Synthesis converts coaching feedback into spoken workout instructions.\n" +
       "- Supabase authentication, PostgreSQL, and row-level security support athlete and coach workflows.\n\n" +
       "**MVP and engineering outcomes:**\n" +
-      "- 60+ players are using the first MVP for UK-market testing.\n" +
-      "- 20+ exercise modules and 31 progressive challenge levels.\n" +
+      "- 60+ players were reported to test the first MVP in the UK market.\n" +
+      "- 20+ exercise modules and 31 progressive challenge levels.\n- 80%+ reported reduction in manual assessment effort.\n" +
       "- Cost-conscious architecture using Vercel Pro and Supabase Free, with browser-based AI inference.\n" +
       "- Security and data-protection considerations incorporated into the implementation.\n\n" +
-      "**[View ForceField case study](/projects/forcefield-ai-movement-intelligence-platform)**",
+      "**[View movement intelligence case study](/projects/ai-movement-intelligence-platform)**",
   },
 
   {
@@ -434,7 +423,7 @@ export const KNOWLEDGE_BASE: KBItem[] = [
     link: LINKS.strategicIntelRepo,
     demo: LINKS.strategicIntelDemo,
     answer:
-      "Strategic Intelligence Stack:\n- Production-grade customer segmentation + decision intelligence system\n- Deterministic segmentation runs with persisted artifacts (run_id)\n- Segment personas + KPI insights (revenue share, promo responsiveness, discount risk, channel mix)\n- Scenario simulations on persisted runs (no retraining)\n- FastAPI backend + Swagger API docs; Next.js executive-ready dashboard\n\nGitHub: " +
+      "Strategic Intelligence Stack:\n- Team of five; reported 20–25% improved campaign targeting, 30–35% less analysis effort and 40% faster decision cycles.\n- Production-grade customer segmentation + decision intelligence system\n- Deterministic segmentation runs with persisted artifacts (run_id)\n- Segment personas + KPI insights (revenue share, promo responsiveness, discount risk, channel mix)\n- Scenario simulations on persisted runs (no retraining)\n- FastAPI backend + Swagger API docs; Next.js executive-ready dashboard\n\nGitHub: " +
       LINKS.strategicIntelRepo +
       "\nLive App: " +
       LINKS.strategicIntelDemo +
@@ -468,7 +457,7 @@ export const KNOWLEDGE_BASE: KBItem[] = [
     link: LINKS.retinaAiRepo,
     demo: LINKS.retinaAiDemo,
     answer:
-      "Retina-AI — Clinical Diabetic Retinopathy Screening (MVP):\n- End-to-end workflow: patient/clinician registry → fundus upload → DR/No-DR inference\n- Confidence + image-quality gates + automatic risk stratification\n- Grad-CAM explainability integrated into the workflow\n- One-page clinical PDF reports (patient summary, prediction + confidence, risk factors, quality metrics, Grad-CAM, clinician notes)\n- Role-based authentication (Admin / Registry / Screening / Reports)\n- CI/CD via GitHub Actions (Ruff linting + import smoke tests)\n- Demo Login Credentials (public test account): Username: admin | Password: admin123\n\nGitHub: " +
+      "Retina-AI — Clinical Diabetic Retinopathy Screening (MVP):\n- End-to-end workflow: patient/clinician registry → fundus upload → DR/No-DR inference\n- Confidence + image-quality gates + automatic risk stratification\n- Grad-CAM explainability integrated into the workflow\n- One-page clinical PDF reports (patient summary, prediction + confidence, risk factors, quality metrics, Grad-CAM, clinician notes)\n- Role-based authentication (Admin / Registry / Screening / Reports)\n- CI/CD via GitHub Actions (Ruff linting + import smoke tests)\n\nGitHub: " +
       LINKS.retinaAiRepo +
       "\nLive Demo: " +
       LINKS.retinaAiDemo,
@@ -489,7 +478,7 @@ export const KNOWLEDGE_BASE: KBItem[] = [
     link: "https://github.com/Gujjar-Pranav/review-sense-ai",
     demo: "https://review-sense-ai-mvvd48vdsasmys7ecjenpa.streamlit.app/",
     answer:
-      "ReviewSense AI:\n- TF-IDF + Linear SVM + probability calibration\n- Confidence & risk scoring for auto-approve vs human review\n- Tricky review detection (negation, mixed sentiment)\n- Streamlit dashboard with insights\n\nGitHub: https://github.com/Gujjar-Pranav/review-sense-ai\nDemo: https://review-sense-ai-mvvd48vdsasmys7ecjenpa.streamlit.app/",
+      "ReviewSense AI:\n- 85.55% accuracy and 0.853 F1\n- TF-IDF + Linear SVM + probability calibration\n- Confidence & risk scoring for auto-approve vs human review\n- Tricky review detection (negation, mixed sentiment)\n- Streamlit dashboard with insights\n\nGitHub: https://github.com/Gujjar-Pranav/review-sense-ai\nDemo: https://review-sense-ai-mvvd48vdsasmys7ecjenpa.streamlit.app/",
   },
 
   {

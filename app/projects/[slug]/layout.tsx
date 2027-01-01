@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { pageMetadata } from "../../lib/siteMetadata";
+import { additionalCaseStudies } from "../../../data/caseStudies";
 
 type ProjectSEO = {
   title: string;
@@ -7,10 +8,11 @@ type ProjectSEO = {
 };
 
 const projectSEO: Record<string, ProjectSEO> = {
-  "forcefield-ai-movement-intelligence-platform": {
-    title: "ForceField — AI Movement Intelligence Platform",
+  ...Object.fromEntries(additionalCaseStudies.map(({ slug, title, description }) => [slug, { title, description }])),
+  "ai-movement-intelligence-platform": {
+    title: "AI Movement Intelligence Platform",
     description:
-      "Explore how Pranav Gujjar engineered ForceField, a browser-based AI movement intelligence platform featuring MediaPipe Pose, real-time exercise assessment, adaptive voice coaching, and Supabase-powered athlete workflows.",
+      "Explore how Pranav Gujjar contributed voluntarily to a browser-based AI movement intelligence platform for a UK startup featuring MediaPipe Pose, real-time exercise assessment, adaptive voice coaching, and Supabase-powered athlete workflows.",
   },
 
   "strategic-intelligence-stack": {

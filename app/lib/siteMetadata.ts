@@ -9,7 +9,7 @@ export const SITE_URL = configuredUrl.replace(/\/$/, "");
 export const SITE_NAME = "Pranav Gujjar";
 
 export const SITE_DESCRIPTION =
-  "Explore Pranav Gujjar's AI engineering portfolio: real-time Computer Vision, production machine learning, NLP, decision intelligence, and full-stack AI products.";
+  "Explore Pranav Gujjar's AI engineering portfolio: production machine learning, Generative AI, RAG, MLOps, computer vision, and enterprise analytics across healthcare, insurance and manufacturing.";
 
 export function pageMetadata(
   title: string,

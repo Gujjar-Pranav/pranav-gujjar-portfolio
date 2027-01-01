@@ -146,8 +146,7 @@ export default function ProjectDetail() {
                 </ol>
               ) : (
                 <p className="case-description">
-                  Refer to the source repository for architecture and
-                  implementation details.
+                  Detailed implementation information is not published for this project.
                 </p>
               )}
             </section>

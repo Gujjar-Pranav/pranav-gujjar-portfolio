@@ -3,7 +3,7 @@ import { pageMetadata } from "../lib/siteMetadata";
 
 export const metadata: Metadata = pageMetadata(
   "Projects",
-  "Explore AI and machine learning case studies including ForceField, Strategic Intelligence Stack, Retina-AI, ReviewSense AI, and more.",
+  "Explore enterprise AI case studies, RAG, healthcare analytics, insurance fraud detection, independent ML projects and academic research.",
   "/projects",
 );
 

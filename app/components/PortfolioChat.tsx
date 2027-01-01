@@ -268,19 +268,31 @@ export default function PortfolioChat() {
   async function buildReply(userText: string): Promise<string> {
     const q = normalize(userText);
 
-    // Recognize ForceField project questions before skill matching.
+    // Recognize movement intelligence project questions before skill matching.
     if (
-      q.includes("forcefield") ||
-      q.includes("force field") ||
+      q.includes("movement intelligence") ||
+      q.includes("movement-intelligence") ||
       q.includes("movement intelligence platform")
     ) {
       return (
-        kbById["forcefield"]?.answer ??
-        "Explore ForceField: /projects/forcefield-ai-movement-intelligence-platform"
+        kbById["movement-intelligence"]?.answer ??
+        "Explore AI Movement Intelligence: /projects/ai-movement-intelligence-platform"
       );
     }
 
-    // ✅ Skill → projects comes FIRST so it won’t get swallowed by KB
+    // Match specific case studies and career questions before fuzzy skill lookup.
+    const named = KNOWLEDGE_BASE.find((item) =>
+      item.id !== "movement-intelligence" &&
+      (item.title.length > 15 && q.includes(normalize(item.title)) ||
+        ["healthcare-claims-patient-risk-analytics-platform", "insurance-claims-fraud-detection-automation", "insurance-customer-churn-premium-forecasting", "uk-train-ticketing-chatbot", "retinal-vessel-segmentation"].includes(item.id) &&
+        item.keywords.some((keyword) => q.includes(normalize(keyword))))
+    );
+    if (named) return named.answer;
+    if (/\b(deloitte|wesco|current role|current company|career|internships?|experience|employment)\b/.test(q)) return kbById["experience"].answer;
+    if (/\b(certification|certifications|certificates|aws ml engineer|upskilling)\b/.test(q)) return kbById["certifications"].answer;
+    if (q === "projects" || q === "project" || q.includes("project list")) return kbById["projects"].answer;
+
+    // Skill → projects lookup
     if (isSkillIntent(userText)) {
       const skill = extractSkillFromQuery(userText);
       if (!skill) {

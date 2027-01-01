@@ -3,16 +3,19 @@ import { useMemo, useState } from "react";
 import Shell from "../components/site/Shell";
 import ProjectTile from "../components/site/ProjectTile";
 import { projects } from "../components/portfolio/data";
+import { additionalCaseStudies } from "../../data/caseStudies";
 
 const filters = [
   "All work",
+  "Enterprise AI",
   "Machine learning",
   "Computer vision",
   "NLP & speech",
 ] as const;
 type Filter = (typeof filters)[number];
 const categories: Record<string, Filter> = {
-  "ForceField — AI Movement Intelligence Platform": "Computer vision",
+  ...Object.fromEntries(additionalCaseStudies.map((study) => [study.title, study.filter])),
+  "AI Movement Intelligence Platform": "Computer vision",
   "Strategic Intelligence Stack": "Machine learning",
   "ReviewSense AI": "NLP & speech",
   "Diabetes Prediction App": "Machine learning",
@@ -45,9 +48,7 @@ export default function Projects() {
             </h1>
           </div>
           <p className="compact-lede">
-            Real applications across applied AI, machine learning, computer
-            vision, and intelligent systems. Open a project for its
-            implementation and architecture.
+            Professional case studies, voluntary engineering, independent projects and academic research spanning production ML, GenAI, NLP and computer vision.
           </p>
         </header>
         <div className="projects-toolbar">
@@ -85,11 +86,19 @@ export default function Projects() {
             />
           </label>
         </div>
-        <div className="project-editorial-grid">
-          {visible.map((p) => (
-            <ProjectTile key={p.title} p={p} index={projects.indexOf(p)} />
-          ))}
-        </div>
+        {[
+          { label: "Enterprise AI case studies", items: visible.filter((p) => categories[p.title] === "Enterprise AI") },
+          { label: "Voluntary engineering contribution", items: visible.filter((p) => p.title === "AI Movement Intelligence Platform") },
+          { label: "Independent & applied projects", items: visible.filter((p) => categories[p.title] !== "Enterprise AI" && p.title !== "AI Movement Intelligence Platform" && p.title !== "Retinal Vessel Segmentation") },
+          { label: "Academic research", items: visible.filter((p) => p.title === "Retinal Vessel Segmentation") },
+        ].filter((group) => group.items.length > 0).map((group) => (
+          <section key={group.label} className="mb-8">
+            <h2 className="mb-4 text-lg font-semibold tracking-tight text-[#172238]">{group.label}</h2>
+            <div className="project-editorial-grid">
+              {group.items.map((p) => <ProjectTile key={p.title} p={p} index={projects.indexOf(p)} />)}
+            </div>
+          </section>
+        ))}
         {visible.length === 0 && (
           <p className="empty-projects">
             No projects match this search. Try another category or keyword.
