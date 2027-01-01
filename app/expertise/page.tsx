@@ -4,20 +4,50 @@ import Shell from "../components/site/Shell";
 const expertise = [
   {
     title: "Generative AI & RAG",
-    description: "Retrieval-augmented document assistance and LLM extraction workflows for enterprise use cases.",
-    skills: ["Azure OpenAI", "Azure AI Search", "RAG", "LLMs", "Prompt Engineering", "Document Extraction"],
+    description:
+      "Retrieval-augmented document assistance and LLM extraction workflows for enterprise use cases.",
+    skills: [
+      "Azure OpenAI",
+      "Azure AI Search",
+      "RAG",
+      "LLMs",
+      "Prompt Engineering",
+      "Document Extraction",
+    ],
     projects: [
-      { title: "Healthcare Claims & Patient Risk Analytics Platform", slug: "healthcare-claims-patient-risk-analytics-platform" },
-      { title: "Insurance Claims Fraud Detection & Automation", slug: "insurance-claims-fraud-detection-automation" },
+      {
+        title: "Healthcare Claims & Patient Risk Analytics Platform",
+        slug: "healthcare-claims-patient-risk-analytics-platform",
+      },
+      {
+        title: "Insurance Claims Fraud Detection & Automation",
+        slug: "insurance-claims-fraud-detection-automation",
+      },
     ],
   },
   {
     title: "MLOps & Model Lifecycle",
-    description: "Experiment tracking, model evaluation, API integration, automated delivery, retraining and model monitoring.",
-    skills: ["MLflow", "Azure ML", "Model Registry", "Azure DevOps", "GitHub Actions", "Docker", "FastAPI", "CI/CD"],
+    description:
+      "Experiment tracking, model evaluation, API integration, automated delivery, retraining and model monitoring.",
+    skills: [
+      "MLflow",
+      "Azure ML",
+      "Model Registry",
+      "Azure DevOps",
+      "GitHub Actions",
+      "Docker",
+      "FastAPI",
+      "CI/CD",
+    ],
     projects: [
-      { title: "Insurance Customer Churn & Premium Forecasting", slug: "insurance-customer-churn-premium-forecasting" },
-      { title: "Healthcare Claims & Patient Risk Analytics Platform", slug: "healthcare-claims-patient-risk-analytics-platform" },
+      {
+        title: "Insurance Customer Churn & Premium Forecasting",
+        slug: "insurance-customer-churn-premium-forecasting",
+      },
+      {
+        title: "Healthcare Claims & Patient Risk Analytics Platform",
+        slug: "healthcare-claims-patient-risk-analytics-platform",
+      },
       { title: "Glass Identification", slug: "glass-identification" },
     ],
   },
@@ -44,7 +74,9 @@ const expertise = [
         title: "Insurance Claims Fraud Detection & Automation",
         slug: "insurance-claims-fraud-detection-automation",
       },
-      { title: "Strategic Intelligence Stack", slug: "strategic-intelligence-stack",
+      {
+        title: "Strategic Intelligence Stack",
+        slug: "strategic-intelligence-stack",
       },
       { title: "Diabetes Prediction App", slug: "diabetes-prediction-app" },
       { title: "Glass Identification", slug: "glass-identification" },
@@ -72,7 +104,10 @@ const expertise = [
         slug: "ai-movement-intelligence-platform",
       },
       { title: "Retina-AI", slug: "retina-ai" },
-      { title: "Retinal Vessel Segmentation", slug: "retinal-vessel-segmentation" },
+      {
+        title: "Retinal Vessel Segmentation",
+        slug: "retinal-vessel-segmentation",
+      },
     ],
   },
   {
@@ -96,7 +131,10 @@ const expertise = [
         slug: "ai-movement-intelligence-platform",
       },
       { title: "ReviewSense AI", slug: "reviewsense-ai" },
-      { title: "UK Train Ticketing Chatbot", slug: "uk-train-ticketing-chatbot" },
+      {
+        title: "UK Train Ticketing Chatbot",
+        slug: "uk-train-ticketing-chatbot",
+      },
       { title: "Meeting Task Assignment", slug: "meeting-task-assignment" },
     ],
   },
@@ -150,6 +188,16 @@ export default function Expertise() {
           </p>
         </header>
 
+        <div className="lab-evidence">
+          <div>
+            <strong>See technical skills in action</strong>
+            <p>
+              Experiment with model thresholds, document retrieval, computer
+              vision, drift and forecasting.
+            </p>
+          </div>
+          <Link href="/lab">Open Applied AI Lab ↗</Link>
+        </div>
         <div className="expertise-list">
           {expertise.map((domain, index) => (
             <section className="expertise-row" key={domain.title}>

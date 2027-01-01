@@ -105,7 +105,11 @@ export default function ProjectDetail() {
             <div key={fact}>
               <span className="case-proof-index">0{i + 1}</span>
               <strong>{fact}</strong>
-              <span>Implemented capability</span>
+              <span>
+                {/\d/.test(fact)
+                  ? "Reported result / scope"
+                  : "Technical capability"}
+              </span>
             </div>
           ))}
         </div>
@@ -140,13 +144,20 @@ export default function ProjectDetail() {
                   {p.architecture.map((step, i) => (
                     <li key={step}>
                       <span>{String(i + 1).padStart(2, "0")}</span>
-                      <p>{step}</p>
+                      <p>
+                        {step.split("→").map((part, j) => (
+                          <span className="architecture-stage" key={j}>
+                            {part.trim()}
+                          </span>
+                        ))}
+                      </p>
                     </li>
                   ))}
                 </ol>
               ) : (
                 <p className="case-description">
-                  Detailed implementation information is not published for this project.
+                  Detailed implementation information is not published for this
+                  project.
                 </p>
               )}
             </section>
@@ -165,6 +176,23 @@ export default function ProjectDetail() {
               <div className="case-aside-panel">
                 <p className="case-section-index">IMPLEMENTATION EVIDENCE</p>
                 <h2>Explore the application</h2>
+                <button
+                  type="button"
+                  className="case-preview"
+                  aria-label="Open product screenshot gallery"
+                  onClick={() => {
+                    setActive(0);
+                    setGalleryOpen(true);
+                  }}
+                >
+                  <Image
+                    src={shots[0]}
+                    alt={p.title + " application screenshot"}
+                    width={960}
+                    height={540}
+                    className="case-preview-img"
+                  />
+                </button>
                 <p className="case-aside-copy">
                   Screenshots are supporting material. The engineering details
                   are available directly on this page.
@@ -216,6 +244,16 @@ export default function ProjectDetail() {
               </div>
             )}
           </aside>
+        </div>
+        <div className="lab-evidence">
+          <div>
+            <strong>Explore related engineering principles</strong>
+            <p>
+              Try independent experiments on synthetic data in the Applied AI
+              Lab.
+            </p>
+          </div>
+          <Link href="/lab">Open AI Lab ↗</Link>
         </div>
         <footer className="case-next">
           <span>CONTINUE EXPLORING</span>

@@ -7,6 +7,8 @@ const links = [
   { href: "/", label: "Home" },
   { href: "/projects", label: "Projects" },
   { href: "/expertise", label: "Expertise" },
+  { href: "/lab", label: "AI Lab" },
+  { href: "/insights", label: "Notes" },
   { href: "/about", label: "About" },
   { href: "/contact", label: "Contact" },
 ];
@@ -21,7 +23,7 @@ export default function Shell({ children }: { children: React.ReactNode }) {
             PRANAV<span className="text-[#3662bf]">.</span>GUJJAR
           </Link>
           <nav
-            className="hidden items-center gap-9 md:flex"
+            className="hidden items-center gap-5 lg:gap-7 lg:flex"
             aria-label="Main navigation"
           >
             {links.map((l) => (
@@ -34,18 +36,18 @@ export default function Shell({ children }: { children: React.ReactNode }) {
               </Link>
             ))}
           </nav>
-          <div className="hidden md:block"></div>
+          <div className="hidden lg:block"></div>
           <button
             aria-label="Toggle navigation"
             aria-expanded={menu}
             onClick={() => setMenu(!menu)}
-            className="text-sm font-semibold md:hidden"
+            className="text-sm font-semibold lg:hidden"
           >
             {menu ? "Close ✕" : "Menu ☰"}
           </button>
         </div>
         {menu && (
-          <nav className="site-container flex flex-col gap-4 border-t border-slate-100 py-5 md:hidden">
+          <nav className="site-container flex flex-col gap-4 border-t border-slate-100 py-5 lg:hidden">
             {links.map((l) => (
               <Link key={l.href} href={l.href} onClick={() => setMenu(false)}>
                 {l.label}

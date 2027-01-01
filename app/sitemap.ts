@@ -16,7 +16,15 @@ const projectSlugs = [
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const mainPages = ["/", "/projects", "/expertise", "/about", "/contact"];
+  const mainPages = [
+    "/",
+    "/projects",
+    "/expertise",
+    "/lab",
+    "/insights",
+    "/about",
+    "/contact",
+  ];
 
   const projectPages = projectSlugs.map(
     (projectSlug) => `/projects/${projectSlug}`,

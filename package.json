@@ -18,7 +18,13 @@
     "react": "19.2.3",
     "react-dom": "19.2.3",
     "react-markdown": "^10.1.0",
-    "remark-gfm": "^4.0.1"
+    "remark-gfm": "^4.0.1",
+    "@tensorflow/tfjs": "4.22.0",
+    "@tensorflow-models/coco-ssd": "2.2.3",
+    "@tensorflow-models/body-pix": "2.2.1",
+    "@huggingface/transformers": "3.8.1",
+    "@mlc-ai/web-llm": "0.2.79",
+    "@mediapipe/tasks-vision": "0.10.32"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",

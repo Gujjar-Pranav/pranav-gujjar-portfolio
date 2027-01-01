@@ -1,0 +1,8 @@
+MediaPipe Tasks Vision 0.10.32 and official pretrained Google MediaPipe models.
+Copyright The MediaPipe Authors. Apache License 2.0; see LICENSE.txt.
+Unmodified Pose Landmarker Lite (float16):
+https://storage.googleapis.com/mediapipe-models/pose_landmarker/pose_landmarker_lite/float16/latest/pose_landmarker_lite.task
+Unmodified EfficientDet Lite0 (float16):
+https://storage.googleapis.com/mediapipe-models/object_detector/efficientdet_lite0/float16/latest/efficientdet_lite0.tflite
+WASM assets copied from the matching @mediapipe/tasks-vision npm package.
+Model outputs are estimates and not validated clinical measurements or safety-critical decisions.

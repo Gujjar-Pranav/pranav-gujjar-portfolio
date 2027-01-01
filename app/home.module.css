@@ -1,0 +1,519 @@
+/* Homepage-only layout and typography: independent of global size utilities. */
+.home {
+  color: #172238;
+  font-size: 17px;
+  line-height: 1.6;
+}
+.home .container {
+  width: min(calc(100% - 48px), 1180px);
+  margin-inline: auto;
+}
+.home .heroWash {
+  background: radial-gradient(ellipse at 88% 45%, #f0f5fc 0%, #fff 53%);
+}
+.home .hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(240px, 310px);
+  align-items: center;
+  gap: clamp(36px, 6vw, 88px);
+  padding-block: 45px 42px;
+}
+.home .heroCopy {
+  min-width: 0;
+}
+.home .eyebrow {
+  margin: 0 0 13px;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  line-height: 1.5;
+  text-transform: uppercase;
+  color: #315db6;
+}
+.home .heroTitle {
+  margin: 0;
+  font-size: clamp(38px, 4.9vw, 68px);
+  font-weight: 700;
+  line-height: 1.055;
+  letter-spacing: -0.055em;
+  color: #172238;
+  max-width: 760px;
+  text-wrap: balance;
+}
+.home .heroTitle span {
+  color: #315db6;
+}
+.home .lead {
+  font-size: 18px;
+  line-height: 1.67;
+  max-width: 690px;
+  margin: 21px 0 0;
+  color: #53647a;
+}
+.home .domains {
+  margin: 15px 0 0;
+  color: #42546e;
+  font-size: 15px;
+  font-weight: 600;
+}
+.home .domains span {
+  margin-inline: 7px;
+  color: #8ba0bb;
+}
+.home .actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 25px;
+}
+.home .primary,
+.home .secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 48px;
+  padding: 11px 17px;
+  border: 1px solid #dfe6ef;
+  border-radius: 9px;
+  font-size: 16px;
+  line-height: 1.35;
+  font-weight: 700;
+  text-decoration: none;
+  transition:
+    background 0.18s ease,
+    border-color 0.18s ease;
+}
+.home .primary {
+  background: #172238;
+  color: white;
+  border-color: #172238;
+}
+.home .primary:hover {
+  background: #315db6;
+  border-color: #315db6;
+}
+.home .secondary {
+  color: #172238;
+  background: #fff;
+}
+.home .secondary:hover {
+  border-color: #315db6;
+  color: #315db6;
+  background: #f8faff;
+}
+.home .profile {
+  min-width: 0;
+  width: 100%;
+  max-width: 307px;
+  margin: 0 auto;
+  padding: 10px;
+  border-radius: 20px;
+  border: 1px solid #dfe6ef;
+  background: white;
+  box-shadow: 0 8px 30px #1722380a;
+}
+.home .portrait {
+  position: relative;
+  aspect-ratio: 3 / 4;
+  overflow: hidden;
+  border-radius: 13px;
+  background: #e9edf3;
+}
+.home .photo {
+  object-fit: cover;
+  object-position: center;
+}
+.home .profileCaption {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 10px 4px 3px;
+}
+.home .profileCaption strong {
+  font-size: 17px;
+  line-height: 1.35;
+}
+.home .profileCaption span {
+  font-size: 14px;
+  color: #53647a;
+  line-height: 1.5;
+}
+.home .outcomes {
+  padding-block: 19px 0;
+}
+.home .proofHeading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 6px 22px;
+  margin-bottom: 14px;
+}
+.home .proofHeading h2 {
+  margin: 0;
+  font-size: 24px;
+  letter-spacing: -0.035em;
+  font-weight: 700;
+  line-height: 1.25;
+}
+.home .proofHeading p {
+  margin: 0;
+  font-size: 14px;
+  color: #53647a;
+}
+.home .metricGrid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  border: 1px solid #dce5f0;
+  border-radius: 14px;
+  background: #f6f8fc;
+  overflow: hidden;
+}
+.home .metric {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+  padding: 20px;
+  text-decoration: none;
+  color: #172238;
+  transition: background 0.18s ease;
+}
+.home .metric + .metric {
+  border-left: 1px solid #dce5f0;
+}
+.home .metric:hover {
+  background: #edf3fc;
+}
+.home .metric:focus-visible {
+  outline-offset: -4px;
+}
+.home .metricTop {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 6px;
+  width: 100%;
+  color: #315db6;
+}
+.home .metricValue {
+  font-size: clamp(28px, 3.5vw, 42px);
+  font-weight: 700;
+  letter-spacing: -0.055em;
+  line-height: 1.1;
+  font-variant-numeric: tabular-nums;
+}
+.home .metric strong {
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+.home .metricDetail {
+  font-size: 14px;
+  line-height: 1.45;
+  color: #53647a;
+}
+.home .section {
+  padding-top: 52px;
+}
+.home .sectionHead {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 24px;
+  align-items: flex-end;
+  justify-content: space-between;
+  margin-bottom: 22px;
+}
+.home .sectionHead .eyebrow,
+.home .approachIntro .eyebrow {
+  margin-bottom: 8px;
+}
+.home .sectionHead h2,
+.home .approach h2 {
+  margin: 0;
+  font-size: clamp(30px, 3.1vw, 40px);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.045em;
+}
+.home .sectionIntro {
+  margin: -8px 0 22px;
+  font-size: 17px;
+  color: #53647a;
+  max-width: 830px;
+}
+.home .workGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+.home .workCard,
+.home .solutionCard {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  padding: 23px;
+  border: 1px solid #dfe6ef;
+  border-radius: 13px;
+  background: #fff;
+  transition: border-color 0.18s ease;
+}
+.home .workCard:hover,
+.home .solutionCard:hover {
+  border-color: #a8bcdf;
+}
+.home .category {
+  margin: 0 0 10px;
+  font-size: 14px;
+  line-height: 1.45;
+  color: #315db6;
+  font-weight: 700;
+}
+.home .workCard h3,
+.home .solutionCard h3 {
+  margin: 0 0 10px;
+  font-size: 24px;
+  line-height: 1.25;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+}
+.home .workCard h3 a {
+  text-decoration: none;
+  color: inherit;
+}
+.home .workCard h3 a:hover {
+  color: #315db6;
+}
+.home .description {
+  margin: 0 0 18px;
+  font-size: 16px;
+  color: #53647a;
+  line-height: 1.6;
+}
+.home .workEvidence {
+  margin-top: auto;
+  padding: 11px 12px;
+  border-radius: 7px;
+  background: #f0f5fc;
+  color: #234b92;
+  font-size: 15px;
+  line-height: 1.5;
+  font-weight: 700;
+}
+.home .stack {
+  font-size: 14px;
+  color: #53647a;
+  line-height: 1.5;
+  margin: 12px 0;
+}
+.home .textLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #315db6;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.45;
+  text-decoration: none;
+  align-self: flex-start;
+}
+.home .sectionHead > .textLink {
+  align-self: flex-end;
+}
+.home .textLink:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.home .solutionGrid {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 16px;
+}
+.home .solutionCard {
+  grid-column: span 2;
+}
+.home .solutionCard:nth-last-child(-n + 2) {
+  grid-column: span 3;
+}
+.home .solutionCard h3 {
+  font-size: 22px;
+}
+.home .solutionLinks {
+  display: flex;
+  gap: 10px 18px;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  margin-top: auto;
+  padding-top: 15px;
+  border-top: 1px solid #e4eaf2;
+}
+.home .approach {
+  margin-top: 44px;
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+  gap: 28px;
+  align-items: center;
+  padding: 27px;
+  background: #f5f7fb;
+  border: 1px solid #dfe6ef;
+  border-radius: 14px;
+}
+.home .approach h2 {
+  font-size: clamp(27px, 2.8vw, 36px);
+  margin-bottom: 15px;
+}
+.home .steps {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.home .steps li {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  padding: 12px 14px;
+  border: 1px solid #e1e7f0;
+  border-radius: 8px;
+  background: #fff;
+}
+.home .stepNumber {
+  font-size: 13px;
+  color: #315db6;
+  font-weight: 700;
+}
+.home .steps strong {
+  font-size: 19px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+.home .steps li > span:last-child {
+  font-size: 15px;
+  color: #53647a;
+  line-height: 1.45;
+}
+.home .contact {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+  align-items: center;
+  margin-top: 36px;
+  border-top: 1px solid #e1e7f0;
+  padding-block: 28px 45px;
+}
+.home .contact h2 {
+  font-size: 26px;
+  line-height: 1.25;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  margin: 0 0 7px;
+}
+.home .contact p {
+  margin: 0;
+  color: #53647a;
+  font-size: 16px;
+}
+@media (max-width: 950px) {
+  .home .hero {
+    grid-template-columns: minmax(0, 1fr) 246px;
+    gap: 28px;
+  }
+  .home .heroTitle {
+    font-size: clamp(40px, 5.7vw, 55px);
+  }
+  .home .workGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .home .workCard:last-child {
+    grid-column: 1 / -1;
+  }
+  .home .solutionGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .home .solutionCard,
+  .home .solutionCard:nth-last-child(-n + 2) {
+    grid-column: auto;
+  }
+  .home .solutionCard:last-child {
+    grid-column: 1 / -1;
+  }
+  .home .metric {
+    padding: 16px;
+  }
+}
+@media (max-width: 720px) {
+  .home .container {
+    width: calc(100% - 32px);
+  }
+  .home .hero {
+    grid-template-columns: minmax(0, 1fr);
+    padding-block: 32px 24px;
+    gap: 26px;
+  }
+  .home .heroTitle {
+    font-size: clamp(36px, 8vw, 52px);
+  }
+  .home .profile {
+    max-width: 245px;
+  }
+  .home .lead {
+    font-size: 17px;
+  }
+  .home .metricGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .home .metric:nth-child(3) {
+    border-left: 0;
+  }
+  .home .metric:nth-child(n + 3) {
+    border-top: 1px solid #dce5f0;
+  }
+  .home .metricValue {
+    font-size: 32px;
+  }
+  .home .workGrid,
+  .home .solutionGrid,
+  .home .approach {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .home .section {
+    padding-top: 35px;
+  }
+  .home .approach {
+    padding: 19px;
+    margin-top: 34px;
+    gap: 20px;
+  }
+  .home .contact {
+    padding-block: 24px 32px;
+  }
+}
+@media (max-width: 380px) {
+  .home .metric {
+    padding: 12px;
+  }
+  .home .metricValue {
+    font-size: 28px;
+  }
+  .home .steps {
+    grid-template-columns: 1fr;
+  }
+  .home .actions > a {
+    flex: 1 1 100%;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .home .primary,
+  .home .secondary,
+  .home .metric,
+  .home .workCard,
+  .home .solutionCard {
+    transition: none;
+  }
+}

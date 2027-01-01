@@ -64,15 +64,15 @@ export default function Contact() {
           </span>
         </div>
 
-        <div className="grid gap-8 lg:grid-cols-[1.05fr_0.95fr] lg:gap-14">
+        <div className="contact-layout grid gap-8 lg:gap-14">
           <div>
-            <h1 className="max-w-2xl text-[clamp(2.7rem,4.5vw,4.5rem)] leading-[1.06] font-semibold tracking-[-0.065em] text-[#172238]">
+            <h1 className="portfolio-display max-w-2xl leading-[1.06] font-semibold tracking-[-0.065em] text-[#172238]">
               Let&apos;s build
               <br />
               something <span className="text-[#315db6]">meaningful.</span>
             </h1>
 
-            <p className="mt-5 max-w-lg text-base leading-7 text-[#657286]">
+            <p className="contact-intro mt-5 max-w-lg leading-7 text-[#657286]">
               I work at the intersection of artificial intelligence, machine
               learning, and practical software engineering. I&apos;m interested
               in ambitious ideas that turn complex problems into useful,
@@ -83,7 +83,7 @@ export default function Contact() {
               <p className="text-sm font-semibold text-[#172238]">
                 Have a project or opportunity in mind?
               </p>
-              <p className="mt-2 max-w-md text-sm leading-7 text-[#657286]">
+              <p className="contact-note mt-2 max-w-md leading-7 text-[#657286]">
                 Whether it&apos;s an AI engineering role, an applied ML
                 collaboration, or a technical challenge, I&apos;d be glad to
                 connect.
@@ -93,7 +93,7 @@ export default function Contact() {
 
           <div className="lg:pt-2">
             <div className="mb-4 flex items-center justify-between">
-              <h2 className="text-lg font-semibold tracking-tight text-[#172238]">
+              <h2 className="contact-section-title font-semibold tracking-tight text-[#172238]">
                 Find me here
               </h2>
               <span className="text-xs tracking-[0.15em] text-[#8b96a7]">
@@ -114,13 +114,13 @@ export default function Contact() {
                     {String(index + 1).padStart(2, "0")}
                   </span>
                   <div className="min-w-0 flex-1">
-                    <h3 className="text-lg font-semibold text-[#172238]">{group.title}</h3>
-                    <div className="mt-2 grid grid-cols-2 divide-x divide-[#e7ebf1]">
+                    <h3 className="contact-channel-title font-semibold text-[#172238]">{group.title}</h3>
+                    <div className="contact-pair mt-2 grid divide-x divide-[#e7ebf1]">
                       {group.items.map((item, itemIndex) => (
                         <a
                           key={item.href}
                           href={item.href}
-                          className={`min-w-0 break-all text-[12px] leading-5 text-[#315db6] hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 ${itemIndex ? "pl-3" : "pr-3"}`}
+                          className={`min-w-0 text-[#315db6] hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 ${itemIndex ? "pl-3" : "pr-3"}`}
                         >
                           {item.description}
                         </a>
@@ -139,17 +139,17 @@ export default function Contact() {
                       ? "noopener noreferrer"
                       : undefined
                   }
-                  className="group flex items-center gap-4 border-t border-[#e7ebf1] px-5 py-3.5 transition-colors hover:bg-[#f7f9fd]"
+                  className="contact-resource-row group flex items-center gap-4 border-t border-[#e7ebf1] px-5 py-3.5 transition-colors hover:bg-[#f7f9fd]"
                 >
                   <span className="self-start pt-1 text-xs font-semibold tracking-widest text-[#8b96a7]">
                     {String(index + 3).padStart(2, "0")}
                   </span>
 
                   <div className="min-w-0 flex-1">
-                    <h3 className="text-lg font-semibold text-[#172238] transition-colors group-hover:text-[#315db6]">
+                    <h3 className="contact-channel-title font-semibold text-[#172238] transition-colors group-hover:text-[#315db6]">
                       {link.title}
                     </h3>
-                    <p className="mt-1 text-sm leading-6 text-[#657286]">
+                    <p className="contact-description mt-1 text-[#657286]">
                       {link.description}
                     </p>
                   </div>

@@ -8,13 +8,7 @@ export const slug = (s: string) =>
     .replace(/[^a-z0-9]+/g, "-")
     .replace(/^-|-$/g, "");
 
-export default function ProjectTile({
-  p,
-  index = 0,
-}: {
-  p: Project;
-  index?: number;
-}) {
+export default function ProjectTile({ p }: { p: Project; index?: number }) {
   const evidence = projectEvidence[p.title];
   return (
     <Link
@@ -23,10 +17,7 @@ export default function ProjectTile({
     >
       <div className="project-editorial-copy">
         <div className="project-editorial-meta">
-          <span>
-            {String(index + 1).padStart(2, "0")} /{" "}
-            {evidence?.category || "Engineering"}
-          </span>
+          <span>{evidence?.category || "Engineering"}</span>
           <span className="project-arrow" aria-hidden="true">
             ↗
           </span>

@@ -268,6 +268,30 @@ export default function PortfolioChat() {
   async function buildReply(userText: string): Promise<string> {
     const q = normalize(userText);
 
+    if (q === "recruiter overview")
+      return "**Recruiter overview**\n\nPranav’s professional experience combines applied AI/ML engineering and operations analytics. His work includes risk modelling, GenAI document assistance and automation, with an MSc in Data Science (Distinction). Explore [professional background](/about), [selected work](/projects) and [download CV](/Pranav_Gujjar_CV.pdf).";
+    if (q === "technical overview")
+      return "**Technical overview**\n\nExplore the [Applied AI Lab](/lab) to change model thresholds, inspect retrieval evidence, process images, test simulated drift and evaluate forecasts. The [engineering notes](/insights) explain decision-making, architecture and limitations. Existing [projects](/projects) contain the delivered work and available source, demo and API links.";
+    if (q === "business overview")
+      return "**Business overview**\n\nPranav’s capabilities address manual document processing, risk scoring, customer retention, demand forecasting and automated visual assessment. Explore [business-oriented case studies](/projects), [working experiments](/lab), or [discuss a problem](/contact).";
+    if (
+      /\b(ai lab|interactive demo|engineering lab|vision demo|computer vision demo|model monitoring demo|forecast demo)\b/.test(
+        q,
+      )
+    )
+      return "**Applied AI Lab:** Try real browser-based algorithms for claims risk, document retrieval, visual inspection, model drift and forecasting. These are independent synthetic-data demonstrations, not employer systems. [Explore the lab](/lab).";
+    if (
+      /\b(engineering notes|engineering philosophy|engineering principles|how do you approach|how does pranav think)\b/.test(
+        q,
+      )
+    )
+      return "Pranav’s engineering approach starts with business outcomes, establishes a baseline, evaluates trade-offs and plans for deployment and monitoring. [Read engineering notes](/insights).";
+    if (
+      /\b(what can (you|pranav) (build|deliver|solve)|business problems|business value|what can you do for|what can pranav do for)\b/.test(
+        q,
+      )
+    )
+      return "Pranav’s work covers predictive risk scoring, claims automation, document intelligence, computer vision, forecasting and production ML. Explore [delivered work](/projects), [engineering expertise](/expertise) and the [Applied AI Lab](/lab).";
     // Recognize movement intelligence project questions before skill matching.
     if (
       q.includes("movement intelligence") ||
@@ -281,16 +305,34 @@ export default function PortfolioChat() {
     }
 
     // Match specific case studies and career questions before fuzzy skill lookup.
-    const named = KNOWLEDGE_BASE.find((item) =>
-      item.id !== "movement-intelligence" &&
-      (item.title.length > 15 && q.includes(normalize(item.title)) ||
-        ["healthcare-claims-patient-risk-analytics-platform", "insurance-claims-fraud-detection-automation", "insurance-customer-churn-premium-forecasting", "uk-train-ticketing-chatbot", "retinal-vessel-segmentation"].includes(item.id) &&
-        item.keywords.some((keyword) => q.includes(normalize(keyword))))
+    const named = KNOWLEDGE_BASE.find(
+      (item) =>
+        item.id !== "movement-intelligence" &&
+        ((item.title.length > 15 && q.includes(normalize(item.title))) ||
+          ([
+            "healthcare-claims-patient-risk-analytics-platform",
+            "insurance-claims-fraud-detection-automation",
+            "insurance-customer-churn-premium-forecasting",
+            "uk-train-ticketing-chatbot",
+            "retinal-vessel-segmentation",
+          ].includes(item.id) &&
+            item.keywords.some((keyword) => q.includes(normalize(keyword))))),
     );
     if (named) return named.answer;
-    if (/\b(deloitte|wesco|current role|current company|career|internships?|experience|employment)\b/.test(q)) return kbById["experience"].answer;
-    if (/\b(certification|certifications|certificates|aws ml engineer|upskilling)\b/.test(q)) return kbById["certifications"].answer;
-    if (q === "projects" || q === "project" || q.includes("project list")) return kbById["projects"].answer;
+    if (
+      /\b(deloitte|wesco|current role|current company|career|internships?|experience|employment)\b/.test(
+        q,
+      )
+    )
+      return kbById["experience"].answer;
+    if (
+      /\b(certification|certifications|certificates|aws ml engineer|upskilling)\b/.test(
+        q,
+      )
+    )
+      return kbById["certifications"].answer;
+    if (q === "projects" || q === "project" || q.includes("project list"))
+      return kbById["projects"].answer;
 
     // Skill → projects lookup
     if (isSkillIntent(userText)) {
@@ -373,8 +415,8 @@ export default function PortfolioChat() {
     return outOfScopeReply();
   }
 
-  async function send() {
-    const text = input.trim();
+  async function send(preset?: string) {
+    const text = (preset ?? input).trim();
     if (!text) return;
 
     setMessages((m) => [...m, { role: "user", text }]);
@@ -386,6 +428,9 @@ export default function PortfolioChat() {
 
   const TOPIC_CHIPS = [
     "projects",
+    "AI lab",
+    "engineering notes",
+    "business value",
     "review sense ai",
     "diabatic app",
     "retina-ai",
@@ -420,7 +465,7 @@ export default function PortfolioChat() {
             aria-hidden="true"
           />
 
-          <div className="relative w-full max-w-md overflow-hidden rounded-2xl border border-black/10 bg-white shadow-xl">
+          <div className="portfolio-chat-dialog relative w-full overflow-hidden rounded-2xl border border-black/10 bg-white shadow-xl">
             <div className="flex items-center justify-between border-b border-black/10 px-4 py-3">
               <div className="flex items-center gap-2">
                 <Sparkles className="h-4 w-4 text-black/70" />
@@ -453,8 +498,22 @@ export default function PortfolioChat() {
               </div>
             </div>
 
+            <div
+              className="flex flex-wrap gap-2 border-b border-black/10 px-4 py-2"
+              aria-label="Choose an overview"
+            >
+              {["Recruiter", "Technical", "Business"].map((label) => (
+                <button
+                  key={label}
+                  onClick={() => void send(label + " overview")}
+                  className="rounded-full border border-[#dbe5f1] bg-[#f6f9ff] px-3 py-1 text-xs font-semibold text-[#315db6]"
+                >
+                  {label}
+                </button>
+              ))}
+            </div>
             {showHelp ? (
-              <div className="border-b border-black/10 px-4 py-3">
+              <div className="portfolio-chat-help border-b border-black/10 px-4 py-3">
                 <div className="mb-2 text-xs font-semibold text-black/60">
                   Examples (optional):
                 </div>
@@ -472,14 +531,14 @@ export default function PortfolioChat() {
               </div>
             ) : null}
 
-            <div className="max-h-[55vh] space-y-3 overflow-auto px-4 py-4">
+            <div className="portfolio-chat-messages space-y-3 overflow-auto px-4 py-4">
               {messages.map((m, idx) => (
                 <div
                   key={idx}
                   className={`flex ${m.role === "user" ? "justify-end" : "justify-start"}`}
                 >
                   <div
-                    className={`max-w-[85%] rounded-2xl px-4 py-3 text-sm leading-6 whitespace-pre-line ${
+                    className={`portfolio-chat-bubble max-w-[85%] rounded-2xl px-4 py-3 whitespace-pre-line ${
                       m.role === "user"
                         ? "bg-black text-white"
                         : "bg-black/[0.04] text-black"
@@ -525,10 +584,10 @@ export default function PortfolioChat() {
                   onChange={(e) => setInput(e.target.value)}
                   onKeyDown={(e) => (e.key === "Enter" ? send() : null)}
                   placeholder="Ask about Pranav’s portfolio..."
-                  className="w-full rounded-xl border border-black/10 bg-white px-3 py-2 text-sm outline-none focus:border-black/30"
+                  className="portfolio-chat-input w-full rounded-xl border border-black/10 bg-white px-3 py-2 outline-none focus:border-black/30"
                 />
                 <button
-                  onClick={send}
+                  onClick={() => void send()}
                   className="inline-flex items-center justify-center rounded-xl bg-black px-3 py-2 text-white hover:bg-black/90"
                   aria-label="Send"
                 >
@@ -536,7 +595,7 @@ export default function PortfolioChat() {
                 </button>
               </div>
 
-              <div className="mt-2 text-[11px] text-black/50">
+              <div className="mt-2 text-[11px] text-black/60">
                 Offline assistant. GitHub repo list/details are fetched via{" "}
                 <code>/api/github</code>.
               </div>
